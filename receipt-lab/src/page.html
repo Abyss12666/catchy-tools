@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Catchy Receipt Lab · 谁在等谁</title>
+<style>
+:root{--ink:#142326;--a:#08625a;--orange:#fa6739;--rule:#c9d0cb;--paper:#f5f6f1}*{box-sizing:border-box}body{margin:0;background-color:var(--paper);color:var(--ink);font:16px/1.55 'Microsoft YaHei',sans-serif}main{max-width:1060px;margin:auto;padding:20px 28px 26px}header,footer,.row{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}header{padding:7px 0 15px;border-bottom:1px solid var(--ink)}.mono,header,small,footer{font:600 12px/1.5 Consolas,monospace;letter-spacing:1px}.logo{display:flex;gap:12px;align-items:center}.mark{width:24px;height:24px;background:linear-gradient(135deg,var(--ink) 35%,transparent 35% 46%,var(--orange) 46% 70%,transparent 70%)}h1{font-size:clamp(28px,5vw,43px);line-height:1.2;letter-spacing:-1px;margin:18px 0 6px}p{margin:0 0 14px;color:#46585a}section{min-width:0}button,select,input{font:inherit;cursor:pointer;accent-color:var(--a)}select,button{border:1px solid #879593;border-radius:3px;padding:6px 10px;color:inherit;background:#fff}select{max-width:100%}button:hover,button:focus-visible{color:white;background:var(--a)}:focus-visible{outline:3px solid #f97d36;outline-offset:3px}button{font-size:14px;min-height:38px}.screen{background:radial-gradient(#355153 0.6px,transparent 1px) 0 0/14px 14px,#142627;color:white;padding:19px 24px;margin:14px 0 22px;position:relative;border-left:5px solid var(--orange)}.screen .mono{color:#9bd2c0}.screen h2{font-size:clamp(24px,4vw,36px);margin:5px 0 2px;line-height:1.28}.screen p{color:#ddede9;font-size:15px}.screen button{background:#1b393a;color:#ebf5ee;border-color:#658080}.screen button:hover,.screen button[aria-pressed=true]{background:#bcf3d7;color:#162823}.time{font:36px/1.1 Consolas,monospace;color:#c3f4df}#scrub{width:100%;margin:8px 0 14px;accent-color:#b6f1d4}.readouts{display:grid;grid-template-columns:1.15fr 1fr;gap:34px}h3{margin:0 0 12px;font-size:19px;border-bottom:1px solid var(--ink);padding-bottom:8px}h3 span{font:600 13px monospace;color:var(--a);margin-right:10px}.opts{padding-bottom:10px;border-bottom:1px solid var(--rule);font-size:14px}.opts label{display:flex;gap:5px;align-items:center}.strip{display:flex;gap:3px;height:24px;margin:14px 0 10px}.strip i{flex:1;background:#dde2df}.strip .wait{background:#f99b53}.strip .tool{background:var(--a)}.strip .both{background:repeating-linear-gradient(-45deg,#08625a 0 5px,#f99b53 5px 10px)}.strip .later{background:transparent;border:1px dashed #bdcbc7}#details,#log{font-size:14px;min-height:38px;margin:9px 0}#log{max-height:135px;overflow:auto;white-space:pre-line;font-variant-numeric:tabular-nums}table{border-collapse:collapse;width:100%;text-align:left;font-size:15px;margin:12px 0}td,th{border-bottom:1px solid var(--rule);padding:7px 0}.warn{color:#963300}th{font-size:13px;color:#45575a}b{color:var(--a)}footer{margin-top:20px;padding-top:10px;border-top:1px solid var(--rule);color:#4c6262}input[type=checkbox]{width:17px;height:17px}#reset{background:none;border:0;text-decoration:underline}#reset:hover{color:var(--ink)}
+@media(max-width:730px){main{padding:12px 15px}.readouts{grid-template-columns:1fr;gap:18px}.screen{padding:16px 14px}.time{font-size:27px}.row{gap:8px}.screen .row:last-child{justify-content:flex-start}header{font-size:11px}.opts{gap:9px}select{font-size:14px}.screen button{padding:5px 9px}.intro{font-size:14px}}
+</style><main><header><div class="logo"><i class="mark"></i>CATCHY　/　RECEIPT LAB</div><span>本地回放　·　合成示例</span></header>
+<div class="row"><h1>谁在等谁？</h1><button id="reset">重置示例</button></div>
+<p class="intro">拖动时间轴，看等待发生在哪里。切到结束，核对两份回执究竟交给了谁。</p>
+<div class="screen"><div class="row"><div><div class="mono" id="tag"></div><h2 id="status" aria-live="polite"></h2></div><output id="clock" class="time"></output></div><p id="tip"></p>
+<input type="range" id="scrub" min="0" max="19" value="4" aria-label="回放秒数">
+<div class="row"><button data-now="4">等待时</button><button data-now="12">执行时</button><button data-now="19">看结果 →</button><button id="swap">互换两份回执</button></div></div>
+<div class="readouts"><section><h3><span>01</span>时间花在哪儿</h3><div class="row opts"><select id="trace" aria-label="时间线"><option value="approval">有审批记录</option><option value="gap">没有审批记录</option><option value="parallel">等待时并行工作</option></select><label><input id="metrics" type="checkbox" checked>统计耗时</label></div>
+<div class="strip" id="strip" aria-hidden="true"></div><p id="details"></p>
+<div class="row opts"><select aria-label="播报方式" id="mode"><option value="all">逐步播报</option><option value="brief" selected>只报审批与结果</option><option value="quiet">全程静默</option></select><b id="count"></b></div><div id="log" tabindex="0" aria-label="模拟播报记录"></div></section>
+<section><h3><span>02</span>结果交对了吗</h3><div class="row opts"><select id="case" aria-label="回执情形"><option value="good">正确绑定</option><option value="swap">原编号互换</option><option value="missing">缺一份回执</option><option value="echo">同一来源转述</option><option value="stale">回执过期</option><option value="failed">执行失败</option><option value="conflict">结果冲突</option></select><label><input id="keep" type="checkbox" checked>提供原回执</label></div>
+<table><thead><tr><th>任务</th><th>预期编号</th><th>实际编号</th><th>核查</th></tr></thead><tbody id="rows"></tbody></table><p id="verdict" aria-live="polite"></p></section></div>
+<footer><span>只读演示　/　不会执行命令、提交审批或保存记录</span><span>19 秒合成时间线</span></footer></main>
+<script>
+/* LOGIC */
+const $=key=>document.getElementById(key);
+const reason={ok:'原编号与回执相符',mismatch:'原编号错配',expired:'回执已过期',missing:'缺少回执',conflict:'成功与失败记录冲突',echo:'缺少独立来源',failed:'执行失败',unknown:'没有原回执',invalid:'记录格式错误'};
+const states={approval:'正在等你确认',working:'工具正在执行',unknown:'当前没有活动记录',matched:'两份回执都对上了',review:'结果需要复核'};
+const label={start:'任务开始',wait:'发起确认',tool:'开始',end:'结束',...reason};
+function draw(){
+ const t=Number($('scrub').value),trace=timeline($('trace').value),job=ticket($('case').value);
+ if(!$('keep').checked)job.receipts=null;
+ const r=report(job,trace,t,$('mode').value,$('metrics').checked);
+ $('tag').textContent='REPLAY　/　'+r.state.toUpperCase();$('clock').textContent='00:'+String(t).padStart(2,'0');
+ $('status').textContent=states[r.state];
+ const active=trace.filter(([k,a,b])=>k==='tool'&&a<=t&&t<b).map(x=>x[3]);
+ $('tip').textContent={approval:active.length?'等待确认的同时，另一个工具在核对副本。':'此时需要回到原任务查看审批内容。',working:active.join('、'),unknown:'记录不足，无法判断是系统在等还是人在等。',matched:'仅验证所给清单，遗漏整项任务仍可能无法察觉。',review:r.audit?reason[r.audit.code]+'。保留未决，核对原件。':''}[r.state];
+ for(const btn of document.querySelectorAll('[data-now]'))btn.setAttribute('aria-pressed',Number(btn.dataset.now)===t);
+ $('strip').replaceChildren();
+ if(r.time) for(let i=0;i<job.end;i++){
+   const cell=document.createElement('i'),types=new Set(trace.filter(([,a,b])=>a<=i&&i<b).map(x=>x[0]));
+   cell.className=i>=t?'later':types.size>1?'both':[...types][0]||'gap';$('strip').append(cell);
+ }
+ $('strip').style.display=r.time?'flex':'none';
+ $('details').textContent=r.time?`工具 ${r.time.tools} 秒 · 等待 ${r.time.wait} 秒 · 未归因 ${r.time.unknown} 秒。${r.time.overlap?'工具与等待重叠 '+r.time.overlap+' 秒，仅计一次。':'灰色表示未归因。'}`:'耗时统计已关闭。时间轴仍可定位示例事件。';
+ $('count').textContent=r.messages.length+' 条播报';
+ $('log').textContent=r.messages.map(([time,k,title])=>String(time).padStart(2,'0')+' 秒　'+label[k]+(title&&k!=='wait'?'　'+title:'')).join('\n')||'没有播报。可查看当前状态。';
+ $('rows').replaceChildren();
+ for(const [slot,id] of job.jobs){
+   const tr=document.createElement('tr'), seen=r.audit&&job.receipts?job.receipts.filter(x=>x[0]===slot).map(x=>x[1]):[];
+   const flag=!r.audit?'未到终点':!job.receipts?'未知':r.audit.rows.includes(slot)?'复核':'相符';
+   if(flag==='复核')tr.className='warn';
+   for (const v of [slot,id,seen.join(' / ')||'—',flag]){const td=document.createElement('td');td.textContent=v;tr.append(td)}
+   $('rows').append(tr);
+ }
+ $('verdict').textContent=!r.audit?'到第 19 秒查看核查结果。可点「互换两份回执」直接复现。':r.audit.code==='mismatch'?'总数仍是 2，编号仍是 A 和 B。逐项核对才发现，两个任务拿到了对方的回执。':r.audit.code==='unknown'?'缺少原回执，不能判定成功或失败。':reason[r.audit.code]+'。切换播报或计时方式，观察核查结果。';
+}
+function jump(n){$('scrub').value=n;draw()}
+for(const btn of document.querySelectorAll('[data-now]'))btn.onclick=()=>jump(btn.dataset.now);
+$('swap').onclick=()=>{$('case').value='swap';$('keep').checked=true;jump(19)};
+$('reset').onclick=()=>{$('case').value='good';$('trace').value='approval';$('mode').value='brief';$('metrics').checked=$('keep').checked=true;jump(4)};
+for(const id of ['scrub','case','keep','metrics','trace','mode'])$(id).oninput=()=>['case','keep'].includes(id)?jump(19):draw();
+draw();
+</script></html>
+

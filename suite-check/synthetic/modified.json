@@ -1,0 +1,14 @@
+{
+  "scope": "cart",
+  "source": "0c7303649fbf4a1d23ef26d9ee88d4d624a8a796c801dc7c1e32211da572e2a0",
+  "tests": [
+    [
+      "a",
+      "pass"
+    ],
+    [
+      "b",
+      "pass"
+    ]
+  ]
+}

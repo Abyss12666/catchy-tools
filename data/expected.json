@@ -1,0 +1,51 @@
+{
+  "receipt-lab": {
+    "scope": "receipt-lab",
+    "source": "bb63e2ede17cb002441b9d28d78de4def724f681f06b6f5b255be35c2bcbf324",
+    "tests": [
+      "same count and same IDs, swapped links",
+      "known, missing, conflicting, stale and same origin",
+      "duplicate message and order do not change the result",
+      "identical totals do not determine the bottleneck",
+      "concurrency, half-open intervals and clipping",
+      "muting reports or disabling metrics leaves verification alone",
+      "keep earlier receipt when later success conflicts",
+      "a missing upstream row cannot be recovered even with full history",
+      "an absent receipt stream is unknown, no inference about execution",
+      "same inputs under all six notification and timing combinations",
+      "independent second-by-second timing oracle, 2000 traces",
+      "all 873 permutations up to six slots",
+      "malformed records and ranges",
+      "whitespace around an identifier cannot manufacture independence",
+      "turning off metrics preserves validation",
+      "two truncated inputs agreeing cannot prove completeness",
+      "labels with hidden characters are invalid",
+      "one reason per affected row",
+      "large safe counters retain the exact overlap",
+      "the CLI rejects input rounded to an integer"
+    ]
+  },
+  "median-witness": {
+    "scope": "median-witness",
+    "source": "aeb3ac1c60f36bdcba2891202ebb8b6fd3f84e75a2b1e2e687e60fbc55028d06",
+    "tests": [
+      "WitnessTest.test_known",
+      "WitnessTest.test_budget",
+      "WitnessTest.test_unbounded",
+      "WitnessTest.test_bad_input",
+      "WitnessTest.test_small_complete_worlds"
+    ]
+  },
+  "suite-check": {
+    "scope": "suite-check",
+    "source": "c1ef8310a12302405272dbc0e524fb65db6f079c504356ae4bb92bb965c90820",
+    "tests": [
+      "Check.test_replay",
+      "Check.test_unordered",
+      "Check.test_context",
+      "Check.test_not_passed",
+      "Check.test_invalid",
+      "Check.test_joint_loss"
+    ]
+  }
+}
