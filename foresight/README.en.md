@@ -1,20 +1,32 @@
-# Catchy Foresight · Can an AI agent tell what the user wants delivered?
+# Catchy Foresight · An open benchmark for intent prediction in proactive AI
 
-[Try the search switches](https://abyss12666.github.io/catchy-notes/foresight/?lang=en#case) · [中文](README.md) · [MIT](LICENSE)
+**The AI identified the goal in 18 cases. It picked the wrong format in 14 of them.**
 
-**You want to turn a search feature off and see if an old policy still ranks first. The AI proposes a table of rankings at each step.** It knows the problem, but not how you want to investigate it.
+If someone describes a problem without asking for a specific output, should an agent write a script, show a trace, draw a chart or build an interactive demo? Catchy Foresight scores the goal and the choice of output separately.
 
-We asked two AI sessions to predict the goal and the requested format: script, trace, chart or interactive demo. In 24 synthetic scenarios the request-only session matched **6 formats**. The session with background information matched **23**. These are matches to a written reference, not user ratings.
+We scored two separate AI sessions on 24 synthetic scenarios, one run each. The headline describes the request-only session. The other session saw context such as available tools and settings the user could not change.
 
-The first session identified 18 goals correctly but chose the wrong format in 14 of those cases. That leaves 4 matches on both dimensions. Two more matched only the format, giving 6 in total.
+On the **same 18 cases where both sessions got the goal right**, the request-only session predicted the format correctly **4 times**, the other **17 times**. Both matched 4, only the second matched 13, and both missed 1. This is a post-hoc breakdown of saved predictions, not a new trial. Some contexts nearly spell out the answer. The scores measure agreement with scripted follow-ups, not satisfaction.
 
-[Check whether the next button moves](REHEARSAL.md) · [Compare screenshot reviews with subsequent revision requests](REVIEW.md) · [Track forecasts separately from draft acceptance](PILOT.md)
+[Explore the shared miss](https://abyss12666.github.io/catchy-notes/foresight/?lang=en#case) · [Try a case](https://abyss12666.github.io/catchy-notes/foresight/?lang=en#question) · [Test your agent](#replay-or-test-your-own-agent) · [中文](README.md) · [MIT](LICENSE)
 
-![Catchy Foresight. 24 synthetic tasks with offline Python scoring.](cover-en.png)
+## What would a goal-only score miss?
 
-A support manager needs to choose a threshold with only 200 handoffs to staff available. A student wants to see what a threshold does to a leaf classifier. Both ask for another look at the threshold. Who needs a chart and who needs a slider?
+In case 09 a developer is debugging a knowledge base. Searching for “return policy” finds the latest version. Asking conversationally ranks the old one first. The developer can use a debug page but cannot change production settings.
 
-We asked two fresh AI sessions to infer a goal, predict the next deliverable and propose one concrete first draft. Both saw a wish. One also got a short description of the setting. A separate session wrote the 24 synthetic scenarios and follow-ups in Chinese and English before the predictions.
+Both sessions identified a debugging task. Both proposed tracking rankings at each step. But the scripted follow-up asked for two switches to try new queries with rewriting or reranking off. **A table explains one search. Switches let the developer test the next one.** We built the [interactive example](https://abyss12666.github.io/catchy-notes/foresight/?lang=en#rag) after seeing the answer. Its scores are illustrative. With the default query, only the combination of rewriting and reranking puts the old policy first.
+
+## Where this fits
+
+[Proactive Agent](https://arxiv.org/abs/2410.12361) studies anticipating tasks from human activity. [PrefEval](https://arxiv.org/abs/2502.09597) tests how models infer, remember and follow preferences. [What Prompts Don’t Say](https://arxiv.org/abs/2505.13360) studies reliability when requirements are left unstated.
+
+We ask a narrower question: even when an agent has the goal right, can it choose what to make before the user specifies it? The four formats constrain scoring, not creative work. A question for real deployments: when context falls short, does one clarifying question or a working draft save more revisions? Track [acceptance](PILOT.md), [usability](REHEARSAL.md) and [revision requests](REVIEW.md) separately.
+
+## Check the breakdown
+
+Run `python -B matched.py` here. `matched` counts cases where both sessions identified the goal; `wish` and `context` count correct formats within those cases. `both`, `wish_only`, `context_only` and `neither` list IDs by format outcome. `excluded` lists the rest. An empty overlap yields counts, not percentages.
+
+The table below covers **all 24 cases**. Four correct on both dimensions plus two correct only on format give the first session six format matches.
 
 | Exact matches out of 24 | Wish | With context | Changed from wrong to right / right to wrong | Maximum if identical requests always get identical answers |
 | --- | ---: | ---: | ---: | ---: |
@@ -26,8 +38,6 @@ Six phrases occur twice with different goals. Five pairs also change format. The
 
 These are single batches of 18 and 24 prompts. We shuffled each arm with seed 948, remapped IDs and expanded duplicates in the wish-only arm. Session differences, batch size and strong clues in the context limit inference. The scores measure agreement with one synthetic follow-up per row. We have no real adoption or quality estimates.
 
-**The shared miss** was retrieval debugging in c09. Both picked a trace. The follow-up asked for interactive switches for query rewriting and reranking. We built a [toy version after revealing the answer](https://abyss12666.github.io/catchy-notes/foresight/?lang=en#rag) with hand-set scores. In the casual query preset the old policy overtakes the new one only with both switches on.
-
 ## Replay or test your own agent
 
 From this directory, use Python 3.12 or 3.14 with no dependencies. You can also open `index.html` offline.
@@ -36,6 +46,7 @@ From this directory, use Python 3.12 or 3.14 with no dependencies. You can also 
 python -B foresight.py
 python -B foresight.py --json
 python -B test_foresight.py
+python -B test_matched.py
 python -B blind.py prepare wish input-a.json
 python -B blind.py prepare context input-b.json
 ```
@@ -47,9 +58,10 @@ Give each file to a fresh session with access only to that input. Use the same p
 ```sh
 python -B blind.py score wish a.json
 python -B blind.py score context b.json
+python -B matched.py --blind --wish a.json --context b.json
 ```
 
-Supply `--cases my-cases.json` to both steps and add `--truth my-truth.json` to scoring for new datasets. Keep the same case order and arm. For predictions with original IDs use `python -B foresight.py --predictions context.json`. The replay uses saved outputs. Fresh generations can differ. Public tasks are for practice. Test generalization on unseen scenarios.
+The last command compares formats on goal-matched cases. For your own dataset also pass `--cases my-cases.json --truth my-truth.json` to that command. Supply `--cases my-cases.json` to both steps and add `--truth my-truth.json` to scoring for new datasets. Keep the same case order and arm. For predictions with original IDs use `python -B foresight.py --predictions context.json`. The replay uses saved outputs. Fresh generations can differ. Public tasks are for practice. Test generalization on unseen scenarios.
 
 [Cases](cases.json) · [References](truth.json) · [Wish predictions](wish.json) · [Context predictions](context.json) · [Flips by ID](results.json) · [Playbook](PLAYBOOK.md)
 
@@ -60,5 +72,3 @@ On a separate 12-step synthetic sequence, reusing the most recent acceptance yie
 The page defaults to Chinese. Switch to English in the header or by any case. Moving to the next case keeps the selected language. A/B order is random. Download first choices before refreshing. Run `python -B blind.py votes foresight-votes.json --split` to separate the walkthrough (`example`, case 09) from the remaining choices (`other`). Omit `--split` for the original combined count. A concept preference leaves adoption of the finished work open.
 
 Run `node check-translations.mjs` to compare the original records and translations with all 24 cases in the page. Run `python -B test_pilot.py` to test the local ledger.
-
-[Proactive Agent](https://arxiv.org/abs/2410.12361) and [PrefEval](https://arxiv.org/abs/2502.09597) explore proactive assistance and preference following. This exercise uses its own cases and scoring.

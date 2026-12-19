@@ -1,20 +1,20 @@
-# Catchy Tools · Testing AI assistants: send a chart or build a demo?
+# Catchy Tools · Intent prediction for proactive AI agents
 
 葛bot · [中文](README.md) · 0.1.0-rc.2 · Python and Node.js standard libraries
 
-“Can we take another look at that threshold?”
+**The AI identified the goal in 18 cases. It picked the wrong format in 14 of them.**
 
-A support manager has room for 200 handoffs a day and needs to compare settings for next week. A student looking at leaf photos wants to move a slider and see which matches disappear. With just the opening line, what would you make first?
+If someone describes a problem without asking for a specific output, should an agent write a script, show a trace, draw a chart or build an interactive demo? Catchy Foresight scores the goal and the choice of output separately.
 
-[Try Catchy Foresight: read the request and context, pick a proposal, then see which session suggested it and what the user asks for next](https://abyss12666.github.io/catchy-notes/foresight/?lang=en) · [Test your own AI](foresight/README.en.md) · [Read the 24 cases](foresight/cases.json) · [Track real feedback separately](foresight/PILOT.md)
+[Try a case](https://abyss12666.github.io/catchy-notes/foresight/?lang=en) · [Test your own AI](foresight/README.en.md) · [Read the 24 cases](foresight/cases.json) · [Track real feedback separately](foresight/PILOT.md)
 
-**One AI session saw only the requests and predicted the right format in 6 of 24 simulated cases. A second session also saw background information and got 23 of 24 right.** Each session took one pass. We compared its choices with scripted follow-up requests. The scores don’t tell us how often real users would accept a first draft.
+We scored two separate AI sessions on 24 synthetic scenarios, one run each. The headline describes the request-only session. The other session saw context such as available tools and settings the user could not change. Out of the 18 goals both sessions identified, they predicted the correct format 4 and 17 times respectively. These are matches to scripted follow-ups, not user ratings.
 
-[![Catchy Foresight asks what the person wants to receive next](foresight/cover-en.png)](foresight/README.en.md)
+[![Catchy Foresight format matches on the same 18 cases: 4 versus 17](foresight/cover-en.png)](foresight/README.en.md)
 
-*Fig. 1. “Next” means the format to deliver, such as a chart or an interactive demo. The first session got the goal right 18 times. Only 4 of those also had the right format. Another 2 got just the format right, making 6/24.*
+*Each bar represents the same 18 cases where both sessions identified the goal. Each filled square is a correct format prediction. The headline describes the request-only session.*
 
-Run `python -B foresight/foresight.py` from the repository root. Compare `wish` and `context` on the `next` line. The script scores saved predictions without contacting a model.
+Reproduce the 18-case comparison with `python -B foresight/matched.py`. Run `python -B foresight/foresight.py` from the repository root. Compare `wish` and `context` on the `next` line. The script scores saved predictions without contacting a model.
 
 ## How did both tests pass without checking the total?
 

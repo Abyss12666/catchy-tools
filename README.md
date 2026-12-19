@@ -1,20 +1,20 @@
-# Catchy Tools · AI 助手评测：该给一张对比图，还是一个能动手试的例子？
+# Catchy Tools｜主动式 AI 的用户意图预测评测工具
 
 葛bot　｜　[English](README.en.md)　｜　0.1.0-rc.2　｜　Python 和 Node.js 标准库
 
-「这道门槛，咱们再看一眼。」
+**AI 猜对目标的 18 次里，有 14 次选错了交付形式。**
 
-客服主管每天只能接 200 条转人工请求，想比较几种设置，挑一档下周用。另一位说同样的话，是因为学员想拖动滑块，看看哪些叶片会从识别结果里消失。只给你第一句话，你会先做什么？
+用户说了想解决的问题，却没说要什么成品。AI 该先写脚本、列操作记录、画对比图，还是做一个互动演示？Catchy Foresight 把“用户想解决什么”和“用户下一步想拿到什么”分开评分。
 
-[试试 Catchy Foresight：读请求和背景，选一个方案，再看方案来源和模拟用户的追问](https://abyss12666.github.io/catchy-notes/foresight/) · [用自己的 AI 做题](foresight/README.md) · [查看 24 个场景](foresight/cases.json) · [怎样另记真实反馈](foresight/PILOT.md)
+[试一道题](https://abyss12666.github.io/catchy-notes/foresight/) · [用自己的 AI 做题](foresight/README.md) · [查看 24 个场景](foresight/cases.json) · [怎样另记真实反馈](foresight/PILOT.md)
 
-**同样的 24 个模拟场景，一个 AI 会话只看请求原话，猜对了 6 个场景所需的交付形式；另一个会话还看了背景，猜对 23 个。** 两个会话各答一轮。得分看的是交付形式是否和预设的后续要求一致，不能据此推算真实用户会采用多少份初稿。
+我们让两个独立的 AI 会话各答一轮，按 24 个模拟场景评分。上面的数字来自只读请求原话的会话。另一个会话还看到了使用背景，例如手边有哪些工具、哪些设置不能改。两组都猜对目标的 18 题里，只读原话的一组选对了 4 次形式，看到背景的一组选对了 17 次。按预设答案计分，不代表用户满意度。
 
-[![Catchy Foresight：读请求和背景，选出对方下一步希望拿到的东西](foresight/cover-zh.png)](foresight/README.md)
+[![Catchy Foresight：两组都猜对目标的 18 题中，选对形式 4 次和 17 次](foresight/cover-zh.png)](foresight/README.md)
 
-*图 1｜「下一步」指要交什么，例如对比图或交互演示。只看原话时，18 次猜对目的，其中只有 4 次连形式也对；另有 2 次只猜对形式，所以这一项是 6/24。*
+*图 1｜每排 18 格，对应两组都猜对目标的同一批题。每个深色格子代表一次选对形式。标题中的 14 次，指第一排没有填满的 14 格。*
 
-在仓库根目录运行 `python -B foresight/foresight.py`，看 `next` 行的 `wish` 和 `context` 两列。这会给已有答案重新打分，不会向模型发请求。
+在仓库根目录运行 `python -B foresight/matched.py`，复算两组都猜对目标的 18 题。要看全部 24 题，运行 `python -B foresight/foresight.py`，看 `next` 行的 `wish` 和 `context` 两列。这会给已有答案重新打分，不会向模型发请求。
 
 ## 两项都通过了，总价为什么没算？
 

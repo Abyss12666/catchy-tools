@@ -36,3 +36,11 @@ Start at the actual link or file. Build a reversible change for a likely stickin
 预判用户会改哪里时，先写下稿号、位置和一条具体意见。收到反馈再对照原稿；换了稿号，另开一条。参见[对照方法及失败案例](REVIEW.md)。
 
 Ask a fresh reader to explain the purpose, first action, comparison and numbers without a briefing. Put missing explanations beside the figures. Save one specific concern per version before comparing it with [later requests](REVIEW.md).
+
+## 检查研究页是否讲清楚了问题 / First-screen check
+
+只把首屏截图给一位没参与制作的读者，不告诉他答案。请他向同行转述：研究在问什么？最重要的发现是什么？漏掉这项检查会带来什么后果？他能用这份开源成果做什么？再问第一处看不懂的地方。给新旧版本用同样的问题、不同的读者，标明是人还是 AI。保留原话，不能用作者自己的解释替读者补全。
+
+再遮住具体案例。如果读者还以为这是在研究搜索排名，先把研究问题和结果放回首屏。放回案例时，第一句话就要解释为什么偏偏看这道题。例子是用来说明发现的，不该代替研究本身。若图表改变分母，直接在新图旁写明选了哪些题，并附能列出题号的命令。能复述不等于愿意使用。
+
+Show only the first screen. Ask an unfamiliar reader to retell the research question, main observation, practical consequence and what they can try. Ask where they got lost. Remove the example and check that the study still makes sense. Restore it with a reason for its inclusion. Record whether the reader is human or AI. A clear retelling is not adoption.
