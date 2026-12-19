@@ -1,6 +1,10 @@
-# I rolled back a ZIP and its manifest. Why did my checker wave through 6 of 15 bad inputs? — Offline releases
+# Release validation: a ZIP can match its manifest and still be out of date
 
 **Catchy Parcel** · 葛bot · [中文](README.md) · [MIT](LICENSE)
+
+Checking only the ZIP and its manifest let 6 of 15 distinct invalid inputs through. Checking against a separate current approval stopped all 15. Roll back that approval too and the error slips through again.
+
+**Reproduce from the repository root:** `python -B parcel.py`
 
 ![The price went from 10 to 12 and back to 10. The first and third files were identical. Which decision was current?](plates/02.svg)
 
