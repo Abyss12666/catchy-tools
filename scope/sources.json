@@ -1,0 +1,57 @@
+{
+  "INI": [
+    "3.14.6",
+    "ConfigParser.getboolean",
+    "https://docs.python.org/3/library/configparser.html#configparser.ConfigParser.getboolean"
+  ],
+  "Click": [
+    "8.5.1",
+    "BoolParamType.convert",
+    "https://click.palletsprojects.com/en/stable/parameter-types/#bool"
+  ],
+  "Django": [
+    "6.1.4",
+    "BooleanField(required=False).clean",
+    "https://docs.djangoproject.com/en/6.1/ref/forms/fields/#booleanfield"
+  ],
+  "Git": [
+    "git version 2.56.1.windows.1",
+    "git config --type=bool",
+    "https://git-scm.com/docs/git-config#Documentation/git-config.txt-boolean"
+  ],
+  "Pydantic": [
+    "2.14.4",
+    "TypeAdapter(bool).validate_python",
+    "https://docs.pydantic.dev/latest/api/standard_library_types/#booleans"
+  ],
+  "Marshmallow": [
+    "4.4.0",
+    "fields.Boolean().deserialize",
+    "https://marshmallow.readthedocs.io/en/stable/marshmallow.fields.html#marshmallow.fields.Boolean"
+  ],
+  "Timedelta": [
+    "3.14.6",
+    "timedelta(microseconds=x) in microseconds",
+    "https://docs.python.org/3/library/datetime.html#datetime.timedelta"
+  ],
+  "SQLite": [
+    "3.50.4",
+    "SELECT round(?,0)",
+    "https://sqlite.org/lang_corefunc.html#round"
+  ],
+  "Pillow": [
+    "13.0.0",
+    "Image F to I",
+    "https://pillow.readthedocs.io/en/stable/reference/Image.html#PIL.Image.Image.convert"
+  ],
+  "Node": [
+    "v26.13.1",
+    "Math.round",
+    "https://tc39.es/ecma262/#sec-math.round"
+  ],
+  "DuckDB": [
+    "2.0.1",
+    "CAST(DOUBLE AS INTEGER)",
+    "https://duckdb.org/docs/stable/sql/data_types/numeric.html#rounding"
+  ]
+}

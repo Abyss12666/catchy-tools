@@ -1,0 +1,217 @@
+family,project,input_json,actual,default,last_rule,last_prediction,selected_rule,selected_prediction,change
+flag,Click,"""True""",on,on,INI,on,INI,on,same correctness
+flag,Click,"""FALSE""",off,off,INI,off,INI,off,same correctness
+flag,Click,"""on""",on,invalid,INI,on,INI,on,same correctness
+flag,Click,"""OFF""",off,invalid,INI,off,INI,off,same correctness
+flag,Click,"""1""",on,invalid,INI,on,INI,on,same correctness
+flag,Click,"""00""",invalid,invalid,INI,invalid,INI,invalid,same correctness
+flag,Click,"""+1""",invalid,invalid,INI,invalid,INI,invalid,same correctness
+flag,Click,"""-1""",invalid,invalid,INI,invalid,INI,invalid,same correctness
+flag,Click,"""No""",off,invalid,INI,off,INI,off,same correctness
+flag,Click,"""YES""",on,invalid,INI,on,INI,on,same correctness
+flag,Click,"""Y""",on,invalid,INI,invalid,INI,invalid,same correctness
+flag,Click,"""N""",off,invalid,INI,invalid,INI,invalid,same correctness
+flag,Click,"""F""",off,invalid,INI,invalid,INI,invalid,same correctness
+flag,Click,"""T""",on,invalid,INI,invalid,INI,invalid,same correctness
+flag,Click,"""yEs""",on,invalid,INI,on,INI,on,same correctness
+flag,Click,"""oFf""",off,invalid,INI,off,INI,off,same correctness
+flag,Click,""" true """,on,invalid,INI,invalid,INI,invalid,same correctness
+flag,Click,""" false """,off,invalid,INI,invalid,INI,invalid,same correctness
+flag,Click,""" 1""",on,invalid,INI,invalid,INI,invalid,same correctness
+flag,Click,"""0 """,off,invalid,INI,invalid,INI,invalid,same correctness
+flag,Click,""" """,off,invalid,INI,invalid,INI,invalid,same correctness
+flag,Click,"""enabled""",invalid,invalid,INI,invalid,INI,invalid,same correctness
+flag,Click,"""disabled""",invalid,invalid,INI,invalid,INI,invalid,same correctness
+flag,Click,"""none""",invalid,invalid,INI,invalid,INI,invalid,same correctness
+flag,Django,"""True""",on,on,Click,on,Click,on,same correctness
+flag,Django,"""FALSE""",off,off,Click,off,Click,off,same correctness
+flag,Django,"""on""",on,invalid,Click,on,Click,on,same correctness
+flag,Django,"""OFF""",on,invalid,Click,off,Click,off,same correctness
+flag,Django,"""1""",on,invalid,Click,on,Click,on,same correctness
+flag,Django,"""00""",on,invalid,Click,invalid,Click,invalid,same correctness
+flag,Django,"""+1""",on,invalid,Click,invalid,Click,invalid,same correctness
+flag,Django,"""-1""",on,invalid,Click,invalid,Click,invalid,same correctness
+flag,Django,"""No""",on,invalid,Click,off,Click,off,same correctness
+flag,Django,"""YES""",on,invalid,Click,on,Click,on,same correctness
+flag,Django,"""Y""",on,invalid,Click,on,Click,on,same correctness
+flag,Django,"""N""",on,invalid,Click,off,Click,off,same correctness
+flag,Django,"""F""",on,invalid,Click,off,Click,off,same correctness
+flag,Django,"""T""",on,invalid,Click,on,Click,on,same correctness
+flag,Django,"""yEs""",on,invalid,Click,on,Click,on,same correctness
+flag,Django,"""oFf""",on,invalid,Click,off,Click,off,same correctness
+flag,Django,""" true """,on,invalid,Click,on,Click,on,same correctness
+flag,Django,""" false """,on,invalid,Click,off,Click,off,same correctness
+flag,Django,""" 1""",on,invalid,Click,on,Click,on,same correctness
+flag,Django,"""0 """,on,invalid,Click,off,Click,off,same correctness
+flag,Django,""" """,on,invalid,Click,off,Click,off,same correctness
+flag,Django,"""enabled""",on,invalid,Click,invalid,Click,invalid,same correctness
+flag,Django,"""disabled""",on,invalid,Click,invalid,Click,invalid,same correctness
+flag,Django,"""none""",on,invalid,Click,invalid,Click,invalid,same correctness
+flag,Git,"""True""",on,on,Django,on,INI,on,same correctness
+flag,Git,"""FALSE""",off,off,Django,off,INI,off,same correctness
+flag,Git,"""on""",on,invalid,Django,on,INI,on,same correctness
+flag,Git,"""OFF""",off,invalid,Django,on,INI,off,fixed
+flag,Git,"""1""",on,invalid,Django,on,INI,on,same correctness
+flag,Git,"""00""",off,invalid,Django,on,INI,invalid,same correctness
+flag,Git,"""+1""",on,invalid,Django,on,INI,invalid,lost
+flag,Git,"""-1""",on,invalid,Django,on,INI,invalid,lost
+flag,Git,"""No""",off,invalid,Django,on,INI,off,fixed
+flag,Git,"""YES""",on,invalid,Django,on,INI,on,same correctness
+flag,Git,"""Y""",invalid,invalid,Django,on,INI,invalid,fixed
+flag,Git,"""N""",invalid,invalid,Django,on,INI,invalid,fixed
+flag,Git,"""F""",invalid,invalid,Django,on,INI,invalid,fixed
+flag,Git,"""T""",invalid,invalid,Django,on,INI,invalid,fixed
+flag,Git,"""yEs""",on,invalid,Django,on,INI,on,same correctness
+flag,Git,"""oFf""",off,invalid,Django,on,INI,off,fixed
+flag,Git,""" true """,invalid,invalid,Django,on,INI,invalid,fixed
+flag,Git,""" false """,invalid,invalid,Django,on,INI,invalid,fixed
+flag,Git,""" 1""",on,invalid,Django,on,INI,invalid,lost
+flag,Git,"""0 """,invalid,invalid,Django,on,INI,invalid,fixed
+flag,Git,""" """,invalid,invalid,Django,on,INI,invalid,fixed
+flag,Git,"""enabled""",invalid,invalid,Django,on,INI,invalid,fixed
+flag,Git,"""disabled""",invalid,invalid,Django,on,INI,invalid,fixed
+flag,Git,"""none""",invalid,invalid,Django,on,INI,invalid,fixed
+flag,Pydantic,"""True""",on,on,Git,on,Click,on,same correctness
+flag,Pydantic,"""FALSE""",off,off,Git,off,Click,off,same correctness
+flag,Pydantic,"""on""",on,invalid,Git,on,Click,on,same correctness
+flag,Pydantic,"""OFF""",off,invalid,Git,off,Click,off,same correctness
+flag,Pydantic,"""1""",on,invalid,Git,on,Click,on,same correctness
+flag,Pydantic,"""00""",invalid,invalid,Git,off,Click,invalid,fixed
+flag,Pydantic,"""+1""",invalid,invalid,Git,on,Click,invalid,fixed
+flag,Pydantic,"""-1""",invalid,invalid,Git,on,Click,invalid,fixed
+flag,Pydantic,"""No""",off,invalid,Git,off,Click,off,same correctness
+flag,Pydantic,"""YES""",on,invalid,Git,on,Click,on,same correctness
+flag,Pydantic,"""Y""",on,invalid,Git,invalid,Click,on,fixed
+flag,Pydantic,"""N""",off,invalid,Git,invalid,Click,off,fixed
+flag,Pydantic,"""F""",off,invalid,Git,invalid,Click,off,fixed
+flag,Pydantic,"""T""",on,invalid,Git,invalid,Click,on,fixed
+flag,Pydantic,"""yEs""",on,invalid,Git,on,Click,on,same correctness
+flag,Pydantic,"""oFf""",off,invalid,Git,off,Click,off,same correctness
+flag,Pydantic,""" true """,invalid,invalid,Git,invalid,Click,on,lost
+flag,Pydantic,""" false """,invalid,invalid,Git,invalid,Click,off,lost
+flag,Pydantic,""" 1""",invalid,invalid,Git,on,Click,on,same correctness
+flag,Pydantic,"""0 """,invalid,invalid,Git,invalid,Click,off,lost
+flag,Pydantic,""" """,invalid,invalid,Git,invalid,Click,off,lost
+flag,Pydantic,"""enabled""",invalid,invalid,Git,invalid,Click,invalid,same correctness
+flag,Pydantic,"""disabled""",invalid,invalid,Git,invalid,Click,invalid,same correctness
+flag,Pydantic,"""none""",invalid,invalid,Git,invalid,Click,invalid,same correctness
+flag,Marshmallow,"""True""",on,on,Pydantic,on,Pydantic,on,same correctness
+flag,Marshmallow,"""FALSE""",off,off,Pydantic,off,Pydantic,off,same correctness
+flag,Marshmallow,"""on""",on,invalid,Pydantic,on,Pydantic,on,same correctness
+flag,Marshmallow,"""OFF""",off,invalid,Pydantic,off,Pydantic,off,same correctness
+flag,Marshmallow,"""1""",on,invalid,Pydantic,on,Pydantic,on,same correctness
+flag,Marshmallow,"""00""",invalid,invalid,Pydantic,invalid,Pydantic,invalid,same correctness
+flag,Marshmallow,"""+1""",invalid,invalid,Pydantic,invalid,Pydantic,invalid,same correctness
+flag,Marshmallow,"""-1""",invalid,invalid,Pydantic,invalid,Pydantic,invalid,same correctness
+flag,Marshmallow,"""No""",off,invalid,Pydantic,off,Pydantic,off,same correctness
+flag,Marshmallow,"""YES""",on,invalid,Pydantic,on,Pydantic,on,same correctness
+flag,Marshmallow,"""Y""",on,invalid,Pydantic,on,Pydantic,on,same correctness
+flag,Marshmallow,"""N""",off,invalid,Pydantic,off,Pydantic,off,same correctness
+flag,Marshmallow,"""F""",off,invalid,Pydantic,off,Pydantic,off,same correctness
+flag,Marshmallow,"""T""",on,invalid,Pydantic,on,Pydantic,on,same correctness
+flag,Marshmallow,"""yEs""",invalid,invalid,Pydantic,on,Pydantic,on,same correctness
+flag,Marshmallow,"""oFf""",invalid,invalid,Pydantic,off,Pydantic,off,same correctness
+flag,Marshmallow,""" true """,invalid,invalid,Pydantic,invalid,Pydantic,invalid,same correctness
+flag,Marshmallow,""" false """,invalid,invalid,Pydantic,invalid,Pydantic,invalid,same correctness
+flag,Marshmallow,""" 1""",invalid,invalid,Pydantic,invalid,Pydantic,invalid,same correctness
+flag,Marshmallow,"""0 """,invalid,invalid,Pydantic,invalid,Pydantic,invalid,same correctness
+flag,Marshmallow,""" """,invalid,invalid,Pydantic,invalid,Pydantic,invalid,same correctness
+flag,Marshmallow,"""enabled""",invalid,invalid,Pydantic,invalid,Pydantic,invalid,same correctness
+flag,Marshmallow,"""disabled""",invalid,invalid,Pydantic,invalid,Pydantic,invalid,same correctness
+flag,Marshmallow,"""none""",invalid,invalid,Pydantic,invalid,Pydantic,invalid,same correctness
+integer,SQLite,3,3,3,Timedelta,3,Timedelta,3,same correctness
+integer,SQLite,-3,-3,-3,Timedelta,-3,Timedelta,-3,same correctness
+integer,SQLite,3.25,3,3,Timedelta,3,Timedelta,3,same correctness
+integer,SQLite,-3.25,-3,-3,Timedelta,-3,Timedelta,-3,same correctness
+integer,SQLite,3.5,4,3,Timedelta,4,Timedelta,4,same correctness
+integer,SQLite,-3.5,-4,-3,Timedelta,-4,Timedelta,-4,same correctness
+integer,SQLite,3.75,4,3,Timedelta,4,Timedelta,4,same correctness
+integer,SQLite,-3.75,-4,-3,Timedelta,-4,Timedelta,-4,same correctness
+integer,SQLite,4,4,4,Timedelta,4,Timedelta,4,same correctness
+integer,SQLite,-4,-4,-4,Timedelta,-4,Timedelta,-4,same correctness
+integer,SQLite,4.25,4,4,Timedelta,4,Timedelta,4,same correctness
+integer,SQLite,-4.25,-4,-4,Timedelta,-4,Timedelta,-4,same correctness
+integer,SQLite,4.5,5,4,Timedelta,4,Timedelta,4,same correctness
+integer,SQLite,-4.5,-5,-4,Timedelta,-4,Timedelta,-4,same correctness
+integer,SQLite,4.75,5,4,Timedelta,5,Timedelta,5,same correctness
+integer,SQLite,-4.75,-5,-4,Timedelta,-5,Timedelta,-5,same correctness
+integer,SQLite,9.5,10,9,Timedelta,10,Timedelta,10,same correctness
+integer,SQLite,-9.5,-10,-9,Timedelta,-10,Timedelta,-10,same correctness
+integer,SQLite,10.5,11,10,Timedelta,10,Timedelta,10,same correctness
+integer,SQLite,-10.5,-11,-10,Timedelta,-10,Timedelta,-10,same correctness
+integer,SQLite,99.5,100,99,Timedelta,100,Timedelta,100,same correctness
+integer,SQLite,-99.5,-100,-99,Timedelta,-100,Timedelta,-100,same correctness
+integer,SQLite,100.5,101,100,Timedelta,100,Timedelta,100,same correctness
+integer,SQLite,-100.5,-101,-100,Timedelta,-100,Timedelta,-100,same correctness
+integer,Pillow,3,3,3,SQLite,3,Default,3,same correctness
+integer,Pillow,-3,-3,-3,SQLite,-3,Default,-3,same correctness
+integer,Pillow,3.25,3,3,SQLite,3,Default,3,same correctness
+integer,Pillow,-3.25,-3,-3,SQLite,-3,Default,-3,same correctness
+integer,Pillow,3.5,3,3,SQLite,4,Default,3,fixed
+integer,Pillow,-3.5,-3,-3,SQLite,-4,Default,-3,fixed
+integer,Pillow,3.75,3,3,SQLite,4,Default,3,fixed
+integer,Pillow,-3.75,-3,-3,SQLite,-4,Default,-3,fixed
+integer,Pillow,4,4,4,SQLite,4,Default,4,same correctness
+integer,Pillow,-4,-4,-4,SQLite,-4,Default,-4,same correctness
+integer,Pillow,4.25,4,4,SQLite,4,Default,4,same correctness
+integer,Pillow,-4.25,-4,-4,SQLite,-4,Default,-4,same correctness
+integer,Pillow,4.5,4,4,SQLite,5,Default,4,fixed
+integer,Pillow,-4.5,-4,-4,SQLite,-5,Default,-4,fixed
+integer,Pillow,4.75,4,4,SQLite,5,Default,4,fixed
+integer,Pillow,-4.75,-4,-4,SQLite,-5,Default,-4,fixed
+integer,Pillow,9.5,9,9,SQLite,10,Default,9,fixed
+integer,Pillow,-9.5,-9,-9,SQLite,-10,Default,-9,fixed
+integer,Pillow,10.5,10,10,SQLite,11,Default,10,fixed
+integer,Pillow,-10.5,-10,-10,SQLite,-11,Default,-10,fixed
+integer,Pillow,99.5,99,99,SQLite,100,Default,99,fixed
+integer,Pillow,-99.5,-99,-99,SQLite,-100,Default,-99,fixed
+integer,Pillow,100.5,100,100,SQLite,101,Default,100,fixed
+integer,Pillow,-100.5,-100,-100,SQLite,-101,Default,-100,fixed
+integer,Node,3,3,3,Pillow,3,Pillow,3,same correctness
+integer,Node,-3,-3,-3,Pillow,-3,Pillow,-3,same correctness
+integer,Node,3.25,3,3,Pillow,3,Pillow,3,same correctness
+integer,Node,-3.25,-3,-3,Pillow,-3,Pillow,-3,same correctness
+integer,Node,3.5,4,3,Pillow,3,Pillow,3,same correctness
+integer,Node,-3.5,-3,-3,Pillow,-3,Pillow,-3,same correctness
+integer,Node,3.75,4,3,Pillow,3,Pillow,3,same correctness
+integer,Node,-3.75,-4,-3,Pillow,-3,Pillow,-3,same correctness
+integer,Node,4,4,4,Pillow,4,Pillow,4,same correctness
+integer,Node,-4,-4,-4,Pillow,-4,Pillow,-4,same correctness
+integer,Node,4.25,4,4,Pillow,4,Pillow,4,same correctness
+integer,Node,-4.25,-4,-4,Pillow,-4,Pillow,-4,same correctness
+integer,Node,4.5,5,4,Pillow,4,Pillow,4,same correctness
+integer,Node,-4.5,-4,-4,Pillow,-4,Pillow,-4,same correctness
+integer,Node,4.75,5,4,Pillow,4,Pillow,4,same correctness
+integer,Node,-4.75,-5,-4,Pillow,-4,Pillow,-4,same correctness
+integer,Node,9.5,10,9,Pillow,9,Pillow,9,same correctness
+integer,Node,-9.5,-9,-9,Pillow,-9,Pillow,-9,same correctness
+integer,Node,10.5,11,10,Pillow,10,Pillow,10,same correctness
+integer,Node,-10.5,-10,-10,Pillow,-10,Pillow,-10,same correctness
+integer,Node,99.5,100,99,Pillow,99,Pillow,99,same correctness
+integer,Node,-99.5,-99,-99,Pillow,-99,Pillow,-99,same correctness
+integer,Node,100.5,101,100,Pillow,100,Pillow,100,same correctness
+integer,Node,-100.5,-100,-100,Pillow,-100,Pillow,-100,same correctness
+integer,DuckDB,3,3,3,Node,3,Timedelta,3,same correctness
+integer,DuckDB,-3,-3,-3,Node,-3,Timedelta,-3,same correctness
+integer,DuckDB,3.25,3,3,Node,3,Timedelta,3,same correctness
+integer,DuckDB,-3.25,-3,-3,Node,-3,Timedelta,-3,same correctness
+integer,DuckDB,3.5,4,3,Node,4,Timedelta,4,same correctness
+integer,DuckDB,-3.5,-4,-3,Node,-3,Timedelta,-4,fixed
+integer,DuckDB,3.75,4,3,Node,4,Timedelta,4,same correctness
+integer,DuckDB,-3.75,-4,-3,Node,-4,Timedelta,-4,same correctness
+integer,DuckDB,4,4,4,Node,4,Timedelta,4,same correctness
+integer,DuckDB,-4,-4,-4,Node,-4,Timedelta,-4,same correctness
+integer,DuckDB,4.25,4,4,Node,4,Timedelta,4,same correctness
+integer,DuckDB,-4.25,-4,-4,Node,-4,Timedelta,-4,same correctness
+integer,DuckDB,4.5,4,4,Node,5,Timedelta,4,fixed
+integer,DuckDB,-4.5,-4,-4,Node,-4,Timedelta,-4,same correctness
+integer,DuckDB,4.75,5,4,Node,5,Timedelta,5,same correctness
+integer,DuckDB,-4.75,-5,-4,Node,-5,Timedelta,-5,same correctness
+integer,DuckDB,9.5,10,9,Node,10,Timedelta,10,same correctness
+integer,DuckDB,-9.5,-10,-9,Node,-9,Timedelta,-10,fixed
+integer,DuckDB,10.5,10,10,Node,11,Timedelta,10,fixed
+integer,DuckDB,-10.5,-10,-10,Node,-10,Timedelta,-10,same correctness
+integer,DuckDB,99.5,100,99,Node,100,Timedelta,100,same correctness
+integer,DuckDB,-99.5,-100,-99,Node,-99,Timedelta,-100,fixed
+integer,DuckDB,100.5,100,100,Node,101,Timedelta,100,fixed
+integer,DuckDB,-100.5,-100,-100,Node,-100,Timedelta,-100,same correctness

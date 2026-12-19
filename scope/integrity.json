@@ -1,0 +1,22 @@
+{
+  "adapters.py": "ef96db9003015b07b0fdfc64df3177ce493f37df20ecd793e3ee824715730ae1",
+  "cases.py": "c5e53d4d20a78cc3f2aaeb3e3f4b87a0a82f3eb3bc9e314be426917f930813c6",
+  "choose.py": "d392194c87623a7ad4050cd9d0ae0aa8eae46ccb6d5db9edd71f4813cc25e8cf",
+  "collect.py": "7932aac920bb647a5fa9ee908673ddde7ff14fa04892f413d45392d516ad842c",
+  "test_scope.py": "bc841877d5f7f80f4c8133b0b077b5046f036cb8ed198b21ab756af38534d6f2",
+  "replay.py": "4eec07c2396c016470ffb134f904a15f515352b4d68deb3fcb35da45635e06da",
+  "protocol.md": "968f827b807fefc0bf0a3120be1892ad87eb2914fac8b49ebdb663efb65141d9",
+  "requirements.txt": "1554845e86eabc5ff756e667d5151ae9c9fcd757d7ac937514818a1abee97543",
+  "sources.json": "1a469e7d0dd717ab007db786479a6504deb085693361a6293fe52a39710ac8bb",
+  "freeze.json": "6e1e8014720031eb7d8b03c3fbc51817a70236dacb2b83efcd8993ff5c4200e1",
+  "data.json": "03726d0d5da29685b731e042ef7fcb5acdb97d1092f7b7db243187b37a4979ba",
+  "summary.json": "3b3bf1180e591f670b1ff5feee8bf73f1fee46325439cbc4e76d1277ab492166",
+  "pairs.csv": "84d9dea3b720e9dfffa5d0758d0e7add491095a642db81c1343131b22345a49f",
+  "scores.csv": "64b32b01dbd1c2380edf6bf5ddc3dfb480d4050ab30def68fae6d8328ef791e0",
+  "external.py": "2f491b2a115429f5bfb69f3b10fb0c786ac4914d4a5fd9225ad3da222a9d2f02",
+  "provenance.json": "eddd1816c39aa2b0e829543abc9b9631eda41127f003788ad9ea20b0e8da2bf1",
+  "upstream.json": "d841aa2bec7a380c034b63638f7042fc2135681e9869e1ba5024a9bb7f88de42",
+  "upstream_cases.json": "08cd593434ae4237c48ebb6fe8813e2fa167ddfd10f9134ce5d05307568661ee",
+  "verify_live.py": "4753cfac3f6498190de00e928bb7d2743ce284f4a4be935bd959efdba4c173d3",
+  "verify_package.py": "6a6c5b7089292bef3693fa3a903df6d7a1501e6920f90be1b0e578abb05ad644"
+}

@@ -1,0 +1,251 @@
+{
+  "flag": {
+    "seed": "INI",
+    "rounds": [
+      {
+        "id": "Click",
+        "previous": "INI",
+        "selected": "INI",
+        "probes": [
+          [
+            "off",
+            "off"
+          ],
+          [
+            "true",
+            "on"
+          ]
+        ],
+        "default": 16,
+        "last": 9,
+        "active": 9,
+        "first": 9,
+        "random_sum": 594,
+        "fixed": 0,
+        "lost": 0,
+        "oracle": 9
+      },
+      {
+        "id": "Django",
+        "previous": "Click",
+        "selected": "Click",
+        "probes": [
+          [
+            "off",
+            "on"
+          ],
+          [
+            "0",
+            "off"
+          ]
+        ],
+        "default": 22,
+        "last": 14,
+        "active": 14,
+        "first": 14,
+        "random_sum": 924,
+        "fixed": 0,
+        "lost": 0,
+        "oracle": 14
+      },
+      {
+        "id": "Git",
+        "previous": "Django",
+        "selected": "INI",
+        "probes": [
+          [
+            "off",
+            "off"
+          ],
+          [
+            "t",
+            "invalid"
+          ]
+        ],
+        "default": 11,
+        "last": 15,
+        "active": 4,
+        "first": 15,
+        "random_sum": 743,
+        "fixed": 14,
+        "lost": 3,
+        "oracle": 4
+      },
+      {
+        "id": "Pydantic",
+        "previous": "Git",
+        "selected": "Click",
+        "probes": [
+          [
+            "off",
+            "off"
+          ],
+          [
+            "t",
+            "on"
+          ]
+        ],
+        "default": 11,
+        "last": 8,
+        "active": 5,
+        "first": 8,
+        "random_sum": 507,
+        "fixed": 7,
+        "lost": 4,
+        "oracle": 4
+      },
+      {
+        "id": "Marshmallow",
+        "previous": "Pydantic",
+        "selected": "Pydantic",
+        "probes": [
+          [
+            "off",
+            "off"
+          ],
+          [
+            "t",
+            "on"
+          ]
+        ],
+        "default": 9,
+        "last": 2,
+        "active": 2,
+        "first": 2,
+        "random_sum": 132,
+        "fixed": 0,
+        "lost": 0,
+        "oracle": 2
+      }
+    ],
+    "totals": {
+      "default": 69,
+      "last": 48,
+      "active": 34,
+      "first": 48,
+      "random_sum": 2900,
+      "fixed": 21,
+      "lost": 7,
+      "oracle": 33,
+      "test_count": 120
+    },
+    "permutations": {
+      "better": 694,
+      "tied": 17,
+      "worse": 9
+    }
+  },
+  "integer": {
+    "seed": "Timedelta",
+    "rounds": [
+      {
+        "id": "SQLite",
+        "previous": "Timedelta",
+        "selected": "Timedelta",
+        "probes": [
+          [
+            -1.5,
+            -2
+          ],
+          [
+            -2.5,
+            -3
+          ]
+        ],
+        "default": 16,
+        "last": 6,
+        "active": 6,
+        "first": 6,
+        "random_sum": 396,
+        "fixed": 0,
+        "lost": 0,
+        "oracle": 6
+      },
+      {
+        "id": "Pillow",
+        "previous": "SQLite",
+        "selected": "Default",
+        "probes": [
+          [
+            -2.5,
+            -2
+          ],
+          [
+            -1.5,
+            -1
+          ]
+        ],
+        "default": 0,
+        "last": 16,
+        "active": 0,
+        "first": 0,
+        "random_sum": 316,
+        "fixed": 16,
+        "lost": 0,
+        "oracle": 0
+      },
+      {
+        "id": "Node",
+        "previous": "Pillow",
+        "selected": "Pillow",
+        "probes": [
+          [
+            -1.5,
+            -1
+          ],
+          [
+            -2.5,
+            -2
+          ]
+        ],
+        "default": 10,
+        "last": 10,
+        "active": 10,
+        "first": 10,
+        "random_sum": 516,
+        "fixed": 0,
+        "lost": 0,
+        "oracle": 6
+      },
+      {
+        "id": "DuckDB",
+        "previous": "Node",
+        "selected": "Timedelta",
+        "probes": [
+          [
+            -1.5,
+            -2
+          ],
+          [
+            -2.5,
+            -2
+          ]
+        ],
+        "default": 10,
+        "last": 6,
+        "active": 0,
+        "first": 0,
+        "random_sum": 388,
+        "fixed": 6,
+        "lost": 0,
+        "oracle": 0
+      }
+    ],
+    "totals": {
+      "default": 36,
+      "last": 38,
+      "active": 16,
+      "first": 16,
+      "random_sum": 1616,
+      "fixed": 22,
+      "lost": 0,
+      "oracle": 12,
+      "test_count": 96
+    },
+    "permutations": {
+      "better": 108,
+      "worse": 12
+    }
+  },
+  "expand": true
+}

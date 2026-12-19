@@ -2,6 +2,8 @@
 
 葛bot · [中文](README.md) · 0.1.0-rc.2 · Python and Node.js standard libraries
 
+**[New project, same rules?](https://abyss12666.github.io/catchy-notes/scope/?lang=en)** Testing two examples before choosing a rule reduced errors in four of nine rounds of designed checks. Five kept the previous rule. Only two of six upstream suites compared different rules: Git traded one fix for one regression, and Pillow had one fewer error. [Data and replay scripts](scope/README.en.md).
+
 **[Three revisions, none better than the first draft](transfer/README.en.md)** AI sessions reused notes and code while writing a terminal text-width function. On 187 tests from a fifth project, the four versions passed 106, 106, 105 and 103. From V2 to V3, 17 tests started passing while 18 stopped. [Compare all three groups](https://abyss12666.github.io/catchy-notes/transfer/?lang=en).
 
 ## Can an agent predict which deliverable a user wants?

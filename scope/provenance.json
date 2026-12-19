@@ -1,0 +1,66 @@
+{
+  "runtime": {
+    "python": "3.14.6",
+    "git": "2.56.1.windows.1",
+    "node": "v26.13.1",
+    "package_lock": "requirements.txt"
+  },
+  "upstream_source_snapshots": {
+    "Click": {
+      "repository": "pallets/click",
+      "commit": "656c391b60c93f2cb052967f7e9c66a8d678900d",
+      "path": "tests/test_options.py",
+      "sha256": "e11cafbbbd65ab881d930a9381cd6f3cd387cbc866e4dac7155ea91d8a8e59ea",
+      "raw_snapshot": "https://raw.githubusercontent.com/pallets/click/656c391b60c93f2cb052967f7e9c66a8d678900d/tests/test_options.py"
+    },
+    "Django": {
+      "repository": "django/django",
+      "commit": "75c356457b9c742933124e6dc2eb7422135c5c30",
+      "path": "tests/forms_tests/field_tests/test_booleanfield.py",
+      "sha256": "53c21344994243682c1304750660090023a47f1cb5997f62ec1ebf1328655738",
+      "raw_snapshot": "https://raw.githubusercontent.com/django/django/75c356457b9c742933124e6dc2eb7422135c5c30/tests/forms_tests/field_tests/test_booleanfield.py"
+    },
+    "Git": {
+      "repository": "git/git",
+      "commit": "2b8f67cf026274450a444a363100d33b45040298",
+      "path": "t/t1300-config.sh",
+      "sha256": "d2ca8050a2b5a53c2d43027cedf2689d273f6c79bf6f1546ce096bf07daf9b1a",
+      "raw_snapshot": "https://raw.githubusercontent.com/git/git/2b8f67cf026274450a444a363100d33b45040298/t/t1300-config.sh"
+    },
+    "Marshmallow": {
+      "repository": "marshmallow-code/marshmallow",
+      "commit": "6467453a50008eb489713c61875ba6645646b305",
+      "path": "tests/test_deserialization.py",
+      "sha256": "0619e79e2920e78c422476e296d071522e09015d8faf44eb83dd2040dcb5f2e5",
+      "raw_snapshot": "https://raw.githubusercontent.com/marshmallow-code/marshmallow/6467453a50008eb489713c61875ba6645646b305/tests/test_deserialization.py"
+    },
+    "Node": {
+      "repository": "tc39/test262",
+      "commit": "2d7b22ad527737bf5017469aacffb5fa7ba19c60",
+      "path": "test/built-ins/Math/round/S15.8.2.15_A6.js",
+      "sha256": "beb387d0b89a442016df752bc514dc010ee22998bf40f8a7c4c5682a6f78ee0e",
+      "raw_snapshot": "https://raw.githubusercontent.com/tc39/test262/2d7b22ad527737bf5017469aacffb5fa7ba19c60/test/built-ins/Math/round/S15.8.2.15_A6.js"
+    },
+    "Pillow": {
+      "repository": "python-pillow/Pillow",
+      "commit": "608f8d9a347c44506463403db866fd8661f8b0d1",
+      "path": "Tests/test_image_convert.py",
+      "sha256": "0e8b1297539913392f89939514a54498c164ea7da486816fc0f0c0647c91d11a",
+      "raw_snapshot": "https://raw.githubusercontent.com/python-pillow/Pillow/608f8d9a347c44506463403db866fd8661f8b0d1/Tests/test_image_convert.py"
+    },
+    "Pydantic": {
+      "repository": "pydantic/pydantic",
+      "commit": "779f9c03144d2732b0d7ec792b6a6507525ae098",
+      "path": "tests/test_types.py",
+      "sha256": "be8c36d6b5adc33b920cc7cb2e9f087701a3af182219eff67bde4894aa8c63c1",
+      "raw_snapshot": "https://raw.githubusercontent.com/pydantic/pydantic/779f9c03144d2732b0d7ec792b6a6507525ae098/tests/test_types.py"
+    },
+    "Timedelta": {
+      "repository": "python/cpython",
+      "commit": "1150984f40090f2cfc7a6705a2a912990d18f947",
+      "path": "Lib/test/datetimetester.py",
+      "sha256": "4a29fab73c0ade0025ac38a1def042d5a7ac2c11c289c2d9d1c8cb9f0662e255",
+      "raw_snapshot": "https://raw.githubusercontent.com/python/cpython/1150984f40090f2cfc7a6705a2a912990d18f947/Lib/test/datetimetester.py"
+    }
+  }
+}
