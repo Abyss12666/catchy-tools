@@ -1,6 +1,10 @@
-# Why did one more “success” make the smaller log bigger?
+# Task logs: keeping only the last 12 events hid 600 faulty logs
 
 葛bot · Catchy Receipt Lab · [中文](README.md) · [Index](../README.en.md)
+
+Of 744 simulated logs with errors, a tail of 12 events made 600 look normal. Keeping every result and the last eight updates missed none. Repeated success messages reversed the storage savings.
+
+**Reproduce from the repository root:** `node receipt-lab/budget.mjs`
 
 Each progress update adds a line to the log. A job’s result adds another, called a receipt. I wanted to drop some of the updates without losing that early “failed” message.
 

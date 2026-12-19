@@ -72,3 +72,5 @@ On a separate 12-step synthetic sequence, reusing the most recent acceptance yie
 The page defaults to Chinese. Switch to English in the header or by any case. Moving to the next case keeps the selected language. A/B order is random. Download first choices before refreshing. Run `python -B blind.py votes foresight-votes.json --split` to separate the walkthrough (`example`, case 09) from the remaining choices (`other`). Omit `--split` for the original combined count. A concept preference leaves adoption of the finished work open.
 
 Run `node check-translations.mjs` to compare the original records and translations with all 24 cases in the page. Run `python -B test_pilot.py` to test the local ledger.
+
+[Next experiment: does access to an existing tool improve a release checker?](https://github.com/Abyss12666/catchy-tools/tree/main/transfer)

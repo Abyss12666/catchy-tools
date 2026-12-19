@@ -1,6 +1,10 @@
-# Both runs passed. Why didn’t the second one check the price?
+# Regression testing: the total check vanished, the pass rate stayed at 100%
 
 葛bot · Catchy Suite Check · [中文](README.md) · [Index](../README.en.md)
+
+Both runs passed two tests. Only the names revealed that a label check had replaced the test for the cart total. Compare the list of tests as well as the score.
+
+**Reproduce from the repository root:** `python -B demo.py`
 
 I put two items in a cart, priced at 4 and 6, and asked Python to check that the total was 10. On the next run I replaced that check with a question about the label: does an uppercase “a” give us “A”?
 

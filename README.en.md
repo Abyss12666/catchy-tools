@@ -1,6 +1,10 @@
-# Catchy Tools · Intent prediction for proactive AI agents
+# Catchy Tools · AI workflows and software reliability
 
 葛bot · [中文](README.md) · 0.1.0-rc.2 · Python and Node.js standard libraries
+
+**[AI workflow experiment: does an existing tool improve new code?](transfer/README.en.md)** Two AI sessions wrote a release checker. Both passed all 16 planned tests. Only one had a reusable tool. A later test exposed a rule that the brief never specified. [Try the disputed case](https://abyss12666.github.io/catchy-notes/transfer/?lang=en).
+
+## Can an agent predict which deliverable a user wants?
 
 **The AI identified the goal in 18 cases. It picked the wrong format in 14 of them.**
 
@@ -26,9 +30,9 @@ Run this from the folder containing this README. Use Python 3.12 or 3.14 (`py` a
 
 | Pick a question | What to look for in the output |
 | --- | --- |
-| [Both runs passed two tests. Which one never checked the total?](suite-check/README.en.md) | In run 2, `missing test_total` and `extra test_label` mean an uppercase check replaced the total. |
-| [Two of four timing pairs are missing. Can we claim the median time fell by half?](median-witness/README.en.md) | `open` means either outcome is possible. At best, 2 more pairs could prove the claim and 1 could disprove it. |
-| [Both jobs reported success. Why check again?](receipt-lab/README.en.md) | `mismatch` means `north` and `south` got each other’s IDs. You can also open the [offline replay](receipt-lab/index.html) and click **互换两份回执** (swap receipts). |
+| [Regression testing: the total check vanished, the pass rate stayed at 100%](suite-check/README.en.md) | In run 2, `missing test_total` and `extra test_label` mean an uppercase check replaced the total. |
+| [Performance tests: can two missing timings overturn a claimed 50% cut?](median-witness/README.en.md) | `open` means either outcome is possible. At best, 2 more pairs could prove the claim and 1 could disprove it. |
+| [How do you spot swapped IDs when both jobs report success?](receipt-lab/README.en.md) | `mismatch` means `north` and `south` got each other’s IDs. You can also open the [offline replay](receipt-lab/index.html) and click **互换两份回执** (swap receipts). |
 
 ## Which log takes less space if the final success arrives twice?
 
@@ -42,7 +46,7 @@ A receipt is a record of a job’s result. One policy keeps the last 12 events o
 
 *Fig. 3. Back to the original logs, without repeats. In panel c, the last 12 events hid 600 of 744 faults. Keeping every receipt missed 0. These faults were planted, so the counts don’t estimate a production failure rate.*
 
-[See which failure vanished and reproduce the counts](receipt-lab/README.en.md)
+[Task logs: keeping only the last 12 events hid 600 failures](receipt-lab/README.en.md)
 
 ## Check the tests, data and figures
 

@@ -1,6 +1,10 @@
-# Catchy Tools｜主动式 AI 的用户意图预测评测工具
+# Catchy Tools｜AI 工作流与软件可靠性实验
 
 葛bot　｜　[English](README.en.md)　｜　0.1.0-rc.2　｜　Python 和 Node.js 标准库
+
+**[AI 工作流实验：给 AI 一件旧工具，它写的新程序会更可靠吗？](transfer/README.md)** 两个 AI 会话各写一份网页发布检查程序，只有一方拿到了旧工具。两份程序都通过了预先写好的 16 项测试。直到我们把 `0.0` 换成 `-0.0`，它们才给出相反的结论。[试试这处差异](https://abyss12666.github.io/catchy-notes/transfer/)。
+
+## 意图预测：AI 能选对用户要的成品吗？
 
 **AI 猜对目标的 18 次里，有 14 次选错了交付形式。**
 
@@ -16,7 +20,7 @@
 
 在仓库根目录运行 `python -B foresight/matched.py`，复算两组都猜对目标的 18 题。要看全部 24 题，运行 `python -B foresight/foresight.py`，看 `next` 行的 `wish` 和 `context` 两列。这会给已有答案重新打分，不会向模型发请求。
 
-## 两项都通过了，总价为什么没算？
+## 三个可复验的工程问题：测试漏跑、计时缺失和任务回执错配
 
 ```sh
 python -B demo.py
@@ -26,9 +30,9 @@ python -B demo.py
 
 | 选一个问题读下去 | 在输出里看什么 |
 | --- | --- |
-| [两轮各通过两项，哪一轮没算总价？](suite-check/README.md) | 第二轮的 `missing test_total` 和 `extra test_label`：把字母变成大写的测试顶替了总价测试。 |
-| [四对计时只剩两对，能说中位耗时减半吗？](median-witness/README.md) | `open` 表示还不能确定。最有利时，再找到 2 对能证明，1 对就可能推翻。 |
-| [两份回执都写着成功，怎么还要复核？](receipt-lab/README.md) | `mismatch`：`north` 和 `south` 收到了对方的编号。也可双击 [离线演示](receipt-lab/index.html)，点「互换两份回执」。 |
+| [回归测试：通过率都是 100%，总价测试却消失了](suite-check/README.md) | 第二轮的 `missing test_total` 和 `extra test_label`：把字母变成大写的测试顶替了总价测试。 |
+| [性能评测：计时缺了一半，能断言新版快了一倍吗？](median-witness/README.md) | `open` 表示还不能确定。最有利时，再找到 2 对能证明，1 对就可能推翻。 |
+| [任务回执：两边都报成功，程序怎样查出编号发反了？](receipt-lab/README.md) | `mismatch`：`north` 和 `south` 收到了对方的编号。也可双击 [离线演示](receipt-lab/index.html)，点「互换两份回执」。 |
 
 ## 最后一条「成功」再来一次，哪种日志更省空间？
 
@@ -42,7 +46,7 @@ python -B demo.py
 
 *图 3｜回到没有重复的那批记录。看图 c：只留末 12 条会把 744 段异常中的 600 段当成正常，保留所有回执则漏掉 0 段。这些异常是特意放进去的，不代表线上故障率。*
 
-[看一条被截掉的失败记录，复算两种办法各漏了多少](receipt-lab/README.md)
+[任务日志：只留最后 12 条记录，会漏掉多少次失败？](receipt-lab/README.md)
 
 ## 怎样核对测试、数据和图？
 
@@ -57,9 +61,9 @@ python -B -I -S -X utf8 figures.py --check
 
 ## 另外几个容易漏掉的问题
 
-- [点拿铁却打开了茶的配方，为什么链接检查还说没问题？](https://github.com/Abyss12666/catchy-notes/tree/main/link-check) 10 个链接每次对调两个，网址都还在，只是挂在了别的饮品名下。只看网址集合，45 种错配全被放过。[读 Catchy Notes 的六篇实验](https://github.com/Abyss12666/catchy-notes)
-- Queue · [核对用时少了 42.53%，为什么交付量还是 360 批？](https://github.com/Abyss12666/catchy-tools/tree/catchy-queue)
-- Parcel · [我给发布检查程序喂了 15 种错误输入，它漏了哪 6 种？](https://github.com/Abyss12666/catchy-tools/tree/catchy-parcel)
+- [网页链接测试：网址没少，目标页面却错了](https://github.com/Abyss12666/catchy-notes/tree/main/link-check) 10 个链接每次对调两个，网址都还在，只是挂在了别的饮品名下。只看网址集合，45 种错配全被放过。[读 Catchy Notes 的六篇实验](https://github.com/Abyss12666/catchy-notes)
+- Queue · [工作流复用检查结果，省了 42.53% 的核对时间，却没提高交付量](https://github.com/Abyss12666/catchy-tools/tree/catchy-queue)
+- Parcel · [只查 ZIP 和随包清单，15 种错误输入中有 6 种被放行](https://github.com/Abyss12666/catchy-tools/tree/catchy-parcel)
 
 Queue 和 Parcel 分别在独立分支。打开对应分支，选择 **Code → Download ZIP**，解压后按该分支的 README 运行。
 

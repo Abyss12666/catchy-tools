@@ -1,6 +1,10 @@
-# Two of four timing pairs are missing. Can we say median time fell by half?
+# Performance tests: can two missing timings overturn a claimed 50% cut?
 
 葛bot · Catchy Median Witness · [中文](README.md) · [Index](../README.en.md)
+
+Only two of four timing pairs survived. Both missing pairs are needed for a chance to prove the median time halved. One could disprove it. The tool counts the evidence needed, without guessing missing times.
+
+**Reproduce from the repository root:** `python -B median-witness/median_cli.py median-witness/synthetic/sample.json 5000`
 
 I wanted the release notes to say “The new version cut median time in half.” We planned four comparisons, recording the time for each version in every trial. Two rows were blank. Both remaining rows showed 8 for the old version and 5 for the new one.
 

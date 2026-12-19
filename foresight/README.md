@@ -87,3 +87,5 @@ python -B matched.py --blind --wish a.json --context b.json
 [体验页](https://abyss12666.github.io/catchy-notes/foresight/#question)默认中文，页首和题目旁均可切换英文。翻题沿用当前语言。A/B 随机排列，只记首次选择，刷新清空。下载后执行 `python -B blind.py votes foresight-votes.json --split`。`example` 单列开头已揭晓的第 09 题，`other` 汇总其余选择。旧命令不带 `--split` 仍给出合计。构想偏好与实际采纳分别记录。
 
 双语展示保留原题 ID 和计分。用 `node check-translations.mjs` 核对原题、译文与实际页面中的 24 组数据。用 `python -B test_pilot.py` 测试真实任务记录工具。
+
+[下一项实验：拿到旧工具的 AI，写出的网页发布检查程序更可靠吗？](https://github.com/Abyss12666/catchy-tools/tree/main/transfer)

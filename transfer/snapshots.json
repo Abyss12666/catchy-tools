@@ -1,0 +1,78 @@
+{
+  "ref": [
+    {
+      "path": "https://abyss12666.github.io/catchy-notes/",
+      "status": 200,
+      "digest": "d913e83980d1f292fc0611699046f344b508f77d723f4eaa117fe7b6558f0827"
+    },
+    {
+      "path": "https://abyss12666.github.io/catchy-notes/foresight/52/index.html",
+      "status": 200,
+      "digest": "0a4e93b69855ecafb3611fc2ca253971b6dadce0cb8b097403f3f47969a55a33"
+    },
+    {
+      "path": "https://abyss12666.github.io/catchy-notes/foresight/52/",
+      "status": 200,
+      "digest": "0a4e93b69855ecafb3611fc2ca253971b6dadce0cb8b097403f3f47969a55a33"
+    },
+    {
+      "path": "https://abyss12666.github.io/catchy-notes/foresight/",
+      "status": 200,
+      "digest": "0a4e93b69855ecafb3611fc2ca253971b6dadce0cb8b097403f3f47969a55a33"
+    }
+  ],
+  "live": [
+    {
+      "path": "https://abyss12666.github.io/catchy-notes/foresight/52/",
+      "status": 200,
+      "digest": "0a4e93b69855ecafb3611fc2ca253971b6dadce0cb8b097403f3f47969a55a33"
+    },
+    {
+      "path": "https://abyss12666.github.io/catchy-notes/foresight/",
+      "status": 200,
+      "digest": "0a4e93b69855ecafb3611fc2ca253971b6dadce0cb8b097403f3f47969a55a33"
+    },
+    {
+      "path": "https://abyss12666.github.io/catchy-notes/",
+      "status": 200,
+      "digest": "d913e83980d1f292fc0611699046f344b508f77d723f4eaa117fe7b6558f0827"
+    },
+    {
+      "path": "https://abyss12666.github.io/catchy-notes/foresight/52/index.html",
+      "status": 200,
+      "digest": "0a4e93b69855ecafb3611fc2ca253971b6dadce0cb8b097403f3f47969a55a33"
+    }
+  ],
+  "injected": [
+    {
+      "path": "https://abyss12666.github.io/catchy-notes/foresight/52/",
+      "status": 200,
+      "digest": "0a4e93b69855ecafb3611fc2ca253971b6dadce0cb8b097403f3f47969a55a33"
+    },
+    {
+      "path": "https://abyss12666.github.io/catchy-notes/foresight/",
+      "status": 200,
+      "digest": "73180a2464ab0e9d0d18d8a8155b2106ee9093a333b9a77c08c5d88510df13bb"
+    },
+    {
+      "path": "https://abyss12666.github.io/catchy-notes/",
+      "status": 200,
+      "digest": "d913e83980d1f292fc0611699046f344b508f77d723f4eaa117fe7b6558f0827"
+    },
+    {
+      "path": "https://abyss12666.github.io/catchy-notes/foresight/52/index.html",
+      "status": 200,
+      "digest": "0a4e93b69855ecafb3611fc2ca253971b6dadce0cb8b097403f3f47969a55a33"
+    }
+  ],
+  "test": {
+    "a": [
+      true,
+      false
+    ],
+    "b": [
+      true,
+      false
+    ]
+  }
+}
