@@ -20,3 +20,9 @@ Try one bold, reversible prototype. Capture the forecast before the next turn, k
 在项目复核时运行 `python pilot.py --db <私有数据库路径> status`。有待核编号时，核对原预测与首次实质反馈，按 [PILOT.md](PILOT.md) 的 `resolve` 记录。新预测用 `register` 在收到反馈前登记。没有反馈保持未结，历史导入和新预测分开看。示范题和页面投票都不进这个分母。
 
 Read `status` at each review. Match the original forecast to the first relevant feedback before using `resolve`. Register a new forecast before the next response. The [ledger](PILOT.md) keeps historical imports separate. Page votes stay out of adoption counts.
+
+## 交付预演 / Before delivery
+
+从读者实际拿到的链接或文件开始。为最容易卡住的一步试做一个可以撤回的改动，找一个会让它失效的例子。用相同条件测原版和候选，执行[预演检查](REHEARSAL.md)。收到真实反馈后，再判断创意和整稿是否被采用。
+
+Start at the actual link or file. Build a reversible change for a likely sticking point. Test a counterexample. Compare both versions under the same conditions with the [rehearsal](REHEARSAL.md). Record adoption when feedback arrives.

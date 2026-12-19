@@ -1,14 +1,16 @@
 # Catchy Foresight · Intent inference and next-action evaluation for AI agents
 
-[Try the interactive lab](https://abyss12666.github.io/catchy-notes/foresight/?lang=en) · [中文](README.md) · [MIT](LICENSE)
+[Try the interactive lab](https://abyss12666.github.io/catchy-notes/foresight/50/?lang=en) · [中文](README.md) · [MIT](LICENSE)
 
 **The request-only run got the goal right 18 times. It missed the next step in 14 of them.**
 
-Both groups offered a trace to explain why an outdated rule ranked first. The developer wanted to turn reranking off and watch the results change. [Try the two switches](https://abyss12666.github.io/catchy-notes/foresight/?lang=en#case).
+Both groups offered a trace to explain why an outdated rule ranked first. The developer wanted to turn reranking off and watch the results change. [Try the two switches](https://abyss12666.github.io/catchy-notes/foresight/50/?lang=en#case).
 
 Only four of the 18 matched both the goal and the deliverable. Two more matched only the deliverable. That gives 6/24 format hits, versus 23/24 with context. One run per group, all synthetic.
 
 **We predicted our next review correctly and still had to rewrite the page.** We anticipated a request to test Foresight in our own workflow. The review also called for a clearer opening and consistent language across cases. We count this earlier forecast separately. The [local Python ledger](PILOT.md) records predictions, idea adoption, draft acceptance and rework independently.
+
+[体验预演 · Replay four changes](REHEARSAL.md)
 
 ![Catchy Foresight. 24 synthetic tasks with offline Python scoring.](cover-en.png)
 
@@ -26,7 +28,7 @@ Six phrases occur twice with different goals. Five pairs also change format. The
 
 These are single batches of 18 and 24 prompts. We shuffled each arm with seed 948, remapped IDs and expanded duplicates in the wish-only arm. Session differences, batch size and strong clues in the context limit inference. The scores measure agreement with one synthetic follow-up per row. We have no real adoption or quality estimates.
 
-**The shared miss** was retrieval debugging in c09. Both picked a trace. The follow-up asked for interactive switches for query rewriting and reranking. We built a [toy version after revealing the answer](https://abyss12666.github.io/catchy-notes/foresight/?lang=en#rag) with hand-set scores. In the casual query preset the old policy overtakes the new one only with both switches on.
+**The shared miss** was retrieval debugging in c09. Both picked a trace. The follow-up asked for interactive switches for query rewriting and reranking. We built a [toy version after revealing the answer](https://abyss12666.github.io/catchy-notes/foresight/50/?lang=en#rag) with hand-set scores. In the casual query preset the old policy overtakes the new one only with both switches on.
 
 ## Replay or test your own agent
 

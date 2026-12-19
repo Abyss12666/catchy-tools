@@ -1,0 +1,88 @@
+{
+  "tasks": [
+    {
+      "id": "entry",
+      "task": "在旧站首页发现新实验",
+      "metric": "links",
+      "target": 1,
+      "direction": "higher",
+      "idea": "保留旧实验，首行给出新结果和版本入口",
+      "artifact": "index.html",
+      "counterexample": "专页标题正确也可能从首页找不到",
+      "rollback": "移除首页新链接",
+      "baseline": {
+        "value": 0,
+        "evidence": "entry-baseline.json",
+        "key": "links"
+      },
+      "candidate": {
+        "value": 1,
+        "evidence": "entry-candidate.json",
+        "key": "links"
+      }
+    },
+    {
+      "id": "frame",
+      "task": "英文连续换题保持答题区高度",
+      "metric": "height",
+      "target": 1,
+      "direction": "lower",
+      "idea": "用实际字体测量题面、选项、揭晓内容，按屏宽分别预留空间，首尾均可换题",
+      "artifact": "index.html",
+      "counterexample": "返回已选题检查长答案，检查第九题多一条提示时是否被裁切",
+      "rollback": "恢复按内容自然排版",
+      "baseline": {
+        "value": 354.48,
+        "evidence": "frame-baseline.json",
+        "key": "height"
+      },
+      "candidate": {
+        "value": 0,
+        "evidence": "frame-candidate.json",
+        "key": "height"
+      }
+    },
+    {
+      "id": "subtitle",
+      "task": "在中文界面对照英文原题与汉化",
+      "metric": "subCount",
+      "target": 12,
+      "direction": "higher",
+      "idea": "保留英文原题并把中文放在下一行，背景和选项保持中文",
+      "artifact": "index.html",
+      "counterexample": "中文原题不应出现重复译文",
+      "rollback": "只显示译文",
+      "baseline": {
+        "value": 0,
+        "evidence": "subtitle-baseline.json",
+        "key": "subCount"
+      },
+      "candidate": {
+        "value": 12,
+        "evidence": "subtitle-candidate.json",
+        "key": "subCount"
+      }
+    },
+    {
+      "id": "locale",
+      "task": "连续翻页始终能读到中文题意",
+      "metric": "switches",
+      "target": 0,
+      "direction": "lower",
+      "idea": "让读者选择语言，英文原题同时提供中文题意",
+      "artifact": "index.html",
+      "counterexample": "切到英文再切回来时不能丢失选择",
+      "rollback": "恢复上版语言开关",
+      "baseline": {
+        "value": 22,
+        "evidence": "locale-baseline.json",
+        "key": "switches"
+      },
+      "candidate": {
+        "value": 0,
+        "evidence": "locale-candidate.json",
+        "key": "switches"
+      }
+    }
+  ]
+}

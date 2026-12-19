@@ -6,7 +6,7 @@
 
 Catchy Foresight · Intent and next-action evaluation for AI agents
 
-[Try the interactive lab](https://abyss12666.github.io/catchy-notes/foresight/?lang=en) · [Score your agent](foresight/README.en.md) · [Log real requests](foresight/PILOT.md) · [Inspect the 24 cases](foresight/cases.json)
+[Try the interactive lab](https://abyss12666.github.io/catchy-notes/foresight/50/?lang=en) · [Score your agent](foresight/README.en.md) · [Log real requests](foresight/PILOT.md) · [Inspect the 24 cases](foresight/cases.json)
 
 [![Catchy Foresight · AI Agent Evals](foresight/cover-en.png)](foresight/README.en.md)
 

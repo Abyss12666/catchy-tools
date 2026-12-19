@@ -6,7 +6,7 @@
 
 Catchy Foresight · AI Agent 意图推断与下一步预测评测
 
-[盲选首稿，试试 RAG 排障](https://abyss12666.github.io/catchy-notes/foresight/) · [给自己的 Agent 出题](foresight/README.md) · [用真实需求验证](foresight/PILOT.md) · [查看 24 个场景](foresight/cases.json)
+[盲选首稿，试试 RAG 排障](https://abyss12666.github.io/catchy-notes/foresight/50/) · [给自己的 Agent 出题](foresight/README.md) · [用真实需求验证](foresight/PILOT.md) · [查看 24 个场景](foresight/cases.json)
 
 [![Catchy Foresight · AI Agent 评测](foresight/cover-zh.png)](foresight/README.md)
 
