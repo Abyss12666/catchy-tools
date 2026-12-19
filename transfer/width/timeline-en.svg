@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 304" role="img" aria-label="Matches on the same test set: 106, 106, 105, 103">
+<title>Matches on the same test set: 106, 106, 105, 103</title><rect width="520" height="304" fill="#102c2b"/>
+<g font-family="Arial, Microsoft YaHei, sans-serif" font-size="18">
+<text x="5" y="21" font-size="18" font-weight="500" fill="#aed0c9" text-anchor="start">Tests passed / 187</text>
+<text x="510" y="21" font-size="17" font-weight="500" fill="#aed0c9" text-anchor="end">unicode-width   ·   Rust</text>
+<text x="42" y="255.0" font-size="18" font-weight="500" fill="#aed0c9" text-anchor="end">95</text>
+<line x1="53" x2="509" y1="249.0" y2="249.0" stroke="#3c5956" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="42" y="206.25" font-size="18" font-weight="500" fill="#aed0c9" text-anchor="end">100</text>
+<line x1="53" x2="509" y1="200.25" y2="200.25" stroke="#3c5956" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="42" y="157.5" font-size="18" font-weight="500" fill="#aed0c9" text-anchor="end">105</text>
+<line x1="53" x2="509" y1="151.5" y2="151.5" stroke="#3c5956" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="42" y="108.75" font-size="18" font-weight="500" fill="#aed0c9" text-anchor="end">110</text>
+<line x1="53" x2="509" y1="102.75" y2="102.75" stroke="#3c5956" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="42" y="60.0" font-size="18" font-weight="500" fill="#aed0c9" text-anchor="end">115</text>
+<line x1="53" x2="509" y1="54.0" y2="54.0" stroke="#3c5956" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="85" x2="85" y1="54" y2="249" stroke="#2c4846" stroke-width="1" stroke-dasharray="none"/>
+<line x1="214" x2="214" y1="54" y2="249" stroke="#2c4846" stroke-width="1" stroke-dasharray="none"/>
+<line x1="343" x2="343" y1="54" y2="249" stroke="#2c4846" stroke-width="1" stroke-dasharray="none"/>
+<line x1="472" x2="472" y1="54" y2="249" stroke="#2c4846" stroke-width="1" stroke-dasharray="none"/>
+<line x1="85" x2="214" y1="141.75" y2="141.75" stroke="#c5fb67" stroke-width="3" stroke-dasharray="none"/>
+<line x1="214" x2="343" y1="141.75" y2="151.5" stroke="#c5fb67" stroke-width="3" stroke-dasharray="none"/>
+<line x1="343" x2="472" y1="151.5" y2="171.0" stroke="#c5fb67" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="85" cy="141.75" r="7" fill="#c5fb67" stroke="#102c2b" stroke-width="3"/>
+<text x="85" y="124.75" font-size="28" font-weight="700" fill="#f3ffe9" text-anchor="middle">106</text>
+<text x="85" y="284" font-size="19" font-weight="500" fill="#aed0c9" text-anchor="middle">V1</text>
+<circle cx="214" cy="141.75" r="7" fill="#c5fb67" stroke="#102c2b" stroke-width="3"/>
+<text x="214" y="124.75" font-size="28" font-weight="700" fill="#f3ffe9" text-anchor="middle">106</text>
+<text x="214" y="284" font-size="19" font-weight="500" fill="#aed0c9" text-anchor="middle">V2</text>
+<circle cx="343" cy="151.5" r="7" fill="#c5fb67" stroke="#102c2b" stroke-width="3"/>
+<text x="343" y="134.5" font-size="28" font-weight="700" fill="#f3ffe9" text-anchor="middle">105</text>
+<text x="343" y="284" font-size="19" font-weight="500" fill="#aed0c9" text-anchor="middle">V3</text>
+<circle cx="472" cy="171.0" r="7" fill="#c5fb67" stroke="#102c2b" stroke-width="3"/>
+<text x="472" y="154.0" font-size="28" font-weight="700" fill="#f3ffe9" text-anchor="middle">103</text>
+<text x="472" y="284" font-size="19" font-weight="500" fill="#aed0c9" text-anchor="middle">V4</text>
+</g></svg>

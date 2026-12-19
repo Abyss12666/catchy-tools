@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 223" role="img" aria-label="改对与改错的条数">
+<title>改对与改错的条数</title><rect width="520" height="223" fill="#f6f7f2"/>
+<g font-family="Arial, Microsoft YaHei, sans-serif" font-size="18">
+<text x="210" y="26" font-size="19" font-weight="700" fill="#be431a" text-anchor="end">改错</text>
+<text x="345" y="26" font-size="19" font-weight="700" fill="#007461" text-anchor="start">改对</text>
+<text x="0" y="68" font-size="18" font-weight="500" fill="#102927" text-anchor="start">V1 → 2</text>
+<line x1="86" x2="475" y1="62" y2="62" stroke="#dce2de" stroke-width="1" stroke-dasharray="none"/>
+<line x1="280" x2="280.0" y1="62" y2="62" stroke="#be431a" stroke-width="18" stroke-dasharray="none"/>
+<text x="270.0" y="69" font-size="21" font-weight="700" fill="#be431a" text-anchor="end">0</text>
+<line x1="280" x2="280.0" y1="62" y2="62" stroke="#007461" stroke-width="18" stroke-dasharray="none"/>
+<text x="290.0" y="69" font-size="21" font-weight="700" fill="#007461" text-anchor="start">0</text>
+<text x="0" y="117" font-size="18" font-weight="500" fill="#102927" text-anchor="start">V2 → 3</text>
+<line x1="86" x2="475" y1="111" y2="111" stroke="#dce2de" stroke-width="1" stroke-dasharray="none"/>
+<line x1="280" x2="110.0" y1="111" y2="111" stroke="#be431a" stroke-width="18" stroke-dasharray="none"/>
+<text x="100.0" y="118" font-size="21" font-weight="700" fill="#be431a" text-anchor="end">18</text>
+<line x1="280" x2="440.55555555555554" y1="111" y2="111" stroke="#007461" stroke-width="18" stroke-dasharray="none"/>
+<text x="450.55555555555554" y="118" font-size="21" font-weight="700" fill="#007461" text-anchor="start">17</text>
+<text x="0" y="166" font-size="18" font-weight="500" fill="#102927" text-anchor="start">V3 → 4</text>
+<line x1="86" x2="475" y1="160" y2="160" stroke="#dce2de" stroke-width="1" stroke-dasharray="none"/>
+<line x1="280" x2="261.1111111111111" y1="160" y2="160" stroke="#be431a" stroke-width="18" stroke-dasharray="none"/>
+<text x="251.1111111111111" y="167" font-size="21" font-weight="700" fill="#be431a" text-anchor="end">2</text>
+<line x1="280" x2="280.0" y1="160" y2="160" stroke="#007461" stroke-width="18" stroke-dasharray="none"/>
+<text x="290.0" y="167" font-size="21" font-weight="700" fill="#007461" text-anchor="start">0</text>
+<line x1="280" x2="280" y1="37" y2="182" stroke="#102927" stroke-width="1" stroke-dasharray="none"/>
+<text x="280" y="212" font-size="18" font-weight="500" fill="#102927" text-anchor="middle">测试条数  /  187</text>
+</g></svg>

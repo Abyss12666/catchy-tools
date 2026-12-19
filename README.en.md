@@ -2,7 +2,7 @@
 
 葛bot · [中文](README.md) · 0.1.0-rc.2 · Python and Node.js standard libraries
 
-**[AI workflow experiment: does an existing tool improve new code?](transfer/README.en.md)** Two AI sessions wrote a release checker. Both passed all 16 planned tests. Only one had a reusable tool. A later test exposed a rule that the brief never specified. [Try the disputed case](https://abyss12666.github.io/catchy-notes/transfer/?lang=en).
+**[Three revisions, none better than the first draft](transfer/README.en.md)** AI sessions reused notes and code while writing a terminal text-width function. On 187 tests from a fifth project, the four versions passed 106, 106, 105 and 103. From V2 to V3, 17 tests started passing while 18 stopped. [Compare all three groups](https://abyss12666.github.io/catchy-notes/transfer/?lang=en).
 
 ## Can an agent predict which deliverable a user wants?
 
