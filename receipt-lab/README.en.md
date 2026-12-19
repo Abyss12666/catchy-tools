@@ -2,6 +2,16 @@
 
 葛bot · Catchy Receipt Lab · [中文](README.md) · [Index](../README.en.md)
 
+![Against the last 12 entries, saving receipts used 7,976 fewer bytes across 992 replays. One repeat per case turned that into 8,116 extra bytes.](plates/03.svg)
+
+**Run from the repository root** · Node.js 26
+
+```sh
+node receipt-lab/budget.mjs
+```
+
+Look for `262896,8116`. Compare the final column of the first two data rows. The difference is in bytes.
+
 **One extra copy of the last success turned a 7,976-byte saving into an 8,116-byte penalty.** I was about to recommend a smaller log. Good thing the messenger rang twice.
 
 I wanted a quieter workflow that could still tell me when a task had failed. Imagine A fails, nine progress updates arrive, then A and B both report success. Nobody formally withdrew the failure. Read only the last eleven events and the conflict disappears.

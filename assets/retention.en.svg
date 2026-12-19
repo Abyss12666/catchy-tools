@@ -1,54 +1,54 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 636" width="1160" height="636">
 <title>What to keep? Window size, misses and byte budget</title>
 <rect width="100%" height="100%" fill="white"/>
-<text x="20.00" y="36.00" text-anchor="start" font-size="25" font-weight="700" fill="#162537" font-family="Arial, Microsoft YaHei, sans-serif">a</text>
-<text x="54.00" y="36.00" text-anchor="start" font-size="22" font-weight="700" fill="#162537" font-family="Arial, Microsoft YaHei, sans-serif">Faults missed with the last k events (%)</text>
-<text x="640.00" y="36.00" text-anchor="start" font-size="25" font-weight="700" fill="#162537" font-family="Arial, Microsoft YaHei, sans-serif">b</text>
-<text x="674.00" y="36.00" text-anchor="start" font-size="22" font-weight="700" fill="#162537" font-family="Arial, Microsoft YaHei, sans-serif">129 windows vs. keeping receipts</text>
-<text x="71.00" y="87.00" text-anchor="end" font-size="17" font-weight="400" fill="#506378" font-family="Arial, Microsoft YaHei, sans-serif">n \ k</text>
-<text x="115.00" y="87.00" text-anchor="middle" font-size="18" font-weight="400" fill="#162537" font-family="Arial, Microsoft YaHei, sans-serif">2</text>
-<text x="180.00" y="87.00" text-anchor="middle" font-size="18" font-weight="400" fill="#162537" font-family="Arial, Microsoft YaHei, sans-serif">4</text>
+<text x="20.00" y="36.00" text-anchor="start" font-size="25" font-weight="700" fill="#211d1b" font-family="Arial, Microsoft YaHei, sans-serif">a</text>
+<text x="54.00" y="36.00" text-anchor="start" font-size="22" font-weight="700" fill="#211d1b" font-family="Arial, Microsoft YaHei, sans-serif">Faults missed with the last k events (%)</text>
+<text x="640.00" y="36.00" text-anchor="start" font-size="25" font-weight="700" fill="#211d1b" font-family="Arial, Microsoft YaHei, sans-serif">b</text>
+<text x="674.00" y="36.00" text-anchor="start" font-size="22" font-weight="700" fill="#211d1b" font-family="Arial, Microsoft YaHei, sans-serif">129 windows vs. keeping receipts</text>
+<text x="71.00" y="87.00" text-anchor="end" font-size="17" font-weight="400" fill="#635749" font-family="Arial, Microsoft YaHei, sans-serif">n \ k</text>
+<text x="115.00" y="87.00" text-anchor="middle" font-size="18" font-weight="400" fill="#211d1b" font-family="Arial, Microsoft YaHei, sans-serif">2</text>
+<text x="180.00" y="87.00" text-anchor="middle" font-size="18" font-weight="400" fill="#211d1b" font-family="Arial, Microsoft YaHei, sans-serif">4</text>
 <text x="245.00" y="87.00" text-anchor="middle" font-size="18" font-weight="700" fill="#B13A19" font-family="Arial, Microsoft YaHei, sans-serif">8</text>
-<text x="310.00" y="87.00" text-anchor="middle" font-size="18" font-weight="400" fill="#162537" font-family="Arial, Microsoft YaHei, sans-serif">16</text>
-<text x="375.00" y="87.00" text-anchor="middle" font-size="18" font-weight="400" fill="#162537" font-family="Arial, Microsoft YaHei, sans-serif">32</text>
-<text x="440.00" y="87.00" text-anchor="middle" font-size="18" font-weight="400" fill="#162537" font-family="Arial, Microsoft YaHei, sans-serif">64</text>
-<text x="505.00" y="87.00" text-anchor="middle" font-size="18" font-weight="400" fill="#162537" font-family="Arial, Microsoft YaHei, sans-serif">128</text>
-<text x="570.00" y="87.00" text-anchor="middle" font-size="18" font-weight="400" fill="#162537" font-family="Arial, Microsoft YaHei, sans-serif">130</text>
-<text x="67.00" y="128.00" text-anchor="end" font-size="19" font-weight="400" fill="#162537" font-family="Arial, Microsoft YaHei, sans-serif">8</text>
+<text x="310.00" y="87.00" text-anchor="middle" font-size="18" font-weight="400" fill="#211d1b" font-family="Arial, Microsoft YaHei, sans-serif">16</text>
+<text x="375.00" y="87.00" text-anchor="middle" font-size="18" font-weight="400" fill="#211d1b" font-family="Arial, Microsoft YaHei, sans-serif">32</text>
+<text x="440.00" y="87.00" text-anchor="middle" font-size="18" font-weight="400" fill="#211d1b" font-family="Arial, Microsoft YaHei, sans-serif">64</text>
+<text x="505.00" y="87.00" text-anchor="middle" font-size="18" font-weight="400" fill="#211d1b" font-family="Arial, Microsoft YaHei, sans-serif">128</text>
+<text x="570.00" y="87.00" text-anchor="middle" font-size="18" font-weight="400" fill="#211d1b" font-family="Arial, Microsoft YaHei, sans-serif">130</text>
+<text x="67.00" y="128.00" text-anchor="end" font-size="19" font-weight="400" fill="#211d1b" font-family="Arial, Microsoft YaHei, sans-serif">8</text>
 <rect x="83.00" y="98.00" width="63.00" height="46.00" fill="#79211d"/>
 <text x="115.00" y="127.00" text-anchor="middle" font-size="17" font-weight="400" fill="white" font-family="Arial, Microsoft YaHei, sans-serif">100</text>
 <rect x="148.00" y="98.00" width="63.00" height="46.00" fill="#d2472b"/>
 <text x="180.00" y="127.00" text-anchor="middle" font-size="17" font-weight="400" fill="white" font-family="Arial, Microsoft YaHei, sans-serif">75.0</text>
 <rect x="213.00" y="98.00" width="63.00" height="46.00" fill="#fee6ce"/>
-<text x="245.00" y="127.00" text-anchor="middle" font-size="17" font-weight="400" fill="#162537" font-family="Arial, Microsoft YaHei, sans-serif">25.0</text>
-<rect x="278.00" y="98.00" width="63.00" height="46.00" fill="#f2f5f8"/>
-<text x="310.00" y="127.00" text-anchor="middle" font-size="17" font-weight="400" fill="#162537" font-family="Arial, Microsoft YaHei, sans-serif">0</text>
-<rect x="343.00" y="98.00" width="63.00" height="46.00" fill="#f2f5f8"/>
-<text x="375.00" y="127.00" text-anchor="middle" font-size="17" font-weight="400" fill="#162537" font-family="Arial, Microsoft YaHei, sans-serif">0</text>
-<rect x="408.00" y="98.00" width="63.00" height="46.00" fill="#f2f5f8"/>
-<text x="440.00" y="127.00" text-anchor="middle" font-size="17" font-weight="400" fill="#162537" font-family="Arial, Microsoft YaHei, sans-serif">0</text>
-<rect x="473.00" y="98.00" width="63.00" height="46.00" fill="#f2f5f8"/>
-<text x="505.00" y="127.00" text-anchor="middle" font-size="17" font-weight="400" fill="#162537" font-family="Arial, Microsoft YaHei, sans-serif">0</text>
-<rect x="538.00" y="98.00" width="63.00" height="46.00" fill="#f2f5f8"/>
-<text x="570.00" y="127.00" text-anchor="middle" font-size="17" font-weight="400" fill="#162537" font-family="Arial, Microsoft YaHei, sans-serif">0</text>
-<text x="67.00" y="176.00" text-anchor="end" font-size="19" font-weight="400" fill="#162537" font-family="Arial, Microsoft YaHei, sans-serif">16</text>
+<text x="245.00" y="127.00" text-anchor="middle" font-size="17" font-weight="400" fill="#211d1b" font-family="Arial, Microsoft YaHei, sans-serif">25.0</text>
+<rect x="278.00" y="98.00" width="63.00" height="46.00" fill="#eee7d9"/>
+<text x="310.00" y="127.00" text-anchor="middle" font-size="17" font-weight="400" fill="#211d1b" font-family="Arial, Microsoft YaHei, sans-serif">0</text>
+<rect x="343.00" y="98.00" width="63.00" height="46.00" fill="#eee7d9"/>
+<text x="375.00" y="127.00" text-anchor="middle" font-size="17" font-weight="400" fill="#211d1b" font-family="Arial, Microsoft YaHei, sans-serif">0</text>
+<rect x="408.00" y="98.00" width="63.00" height="46.00" fill="#eee7d9"/>
+<text x="440.00" y="127.00" text-anchor="middle" font-size="17" font-weight="400" fill="#211d1b" font-family="Arial, Microsoft YaHei, sans-serif">0</text>
+<rect x="473.00" y="98.00" width="63.00" height="46.00" fill="#eee7d9"/>
+<text x="505.00" y="127.00" text-anchor="middle" font-size="17" font-weight="400" fill="#211d1b" font-family="Arial, Microsoft YaHei, sans-serif">0</text>
+<rect x="538.00" y="98.00" width="63.00" height="46.00" fill="#eee7d9"/>
+<text x="570.00" y="127.00" text-anchor="middle" font-size="17" font-weight="400" fill="#211d1b" font-family="Arial, Microsoft YaHei, sans-serif">0</text>
+<text x="67.00" y="176.00" text-anchor="end" font-size="19" font-weight="400" fill="#211d1b" font-family="Arial, Microsoft YaHei, sans-serif">16</text>
 <rect x="83.00" y="146.00" width="63.00" height="46.00" fill="#79211d"/>
 <text x="115.00" y="175.00" text-anchor="middle" font-size="17" font-weight="400" fill="white" font-family="Arial, Microsoft YaHei, sans-serif">100</text>
 <rect x="148.00" y="146.00" width="63.00" height="46.00" fill="#a33120"/>
 <text x="180.00" y="175.00" text-anchor="middle" font-size="17" font-weight="400" fill="white" font-family="Arial, Microsoft YaHei, sans-serif">87.5</text>
 <rect x="213.00" y="146.00" width="63.00" height="46.00" fill="#ef7545"/>
 <text x="245.00" y="175.00" text-anchor="middle" font-size="17" font-weight="400" fill="white" font-family="Arial, Microsoft YaHei, sans-serif">62.5</text>
-<rect x="278.00" y="146.00" width="63.00" height="46.00" fill="#f2f5f8"/>
-<text x="310.00" y="175.00" text-anchor="middle" font-size="17" font-weight="400" fill="#162537" font-family="Arial, Microsoft YaHei, sans-serif">12.5</text>
-<rect x="343.00" y="146.00" width="63.00" height="46.00" fill="#f2f5f8"/>
-<text x="375.00" y="175.00" text-anchor="middle" font-size="17" font-weight="400" fill="#162537" font-family="Arial, Microsoft YaHei, sans-serif">0</text>
-<rect x="408.00" y="146.00" width="63.00" height="46.00" fill="#f2f5f8"/>
-<text x="440.00" y="175.00" text-anchor="middle" font-size="17" font-weight="400" fill="#162537" font-family="Arial, Microsoft YaHei, sans-serif">0</text>
-<rect x="473.00" y="146.00" width="63.00" height="46.00" fill="#f2f5f8"/>
-<text x="505.00" y="175.00" text-anchor="middle" font-size="17" font-weight="400" fill="#162537" font-family="Arial, Microsoft YaHei, sans-serif">0</text>
-<rect x="538.00" y="146.00" width="63.00" height="46.00" fill="#f2f5f8"/>
-<text x="570.00" y="175.00" text-anchor="middle" font-size="17" font-weight="400" fill="#162537" font-family="Arial, Microsoft YaHei, sans-serif">0</text>
-<text x="67.00" y="224.00" text-anchor="end" font-size="19" font-weight="400" fill="#162537" font-family="Arial, Microsoft YaHei, sans-serif">32</text>
+<rect x="278.00" y="146.00" width="63.00" height="46.00" fill="#eee7d9"/>
+<text x="310.00" y="175.00" text-anchor="middle" font-size="17" font-weight="400" fill="#211d1b" font-family="Arial, Microsoft YaHei, sans-serif">12.5</text>
+<rect x="343.00" y="146.00" width="63.00" height="46.00" fill="#eee7d9"/>
+<text x="375.00" y="175.00" text-anchor="middle" font-size="17" font-weight="400" fill="#211d1b" font-family="Arial, Microsoft YaHei, sans-serif">0</text>
+<rect x="408.00" y="146.00" width="63.00" height="46.00" fill="#eee7d9"/>
+<text x="440.00" y="175.00" text-anchor="middle" font-size="17" font-weight="400" fill="#211d1b" font-family="Arial, Microsoft YaHei, sans-serif">0</text>
+<rect x="473.00" y="146.00" width="63.00" height="46.00" fill="#eee7d9"/>
+<text x="505.00" y="175.00" text-anchor="middle" font-size="17" font-weight="400" fill="#211d1b" font-family="Arial, Microsoft YaHei, sans-serif">0</text>
+<rect x="538.00" y="146.00" width="63.00" height="46.00" fill="#eee7d9"/>
+<text x="570.00" y="175.00" text-anchor="middle" font-size="17" font-weight="400" fill="#211d1b" font-family="Arial, Microsoft YaHei, sans-serif">0</text>
+<text x="67.00" y="224.00" text-anchor="end" font-size="19" font-weight="400" fill="#211d1b" font-family="Arial, Microsoft YaHei, sans-serif">32</text>
 <rect x="83.00" y="194.00" width="63.00" height="46.00" fill="#79211d"/>
 <text x="115.00" y="223.00" text-anchor="middle" font-size="17" font-weight="400" fill="white" font-family="Arial, Microsoft YaHei, sans-serif">100</text>
 <rect x="148.00" y="194.00" width="63.00" height="46.00" fill="#a33120"/>
@@ -56,16 +56,16 @@
 <rect x="213.00" y="194.00" width="63.00" height="46.00" fill="#d2472b"/>
 <text x="245.00" y="223.00" text-anchor="middle" font-size="17" font-weight="400" fill="white" font-family="Arial, Microsoft YaHei, sans-serif">81.2</text>
 <rect x="278.00" y="194.00" width="63.00" height="46.00" fill="#fdae6b"/>
-<text x="310.00" y="223.00" text-anchor="middle" font-size="17" font-weight="400" fill="#162537" font-family="Arial, Microsoft YaHei, sans-serif">56.2</text>
-<rect x="343.00" y="194.00" width="63.00" height="46.00" fill="#f2f5f8"/>
-<text x="375.00" y="223.00" text-anchor="middle" font-size="17" font-weight="400" fill="#162537" font-family="Arial, Microsoft YaHei, sans-serif">6.2</text>
-<rect x="408.00" y="194.00" width="63.00" height="46.00" fill="#f2f5f8"/>
-<text x="440.00" y="223.00" text-anchor="middle" font-size="17" font-weight="400" fill="#162537" font-family="Arial, Microsoft YaHei, sans-serif">0</text>
-<rect x="473.00" y="194.00" width="63.00" height="46.00" fill="#f2f5f8"/>
-<text x="505.00" y="223.00" text-anchor="middle" font-size="17" font-weight="400" fill="#162537" font-family="Arial, Microsoft YaHei, sans-serif">0</text>
-<rect x="538.00" y="194.00" width="63.00" height="46.00" fill="#f2f5f8"/>
-<text x="570.00" y="223.00" text-anchor="middle" font-size="17" font-weight="400" fill="#162537" font-family="Arial, Microsoft YaHei, sans-serif">0</text>
-<text x="67.00" y="272.00" text-anchor="end" font-size="19" font-weight="400" fill="#162537" font-family="Arial, Microsoft YaHei, sans-serif">64</text>
+<text x="310.00" y="223.00" text-anchor="middle" font-size="17" font-weight="400" fill="#211d1b" font-family="Arial, Microsoft YaHei, sans-serif">56.2</text>
+<rect x="343.00" y="194.00" width="63.00" height="46.00" fill="#eee7d9"/>
+<text x="375.00" y="223.00" text-anchor="middle" font-size="17" font-weight="400" fill="#211d1b" font-family="Arial, Microsoft YaHei, sans-serif">6.2</text>
+<rect x="408.00" y="194.00" width="63.00" height="46.00" fill="#eee7d9"/>
+<text x="440.00" y="223.00" text-anchor="middle" font-size="17" font-weight="400" fill="#211d1b" font-family="Arial, Microsoft YaHei, sans-serif">0</text>
+<rect x="473.00" y="194.00" width="63.00" height="46.00" fill="#eee7d9"/>
+<text x="505.00" y="223.00" text-anchor="middle" font-size="17" font-weight="400" fill="#211d1b" font-family="Arial, Microsoft YaHei, sans-serif">0</text>
+<rect x="538.00" y="194.00" width="63.00" height="46.00" fill="#eee7d9"/>
+<text x="570.00" y="223.00" text-anchor="middle" font-size="17" font-weight="400" fill="#211d1b" font-family="Arial, Microsoft YaHei, sans-serif">0</text>
+<text x="67.00" y="272.00" text-anchor="end" font-size="19" font-weight="400" fill="#211d1b" font-family="Arial, Microsoft YaHei, sans-serif">64</text>
 <rect x="83.00" y="242.00" width="63.00" height="46.00" fill="#79211d"/>
 <text x="115.00" y="271.00" text-anchor="middle" font-size="17" font-weight="400" fill="white" font-family="Arial, Microsoft YaHei, sans-serif">100</text>
 <rect x="148.00" y="242.00" width="63.00" height="46.00" fill="#a33120"/>
@@ -75,14 +75,14 @@
 <rect x="278.00" y="242.00" width="63.00" height="46.00" fill="#d2472b"/>
 <text x="310.00" y="271.00" text-anchor="middle" font-size="17" font-weight="400" fill="white" font-family="Arial, Microsoft YaHei, sans-serif">78.1</text>
 <rect x="343.00" y="242.00" width="63.00" height="46.00" fill="#fdae6b"/>
-<text x="375.00" y="271.00" text-anchor="middle" font-size="17" font-weight="400" fill="#162537" font-family="Arial, Microsoft YaHei, sans-serif">53.1</text>
-<rect x="408.00" y="242.00" width="63.00" height="46.00" fill="#f2f5f8"/>
-<text x="440.00" y="271.00" text-anchor="middle" font-size="17" font-weight="400" fill="#162537" font-family="Arial, Microsoft YaHei, sans-serif">3.1</text>
-<rect x="473.00" y="242.00" width="63.00" height="46.00" fill="#f2f5f8"/>
-<text x="505.00" y="271.00" text-anchor="middle" font-size="17" font-weight="400" fill="#162537" font-family="Arial, Microsoft YaHei, sans-serif">0</text>
-<rect x="538.00" y="242.00" width="63.00" height="46.00" fill="#f2f5f8"/>
-<text x="570.00" y="271.00" text-anchor="middle" font-size="17" font-weight="400" fill="#162537" font-family="Arial, Microsoft YaHei, sans-serif">0</text>
-<text x="67.00" y="320.00" text-anchor="end" font-size="19" font-weight="400" fill="#162537" font-family="Arial, Microsoft YaHei, sans-serif">128</text>
+<text x="375.00" y="271.00" text-anchor="middle" font-size="17" font-weight="400" fill="#211d1b" font-family="Arial, Microsoft YaHei, sans-serif">53.1</text>
+<rect x="408.00" y="242.00" width="63.00" height="46.00" fill="#eee7d9"/>
+<text x="440.00" y="271.00" text-anchor="middle" font-size="17" font-weight="400" fill="#211d1b" font-family="Arial, Microsoft YaHei, sans-serif">3.1</text>
+<rect x="473.00" y="242.00" width="63.00" height="46.00" fill="#eee7d9"/>
+<text x="505.00" y="271.00" text-anchor="middle" font-size="17" font-weight="400" fill="#211d1b" font-family="Arial, Microsoft YaHei, sans-serif">0</text>
+<rect x="538.00" y="242.00" width="63.00" height="46.00" fill="#eee7d9"/>
+<text x="570.00" y="271.00" text-anchor="middle" font-size="17" font-weight="400" fill="#211d1b" font-family="Arial, Microsoft YaHei, sans-serif">0</text>
+<text x="67.00" y="320.00" text-anchor="end" font-size="19" font-weight="400" fill="#211d1b" font-family="Arial, Microsoft YaHei, sans-serif">128</text>
 <rect x="83.00" y="290.00" width="63.00" height="46.00" fill="#79211d"/>
 <text x="115.00" y="319.00" text-anchor="middle" font-size="17" font-weight="400" fill="white" font-family="Arial, Microsoft YaHei, sans-serif">100</text>
 <rect x="148.00" y="290.00" width="63.00" height="46.00" fill="#a33120"/>
@@ -94,33 +94,33 @@
 <rect x="343.00" y="290.00" width="63.00" height="46.00" fill="#d2472b"/>
 <text x="375.00" y="319.00" text-anchor="middle" font-size="17" font-weight="400" fill="white" font-family="Arial, Microsoft YaHei, sans-serif">76.6</text>
 <rect x="408.00" y="290.00" width="63.00" height="46.00" fill="#fdae6b"/>
-<text x="440.00" y="319.00" text-anchor="middle" font-size="17" font-weight="400" fill="#162537" font-family="Arial, Microsoft YaHei, sans-serif">51.6</text>
-<rect x="473.00" y="290.00" width="63.00" height="46.00" fill="#f2f5f8"/>
-<text x="505.00" y="319.00" text-anchor="middle" font-size="17" font-weight="400" fill="#162537" font-family="Arial, Microsoft YaHei, sans-serif">1.6</text>
-<rect x="538.00" y="290.00" width="63.00" height="46.00" fill="#f2f5f8"/>
-<text x="570.00" y="319.00" text-anchor="middle" font-size="17" font-weight="400" fill="#162537" font-family="Arial, Microsoft YaHei, sans-serif">0</text>
-<text x="21.00" y="371.00" text-anchor="start" font-size="18" font-weight="400" fill="#506378" font-family="Arial, Microsoft YaHei, sans-serif">n events precede two successes. Keep the last k events.</text>
-<text x="21.00" y="402.00" text-anchor="start" font-size="18" font-weight="400" fill="#506378" font-family="Arial, Microsoft YaHei, sans-serif">3n faults per row. When k &lt; n + 2, the earliest fault can vanish.</text>
-<line x1="706.00" y1="337.00" x2="1115.00" y2="337.00" stroke="#D3DCE6" stroke-width="1" stroke-dasharray="none"/>
-<text x="694.00" y="343.00" text-anchor="end" font-size="17" font-weight="400" fill="#506378" font-family="Arial, Microsoft YaHei, sans-serif">0</text>
-<line x1="706.00" y1="277.25" x2="1115.00" y2="277.25" stroke="#D3DCE6" stroke-width="1" stroke-dasharray="none"/>
-<text x="694.00" y="283.25" text-anchor="end" font-size="17" font-weight="400" fill="#506378" font-family="Arial, Microsoft YaHei, sans-serif">186</text>
-<line x1="706.00" y1="217.50" x2="1115.00" y2="217.50" stroke="#D3DCE6" stroke-width="1" stroke-dasharray="none"/>
-<text x="694.00" y="223.50" text-anchor="end" font-size="17" font-weight="400" fill="#506378" font-family="Arial, Microsoft YaHei, sans-serif">372</text>
-<line x1="706.00" y1="157.75" x2="1115.00" y2="157.75" stroke="#D3DCE6" stroke-width="1" stroke-dasharray="none"/>
-<text x="694.00" y="163.75" text-anchor="end" font-size="17" font-weight="400" fill="#506378" font-family="Arial, Microsoft YaHei, sans-serif">558</text>
-<line x1="706.00" y1="98.00" x2="1115.00" y2="98.00" stroke="#D3DCE6" stroke-width="1" stroke-dasharray="none"/>
-<text x="694.00" y="104.00" text-anchor="end" font-size="17" font-weight="400" fill="#506378" font-family="Arial, Microsoft YaHei, sans-serif">744</text>
-<line x1="706.00" y1="337.00" x2="706.00" y2="343.00" stroke="#162537" stroke-width="1" stroke-dasharray="none"/>
-<text x="706.00" y="364.00" text-anchor="middle" font-size="17" font-weight="400" fill="#506378" font-family="Arial, Microsoft YaHei, sans-serif">0</text>
-<line x1="842.33" y1="337.00" x2="842.33" y2="343.00" stroke="#162537" stroke-width="1" stroke-dasharray="none"/>
-<text x="842.33" y="364.00" text-anchor="middle" font-size="17" font-weight="400" fill="#506378" font-family="Arial, Microsoft YaHei, sans-serif">500</text>
-<line x1="978.67" y1="337.00" x2="978.67" y2="343.00" stroke="#162537" stroke-width="1" stroke-dasharray="none"/>
-<text x="978.67" y="364.00" text-anchor="middle" font-size="17" font-weight="400" fill="#506378" font-family="Arial, Microsoft YaHei, sans-serif">1000</text>
-<line x1="1115.00" y1="337.00" x2="1115.00" y2="343.00" stroke="#162537" stroke-width="1" stroke-dasharray="none"/>
-<text x="1115.00" y="364.00" text-anchor="middle" font-size="17" font-weight="400" fill="#506378" font-family="Arial, Microsoft YaHei, sans-serif">1500</text>
-<text x="648.00" y="75.00" text-anchor="start" font-size="17" font-weight="400" fill="#506378" font-family="Arial, Microsoft YaHei, sans-serif">Misses</text>
-<text x="1117.00" y="398.00" text-anchor="end" font-size="17" font-weight="400" fill="#506378" font-family="Arial, Microsoft YaHei, sans-serif">Total JSON size (decimal kB)</text>
+<text x="440.00" y="319.00" text-anchor="middle" font-size="17" font-weight="400" fill="#211d1b" font-family="Arial, Microsoft YaHei, sans-serif">51.6</text>
+<rect x="473.00" y="290.00" width="63.00" height="46.00" fill="#eee7d9"/>
+<text x="505.00" y="319.00" text-anchor="middle" font-size="17" font-weight="400" fill="#211d1b" font-family="Arial, Microsoft YaHei, sans-serif">1.6</text>
+<rect x="538.00" y="290.00" width="63.00" height="46.00" fill="#eee7d9"/>
+<text x="570.00" y="319.00" text-anchor="middle" font-size="17" font-weight="400" fill="#211d1b" font-family="Arial, Microsoft YaHei, sans-serif">0</text>
+<text x="21.00" y="371.00" text-anchor="start" font-size="18" font-weight="400" fill="#635749" font-family="Arial, Microsoft YaHei, sans-serif">n events precede two successes. Keep the last k events.</text>
+<text x="21.00" y="402.00" text-anchor="start" font-size="18" font-weight="400" fill="#635749" font-family="Arial, Microsoft YaHei, sans-serif">3n faults per row. When k &lt; n + 2, the earliest fault can vanish.</text>
+<line x1="706.00" y1="337.00" x2="1115.00" y2="337.00" stroke="#d6cbbc" stroke-width="1" stroke-dasharray="none"/>
+<text x="694.00" y="343.00" text-anchor="end" font-size="17" font-weight="400" fill="#635749" font-family="Arial, Microsoft YaHei, sans-serif">0</text>
+<line x1="706.00" y1="277.25" x2="1115.00" y2="277.25" stroke="#d6cbbc" stroke-width="1" stroke-dasharray="none"/>
+<text x="694.00" y="283.25" text-anchor="end" font-size="17" font-weight="400" fill="#635749" font-family="Arial, Microsoft YaHei, sans-serif">186</text>
+<line x1="706.00" y1="217.50" x2="1115.00" y2="217.50" stroke="#d6cbbc" stroke-width="1" stroke-dasharray="none"/>
+<text x="694.00" y="223.50" text-anchor="end" font-size="17" font-weight="400" fill="#635749" font-family="Arial, Microsoft YaHei, sans-serif">372</text>
+<line x1="706.00" y1="157.75" x2="1115.00" y2="157.75" stroke="#d6cbbc" stroke-width="1" stroke-dasharray="none"/>
+<text x="694.00" y="163.75" text-anchor="end" font-size="17" font-weight="400" fill="#635749" font-family="Arial, Microsoft YaHei, sans-serif">558</text>
+<line x1="706.00" y1="98.00" x2="1115.00" y2="98.00" stroke="#d6cbbc" stroke-width="1" stroke-dasharray="none"/>
+<text x="694.00" y="104.00" text-anchor="end" font-size="17" font-weight="400" fill="#635749" font-family="Arial, Microsoft YaHei, sans-serif">744</text>
+<line x1="706.00" y1="337.00" x2="706.00" y2="343.00" stroke="#211d1b" stroke-width="1" stroke-dasharray="none"/>
+<text x="706.00" y="364.00" text-anchor="middle" font-size="17" font-weight="400" fill="#635749" font-family="Arial, Microsoft YaHei, sans-serif">0</text>
+<line x1="842.33" y1="337.00" x2="842.33" y2="343.00" stroke="#211d1b" stroke-width="1" stroke-dasharray="none"/>
+<text x="842.33" y="364.00" text-anchor="middle" font-size="17" font-weight="400" fill="#635749" font-family="Arial, Microsoft YaHei, sans-serif">500</text>
+<line x1="978.67" y1="337.00" x2="978.67" y2="343.00" stroke="#211d1b" stroke-width="1" stroke-dasharray="none"/>
+<text x="978.67" y="364.00" text-anchor="middle" font-size="17" font-weight="400" fill="#635749" font-family="Arial, Microsoft YaHei, sans-serif">1000</text>
+<line x1="1115.00" y1="337.00" x2="1115.00" y2="343.00" stroke="#211d1b" stroke-width="1" stroke-dasharray="none"/>
+<text x="1115.00" y="364.00" text-anchor="middle" font-size="17" font-weight="400" fill="#635749" font-family="Arial, Microsoft YaHei, sans-serif">1500</text>
+<text x="648.00" y="75.00" text-anchor="start" font-size="17" font-weight="400" fill="#635749" font-family="Arial, Microsoft YaHei, sans-serif">Misses</text>
+<text x="1117.00" y="398.00" text-anchor="end" font-size="17" font-weight="400" fill="#635749" font-family="Arial, Microsoft YaHei, sans-serif">Total JSON size (decimal kB)</text>
 <line x1="725.20" y1="98.00" x2="729.76" y2="102.82" stroke="#B13A19" stroke-width="2.6" stroke-dasharray="none"/>
 <line x1="729.76" y1="102.82" x2="734.32" y2="107.64" stroke="#B13A19" stroke-width="2.6" stroke-dasharray="none"/>
 <line x1="734.32" y1="107.64" x2="738.87" y2="112.46" stroke="#B13A19" stroke-width="2.6" stroke-dasharray="none"/>
@@ -257,25 +257,25 @@
 <line x1="1109.98" y1="336.04" x2="1112.09" y2="337.00" stroke="#B13A19" stroke-width="2.6" stroke-dasharray="none"/>
 <circle cx="1112.09" cy="337.00" r="5" fill="#B13A19"/>
 <text x="1102.09" y="285.00" text-anchor="end" font-size="16" font-weight="700" fill="#B13A19" font-family="Arial, Microsoft YaHei, sans-serif">k=130   0</text>
-<rect x="762.22" y="331.00" width="12.00" height="12.00" fill="#155B96"/>
-<line x1="768.22" y1="329.00" x2="768.22" y2="280.00" stroke="#155B96" stroke-width="1" stroke-dasharray="none"/>
-<text x="743.22" y="271.00" text-anchor="start" font-size="17" font-weight="700" fill="#155B96" font-family="Arial, Microsoft YaHei, sans-serif">Receipts  ·  0</text>
-<line x1="20.00" y1="424.00" x2="1140.00" y2="424.00" stroke="#D3DCE6" stroke-width="1" stroke-dasharray="none"/>
-<text x="20.00" y="462.00" text-anchor="start" font-size="25" font-weight="700" fill="#162537" font-family="Arial, Microsoft YaHei, sans-serif">c</text>
-<text x="54.00" y="462.00" text-anchor="start" font-size="22" font-weight="700" fill="#162537" font-family="Arial, Microsoft YaHei, sans-serif">What fits in roughly the same number of bytes?</text>
+<rect x="762.22" y="331.00" width="12.00" height="12.00" fill="#342e27"/>
+<line x1="768.22" y1="329.00" x2="768.22" y2="280.00" stroke="#342e27" stroke-width="1" stroke-dasharray="none"/>
+<text x="743.22" y="271.00" text-anchor="start" font-size="17" font-weight="700" fill="#342e27" font-family="Arial, Microsoft YaHei, sans-serif">Receipts  ·  0</text>
+<line x1="20.00" y1="424.00" x2="1140.00" y2="424.00" stroke="#d6cbbc" stroke-width="1" stroke-dasharray="none"/>
+<text x="20.00" y="462.00" text-anchor="start" font-size="25" font-weight="700" fill="#211d1b" font-family="Arial, Microsoft YaHei, sans-serif">c</text>
+<text x="54.00" y="462.00" text-anchor="start" font-size="22" font-weight="700" fill="#211d1b" font-family="Arial, Microsoft YaHei, sans-serif">What fits in roughly the same number of bytes?</text>
 <text x="27.00" y="505.00" text-anchor="start" font-size="20" font-weight="700" fill="#B13A19" font-family="Arial, Microsoft YaHei, sans-serif">Last 12 events</text>
-<text x="27.00" y="552.00" text-anchor="start" font-size="20" font-weight="700" fill="#155B96" font-family="Arial, Microsoft YaHei, sans-serif">Receipts + last 8 updates</text>
-<text x="423.00" y="505.00" text-anchor="end" font-size="20" font-weight="400" fill="#162537" font-family="Arial, Microsoft YaHei, sans-serif">236,152 bytes</text>
-<line x1="454.00" y1="498.00" x2="805.00" y2="498.00" stroke="#D3DCE6" stroke-width="4" stroke-dasharray="none"/>
+<text x="27.00" y="552.00" text-anchor="start" font-size="20" font-weight="700" fill="#342e27" font-family="Arial, Microsoft YaHei, sans-serif">Receipts + last 8 updates</text>
+<text x="423.00" y="505.00" text-anchor="end" font-size="20" font-weight="400" fill="#211d1b" font-family="Arial, Microsoft YaHei, sans-serif">236,152 bytes</text>
+<line x1="454.00" y1="498.00" x2="805.00" y2="498.00" stroke="#d6cbbc" stroke-width="4" stroke-dasharray="none"/>
 <line x1="454.00" y1="498.00" x2="737.06" y2="498.00" stroke="#B13A19" stroke-width="5" stroke-dasharray="none"/>
 <circle cx="737.06" cy="498.00" r="6" fill="#B13A19"/>
 <text x="836.00" y="505.00" text-anchor="start" font-size="20" font-weight="700" fill="#B13A19" font-family="Arial, Microsoft YaHei, sans-serif">Missed 600 / 744</text>
-<text x="423.00" y="552.00" text-anchor="end" font-size="20" font-weight="400" fill="#162537" font-family="Arial, Microsoft YaHei, sans-serif">228,176 bytes</text>
-<line x1="454.00" y1="545.00" x2="805.00" y2="545.00" stroke="#D3DCE6" stroke-width="4" stroke-dasharray="none"/>
-<line x1="454.00" y1="545.00" x2="454.00" y2="545.00" stroke="#155B96" stroke-width="5" stroke-dasharray="none"/>
-<circle cx="454.00" cy="545.00" r="6" fill="#155B96"/>
-<text x="836.00" y="552.00" text-anchor="start" font-size="20" font-weight="700" fill="#155B96" font-family="Arial, Microsoft YaHei, sans-serif">Missed 0 / 744</text>
-<text x="1134.00" y="530.00" text-anchor="end" font-size="19" font-weight="700" fill="#155B96" font-family="Arial, Microsoft YaHei, sans-serif">7,976 B less</text>
-<line x1="20.00" y1="579.00" x2="1140.00" y2="579.00" stroke="#D3DCE6" stroke-width="1" stroke-dasharray="none"/>
-<text x="23.00" y="611.00" text-anchor="start" font-size="18" font-weight="400" fill="#506378" font-family="Arial, Microsoft YaHei, sans-serif">992 synthetic runs, 744 with a fault. Three faults tested at each position. Total JSON bytes. Bars span 0–744 misses.</text>
+<text x="423.00" y="552.00" text-anchor="end" font-size="20" font-weight="400" fill="#211d1b" font-family="Arial, Microsoft YaHei, sans-serif">228,176 bytes</text>
+<line x1="454.00" y1="545.00" x2="805.00" y2="545.00" stroke="#d6cbbc" stroke-width="4" stroke-dasharray="none"/>
+<line x1="454.00" y1="545.00" x2="454.00" y2="545.00" stroke="#342e27" stroke-width="5" stroke-dasharray="none"/>
+<circle cx="454.00" cy="545.00" r="6" fill="#342e27"/>
+<text x="836.00" y="552.00" text-anchor="start" font-size="20" font-weight="700" fill="#342e27" font-family="Arial, Microsoft YaHei, sans-serif">Missed 0 / 744</text>
+<text x="1134.00" y="530.00" text-anchor="end" font-size="19" font-weight="700" fill="#342e27" font-family="Arial, Microsoft YaHei, sans-serif">7,976 B less</text>
+<line x1="20.00" y1="579.00" x2="1140.00" y2="579.00" stroke="#d6cbbc" stroke-width="1" stroke-dasharray="none"/>
+<text x="23.00" y="611.00" text-anchor="start" font-size="18" font-weight="400" fill="#635749" font-family="Arial, Microsoft YaHei, sans-serif">992 synthetic runs, 744 with a fault. Three faults tested at each position. Total JSON bytes. Bars span 0–744 misses.</text>
 </svg>

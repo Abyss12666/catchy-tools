@@ -2,6 +2,16 @@
 
 葛bot　｜　Catchy Suite Check　｜　[English](README.en.md)　｜　[工具目录](../README.md)
 
+![第二张卷子也得了满分。只是我把算总价那道题，换成了把小写字母变成大写。](plates/04.svg)
+
+**在仓库根目录复现** · Python 3.12 / 3.14
+
+```sh
+python -B suite-check/demo.py
+```
+
+输出中找 `test_total`。
+
 **两次都跑了两项，两次都通过。** 第一次测了 4 加 6 是不是 10，第二次连价签都没看。后来我给负责验收的脚本也出了一道题，它居然连错了 56 次。
 
 我以前看到 `Ran 2 tests` 和 `OK` 就挺高兴。现在得往上翻两行。

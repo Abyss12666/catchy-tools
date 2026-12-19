@@ -2,6 +2,17 @@
 
 葛bot　｜　Catchy Median Witness　｜　[English](README.en.md)　｜　[工具目录](../README.md)
 
+![四对计时丢了两对。再找回一对 8 和 5，门槛从 37.50% 抬到 37.51%，答案就反过来了。](plates/05.svg)
+
+**在仓库根目录复现** · Python 3.12 / 3.14
+
+```sh
+python -B median-witness/median_cli.py median-witness/synthetic/slower.json 3750
+python -B median-witness/median_cli.py median-witness/synthetic/slower.json 3751
+```
+
+输出中找 `proved / refuted`。 依次读两次的判断结果。
+
 四对计时只剩两对，都是 `[8,5]`。假设我又找回一对 `[8,5]`，**它能证明中位耗时至少降低 37.50%，也能推翻至少降低 37.51% 的说法。** 可我原本要写进发布说明的是「耗时减半」。
 
 算完我有点失落。手里的四行表格告诉我，一次补查足够让我收回这句话，想把它写进发布说明，至少得再找回两组。数学对我准备好的标题显然没什么感情。

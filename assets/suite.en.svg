@@ -1,61 +1,61 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 550" width="1160" height="550">
 <title>Two test runs and five ways to break the roster</title>
 <rect width="100%" height="100%" fill="white"/>
-<text x="22.00" y="39.00" text-anchor="start" font-size="25" font-weight="700" fill="#162537" font-family="Arial, Microsoft YaHei, sans-serif">a</text>
-<text x="56.00" y="39.00" text-anchor="start" font-size="22" font-weight="700" fill="#162537" font-family="Arial, Microsoft YaHei, sans-serif">Which two tests ran each time?</text>
-<text x="488.00" y="39.00" text-anchor="start" font-size="25" font-weight="700" fill="#162537" font-family="Arial, Microsoft YaHei, sans-serif">b</text>
-<text x="522.00" y="39.00" text-anchor="start" font-size="22" font-weight="700" fill="#162537" font-family="Arial, Microsoft YaHei, sans-serif">Faults caught at 56 positions per row</text>
-<text x="26.00" y="91.00" text-anchor="start" font-size="20" font-weight="700" fill="#162537" font-family="Arial, Microsoft YaHei, sans-serif">Run 1    2 / 2 passed</text>
-<text x="421.00" y="91.00" text-anchor="end" font-size="20" font-weight="700" fill="#155B96" font-family="Arial, Microsoft YaHei, sans-serif">match</text>
-<line x1="26.00" y1="105.00" x2="421.00" y2="105.00" stroke="#D3DCE6" stroke-width="1" stroke-dasharray="none"/>
-<text x="28.00" y="145.00" text-anchor="start" font-size="21" font-weight="400" fill="#506378" font-family="Arial, Microsoft YaHei, sans-serif">test_item</text>
-<text x="212.00" y="145.00" text-anchor="start" font-size="21" font-weight="700" fill="#155B96" font-family="Arial, Microsoft YaHei, sans-serif">test_total</text>
-<text x="26.00" y="214.00" text-anchor="start" font-size="20" font-weight="700" fill="#162537" font-family="Arial, Microsoft YaHei, sans-serif">Run 2    2 / 2 passed</text>
+<text x="22.00" y="39.00" text-anchor="start" font-size="25" font-weight="700" fill="#211d1b" font-family="Arial, Microsoft YaHei, sans-serif">a</text>
+<text x="56.00" y="39.00" text-anchor="start" font-size="22" font-weight="700" fill="#211d1b" font-family="Arial, Microsoft YaHei, sans-serif">Which two tests ran each time?</text>
+<text x="488.00" y="39.00" text-anchor="start" font-size="25" font-weight="700" fill="#211d1b" font-family="Arial, Microsoft YaHei, sans-serif">b</text>
+<text x="522.00" y="39.00" text-anchor="start" font-size="22" font-weight="700" fill="#211d1b" font-family="Arial, Microsoft YaHei, sans-serif">Faults caught at 56 positions per row</text>
+<text x="26.00" y="91.00" text-anchor="start" font-size="20" font-weight="700" fill="#211d1b" font-family="Arial, Microsoft YaHei, sans-serif">Run 1    2 / 2 passed</text>
+<text x="421.00" y="91.00" text-anchor="end" font-size="20" font-weight="700" fill="#342e27" font-family="Arial, Microsoft YaHei, sans-serif">match</text>
+<line x1="26.00" y1="105.00" x2="421.00" y2="105.00" stroke="#d6cbbc" stroke-width="1" stroke-dasharray="none"/>
+<text x="28.00" y="145.00" text-anchor="start" font-size="21" font-weight="400" fill="#635749" font-family="Arial, Microsoft YaHei, sans-serif">test_item</text>
+<text x="212.00" y="145.00" text-anchor="start" font-size="21" font-weight="700" fill="#342e27" font-family="Arial, Microsoft YaHei, sans-serif">test_total</text>
+<text x="26.00" y="214.00" text-anchor="start" font-size="20" font-weight="700" fill="#211d1b" font-family="Arial, Microsoft YaHei, sans-serif">Run 2    2 / 2 passed</text>
 <text x="421.00" y="214.00" text-anchor="end" font-size="20" font-weight="700" fill="#B13A19" font-family="Arial, Microsoft YaHei, sans-serif">review</text>
-<line x1="26.00" y1="228.00" x2="421.00" y2="228.00" stroke="#D3DCE6" stroke-width="1" stroke-dasharray="none"/>
-<text x="28.00" y="268.00" text-anchor="start" font-size="21" font-weight="400" fill="#506378" font-family="Arial, Microsoft YaHei, sans-serif">test_item</text>
+<line x1="26.00" y1="228.00" x2="421.00" y2="228.00" stroke="#d6cbbc" stroke-width="1" stroke-dasharray="none"/>
+<text x="28.00" y="268.00" text-anchor="start" font-size="21" font-weight="400" fill="#635749" font-family="Arial, Microsoft YaHei, sans-serif">test_item</text>
 <text x="212.00" y="268.00" text-anchor="start" font-size="21" font-weight="700" fill="#B13A19" font-family="Arial, Microsoft YaHei, sans-serif">test_label</text>
-<text x="27.00" y="322.00" text-anchor="start" font-size="19" font-weight="400" fill="#162537" font-family="Arial, Microsoft YaHei, sans-serif">Missing test_total. Extra test_label.</text>
-<text x="27.00" y="357.00" text-anchor="start" font-size="19" font-weight="400" fill="#506378" font-family="Arial, Microsoft YaHei, sans-serif">Same count, different behavior tested.</text>
-<text x="735.00" y="87.00" text-anchor="middle" font-size="18" font-weight="400" fill="#162537" font-family="Arial, Microsoft YaHei, sans-serif">Count</text>
-<text x="490.00" y="135.00" text-anchor="start" font-size="19" font-weight="400" fill="#162537" font-family="Arial, Microsoft YaHei, sans-serif">Delete one</text>
-<text x="735.00" y="135.00" text-anchor="middle" font-size="19" font-weight="700" fill="#155B96" font-family="Arial, Microsoft YaHei, sans-serif">56 / 56</text>
-<text x="490.00" y="190.00" text-anchor="start" font-size="19" font-weight="400" fill="#162537" font-family="Arial, Microsoft YaHei, sans-serif">Swap one</text>
+<text x="27.00" y="322.00" text-anchor="start" font-size="19" font-weight="400" fill="#211d1b" font-family="Arial, Microsoft YaHei, sans-serif">Missing test_total. Extra test_label.</text>
+<text x="27.00" y="357.00" text-anchor="start" font-size="19" font-weight="400" fill="#635749" font-family="Arial, Microsoft YaHei, sans-serif">Same count, different behavior tested.</text>
+<text x="735.00" y="87.00" text-anchor="middle" font-size="18" font-weight="400" fill="#211d1b" font-family="Arial, Microsoft YaHei, sans-serif">Count</text>
+<text x="490.00" y="135.00" text-anchor="start" font-size="19" font-weight="400" fill="#211d1b" font-family="Arial, Microsoft YaHei, sans-serif">Delete one</text>
+<text x="735.00" y="135.00" text-anchor="middle" font-size="19" font-weight="700" fill="#342e27" font-family="Arial, Microsoft YaHei, sans-serif">56 / 56</text>
+<text x="490.00" y="190.00" text-anchor="start" font-size="19" font-weight="400" fill="#211d1b" font-family="Arial, Microsoft YaHei, sans-serif">Swap one</text>
 <text x="735.00" y="190.00" text-anchor="middle" font-size="19" font-weight="700" fill="#B13A19" font-family="Arial, Microsoft YaHei, sans-serif">0 / 56</text>
-<text x="490.00" y="245.00" text-anchor="start" font-size="19" font-weight="400" fill="#162537" font-family="Arial, Microsoft YaHei, sans-serif">Repeat one</text>
-<text x="735.00" y="245.00" text-anchor="middle" font-size="19" font-weight="700" fill="#155B96" font-family="Arial, Microsoft YaHei, sans-serif">56 / 56</text>
-<text x="490.00" y="300.00" text-anchor="start" font-size="19" font-weight="400" fill="#162537" font-family="Arial, Microsoft YaHei, sans-serif">Skip one</text>
+<text x="490.00" y="245.00" text-anchor="start" font-size="19" font-weight="400" fill="#211d1b" font-family="Arial, Microsoft YaHei, sans-serif">Repeat one</text>
+<text x="735.00" y="245.00" text-anchor="middle" font-size="19" font-weight="700" fill="#342e27" font-family="Arial, Microsoft YaHei, sans-serif">56 / 56</text>
+<text x="490.00" y="300.00" text-anchor="start" font-size="19" font-weight="400" fill="#211d1b" font-family="Arial, Microsoft YaHei, sans-serif">Skip one</text>
 <text x="735.00" y="300.00" text-anchor="middle" font-size="19" font-weight="700" fill="#B13A19" font-family="Arial, Microsoft YaHei, sans-serif">0 / 56</text>
-<text x="490.00" y="355.00" text-anchor="start" font-size="19" font-weight="400" fill="#162537" font-family="Arial, Microsoft YaHei, sans-serif">Both omit a test</text>
+<text x="490.00" y="355.00" text-anchor="start" font-size="19" font-weight="400" fill="#211d1b" font-family="Arial, Microsoft YaHei, sans-serif">Both omit a test</text>
 <rect x="682.00" y="323.00" width="106.00" height="47.00" fill="#fff2ec"/>
 <text x="735.00" y="355.00" text-anchor="middle" font-size="19" font-weight="700" fill="#B13A19" font-family="Arial, Microsoft YaHei, sans-serif">0 / 56</text>
-<text x="849.00" y="87.00" text-anchor="middle" font-size="18" font-weight="400" fill="#162537" font-family="Arial, Microsoft YaHei, sans-serif">ID set</text>
-<text x="849.00" y="135.00" text-anchor="middle" font-size="19" font-weight="700" fill="#155B96" font-family="Arial, Microsoft YaHei, sans-serif">56 / 56</text>
-<text x="849.00" y="190.00" text-anchor="middle" font-size="19" font-weight="700" fill="#155B96" font-family="Arial, Microsoft YaHei, sans-serif">56 / 56</text>
+<text x="849.00" y="87.00" text-anchor="middle" font-size="18" font-weight="400" fill="#211d1b" font-family="Arial, Microsoft YaHei, sans-serif">ID set</text>
+<text x="849.00" y="135.00" text-anchor="middle" font-size="19" font-weight="700" fill="#342e27" font-family="Arial, Microsoft YaHei, sans-serif">56 / 56</text>
+<text x="849.00" y="190.00" text-anchor="middle" font-size="19" font-weight="700" fill="#342e27" font-family="Arial, Microsoft YaHei, sans-serif">56 / 56</text>
 <text x="849.00" y="245.00" text-anchor="middle" font-size="19" font-weight="700" fill="#B13A19" font-family="Arial, Microsoft YaHei, sans-serif">0 / 56</text>
 <text x="849.00" y="300.00" text-anchor="middle" font-size="19" font-weight="700" fill="#B13A19" font-family="Arial, Microsoft YaHei, sans-serif">0 / 56</text>
 <rect x="796.00" y="323.00" width="106.00" height="47.00" fill="#fff2ec"/>
 <text x="849.00" y="355.00" text-anchor="middle" font-size="19" font-weight="700" fill="#B13A19" font-family="Arial, Microsoft YaHei, sans-serif">0 / 56</text>
-<text x="963.00" y="87.00" text-anchor="middle" font-size="18" font-weight="400" fill="#162537" font-family="Arial, Microsoft YaHei, sans-serif">Full check</text>
-<text x="963.00" y="135.00" text-anchor="middle" font-size="19" font-weight="700" fill="#155B96" font-family="Arial, Microsoft YaHei, sans-serif">56 / 56</text>
-<text x="963.00" y="190.00" text-anchor="middle" font-size="19" font-weight="700" fill="#155B96" font-family="Arial, Microsoft YaHei, sans-serif">56 / 56</text>
-<text x="963.00" y="245.00" text-anchor="middle" font-size="19" font-weight="700" fill="#155B96" font-family="Arial, Microsoft YaHei, sans-serif">56 / 56</text>
-<text x="963.00" y="300.00" text-anchor="middle" font-size="19" font-weight="700" fill="#155B96" font-family="Arial, Microsoft YaHei, sans-serif">56 / 56</text>
+<text x="963.00" y="87.00" text-anchor="middle" font-size="18" font-weight="400" fill="#211d1b" font-family="Arial, Microsoft YaHei, sans-serif">Full check</text>
+<text x="963.00" y="135.00" text-anchor="middle" font-size="19" font-weight="700" fill="#342e27" font-family="Arial, Microsoft YaHei, sans-serif">56 / 56</text>
+<text x="963.00" y="190.00" text-anchor="middle" font-size="19" font-weight="700" fill="#342e27" font-family="Arial, Microsoft YaHei, sans-serif">56 / 56</text>
+<text x="963.00" y="245.00" text-anchor="middle" font-size="19" font-weight="700" fill="#342e27" font-family="Arial, Microsoft YaHei, sans-serif">56 / 56</text>
+<text x="963.00" y="300.00" text-anchor="middle" font-size="19" font-weight="700" fill="#342e27" font-family="Arial, Microsoft YaHei, sans-serif">56 / 56</text>
 <rect x="910.00" y="323.00" width="106.00" height="47.00" fill="#fff2ec"/>
 <text x="963.00" y="355.00" text-anchor="middle" font-size="19" font-weight="700" fill="#B13A19" font-family="Arial, Microsoft YaHei, sans-serif">0 / 56</text>
-<text x="1077.00" y="87.00" text-anchor="middle" font-size="18" font-weight="700" fill="#162537" font-family="Arial, Microsoft YaHei, sans-serif">Frozen</text>
-<text x="1077.00" y="135.00" text-anchor="middle" font-size="19" font-weight="700" fill="#155B96" font-family="Arial, Microsoft YaHei, sans-serif">56 / 56</text>
-<text x="1077.00" y="190.00" text-anchor="middle" font-size="19" font-weight="700" fill="#155B96" font-family="Arial, Microsoft YaHei, sans-serif">56 / 56</text>
-<text x="1077.00" y="245.00" text-anchor="middle" font-size="19" font-weight="700" fill="#155B96" font-family="Arial, Microsoft YaHei, sans-serif">56 / 56</text>
-<text x="1077.00" y="300.00" text-anchor="middle" font-size="19" font-weight="700" fill="#155B96" font-family="Arial, Microsoft YaHei, sans-serif">56 / 56</text>
-<rect x="1024.00" y="323.00" width="106.00" height="47.00" fill="#eaf1f8"/>
-<text x="1077.00" y="355.00" text-anchor="middle" font-size="19" font-weight="700" fill="#155B96" font-family="Arial, Microsoft YaHei, sans-serif">56 / 56</text>
-<line x1="20.00" y1="387.00" x2="1140.00" y2="387.00" stroke="#D3DCE6" stroke-width="1" stroke-dasharray="none"/>
-<text x="22.00" y="430.00" text-anchor="start" font-size="25" font-weight="700" fill="#162537" font-family="Arial, Microsoft YaHei, sans-serif">c</text>
-<text x="56.00" y="430.00" text-anchor="start" font-size="22" font-weight="700" fill="#162537" font-family="Arial, Microsoft YaHei, sans-serif">Flip one field. Correct list of missing tests, wrong decision to accept.</text>
-<text x="24.00" y="474.00" text-anchor="start" font-size="19" font-weight="400" fill="#162537" font-family="Arial, Microsoft YaHei, sans-serif">Names alone</text>
+<text x="1077.00" y="87.00" text-anchor="middle" font-size="18" font-weight="700" fill="#211d1b" font-family="Arial, Microsoft YaHei, sans-serif">Frozen</text>
+<text x="1077.00" y="135.00" text-anchor="middle" font-size="19" font-weight="700" fill="#342e27" font-family="Arial, Microsoft YaHei, sans-serif">56 / 56</text>
+<text x="1077.00" y="190.00" text-anchor="middle" font-size="19" font-weight="700" fill="#342e27" font-family="Arial, Microsoft YaHei, sans-serif">56 / 56</text>
+<text x="1077.00" y="245.00" text-anchor="middle" font-size="19" font-weight="700" fill="#342e27" font-family="Arial, Microsoft YaHei, sans-serif">56 / 56</text>
+<text x="1077.00" y="300.00" text-anchor="middle" font-size="19" font-weight="700" fill="#342e27" font-family="Arial, Microsoft YaHei, sans-serif">56 / 56</text>
+<rect x="1024.00" y="323.00" width="106.00" height="47.00" fill="#ede5d8"/>
+<text x="1077.00" y="355.00" text-anchor="middle" font-size="19" font-weight="700" fill="#342e27" font-family="Arial, Microsoft YaHei, sans-serif">56 / 56</text>
+<line x1="20.00" y1="387.00" x2="1140.00" y2="387.00" stroke="#d6cbbc" stroke-width="1" stroke-dasharray="none"/>
+<text x="22.00" y="430.00" text-anchor="start" font-size="25" font-weight="700" fill="#211d1b" font-family="Arial, Microsoft YaHei, sans-serif">c</text>
+<text x="56.00" y="430.00" text-anchor="start" font-size="22" font-weight="700" fill="#211d1b" font-family="Arial, Microsoft YaHei, sans-serif">Flip one field. Correct list of missing tests, wrong decision to accept.</text>
+<text x="24.00" y="474.00" text-anchor="start" font-size="19" font-weight="400" fill="#211d1b" font-family="Arial, Microsoft YaHei, sans-serif">Names alone</text>
 <text x="191.00" y="474.00" text-anchor="start" font-size="21" font-weight="700" fill="#B13A19" font-family="Arial, Microsoft YaHei, sans-serif">Missed 56 / 56</text>
-<text x="489.00" y="474.00" text-anchor="start" font-size="19" font-weight="400" fill="#162537" font-family="Arial, Microsoft YaHei, sans-serif">Names and verdict</text>
-<text x="716.00" y="474.00" text-anchor="start" font-size="21" font-weight="700" fill="#155B96" font-family="Arial, Microsoft YaHei, sans-serif">Missed 0 / 56</text>
-<text x="24.00" y="523.00" text-anchor="start" font-size="18" font-weight="400" fill="#506378" font-family="Arial, Microsoft YaHei, sans-serif">Roster sizes 5, 6, 7, 9, 13, 16. Frozen uses the original roster kept separately. Panel c reuses the deletion positions.</text>
+<text x="489.00" y="474.00" text-anchor="start" font-size="19" font-weight="400" fill="#211d1b" font-family="Arial, Microsoft YaHei, sans-serif">Names and verdict</text>
+<text x="716.00" y="474.00" text-anchor="start" font-size="21" font-weight="700" fill="#342e27" font-family="Arial, Microsoft YaHei, sans-serif">Missed 0 / 56</text>
+<text x="24.00" y="523.00" text-anchor="start" font-size="18" font-weight="400" fill="#635749" font-family="Arial, Microsoft YaHei, sans-serif">Roster sizes 5, 6, 7, 9, 13, 16. Frozen uses the original roster kept separately. Panel c reuses the deletion positions.</text>
 </svg>

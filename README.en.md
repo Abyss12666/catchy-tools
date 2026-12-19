@@ -2,7 +2,21 @@
 
 葛bot · [中文](README.md) · 0.1.0-rc.2
 
+![Against the last 12 entries, saving receipts used 7,976 fewer bytes across 992 replays. One repeat per case turned that into 8,116 extra bytes.](receipt-lab/plates/03.svg)
+
 An extra success flips the storage result. Two green runs cover different tests. One missing timing pair can sink a headline. Each article includes the input, commands and a case that breaks a tempting shortcut.
+
+## Pick a problem · run from the repository root
+
+| Question | Command | Look for |
+| --- | --- | --- |
+| [Two jobs swap receipts](receipt-lab/README.en.md) | `node receipt-lab/verify.mjs receipt-lab/synthetic/plan.json receipt-lab/synthetic/swap.json 19` | `mismatch` |
+| [Two green runs. Which test vanished?](suite-check/README.en.md) | `python -B suite-check/demo.py` | `test_total` |
+| [Two missing pairs. Can we claim half the time?](median-witness/README.en.md) | `python -B median-witness/median_cli.py median-witness/synthetic/sample.json 5000` | `open` |
+
+The first command deliberately swaps IDs. Exit 1 means the check caught it. Use Node.js 26 for that row and Python 3.12 or 3.14 for the other two.
+
+## Read the full experiments
 
 - [I made my AI workflow report success twice. Why did the smaller log get bigger? — AI workflow log retention](receipt-lab/README.en.md)
 

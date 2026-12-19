@@ -2,9 +2,23 @@
 
 葛bot　｜　[English](README.en.md)　｜　0.1.0-rc.2　｜　Python 和 Node.js 标准库
 
+![992 组回放，保全回执原本少用 7,976 字节。和只留末 12 条相比，每组再报一次喜，反倒多花 8,116 字节。](receipt-lab/plates/03.svg)
+
 最后两条日志都写着成功，第一条却写着失败。测试数没变，总价测试换成了标签测试。四行性能表格少了两行，标题里的 50% 还算不算数？
 
 我把这三个工程问题分别做成了能在本机跑的小工具。每篇保留一个我自己的办法也会失手的例子。
+
+## 从遇到的问题选一个，在仓库根目录运行
+
+| 你遇到了什么 | 复制这条命令 | 在输出里找 |
+| --- | --- | --- |
+| [两个任务交换回执](receipt-lab/README.md) | `node receipt-lab/verify.mjs receipt-lab/synthetic/plan.json receipt-lab/synthetic/swap.json 19` | `mismatch` |
+| [两次都绿，漏掉了哪个测试？](suite-check/README.md) | `python -B suite-check/demo.py` | `test_total` |
+| [跑分缺两行，能否声称快了一倍？](median-witness/README.md) | `python -B median-witness/median_cli.py median-witness/synthetic/sample.json 5000` | `open` |
+
+第一条故意交换了任务编号，退出码 1 表示成功发现错配。该行用 Node.js 26，另两行用 Python 3.12 或 3.14。
+
+## 实验全文
 
 - [我让 AI 多报了一次「成功」，原本更省空间的日志怎么反而更大了？——AI 工作流的日志留存成本](receipt-lab/README.md)
 

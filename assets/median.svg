@@ -1,69 +1,69 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 558" width="1160" height="558">
 <title>丢了两对计时，什么能证明耗时减半？</title>
 <rect width="100%" height="100%" fill="white"/>
-<text x="21.00" y="38.00" text-anchor="start" font-size="25" font-weight="700" fill="#162537" font-family="Arial, Microsoft YaHei, sans-serif">a</text>
-<text x="55.00" y="38.00" text-anchor="start" font-size="22" font-weight="700" fill="#162537" font-family="Arial, Microsoft YaHei, sans-serif">两条可能的补查结果，分别排序后看中间两项</text>
-<text x="23.00" y="87.00" text-anchor="start" font-size="18" font-weight="400" fill="#506378" font-family="Arial, Microsoft YaHei, sans-serif">再查到的计时对</text>
-<text x="306.00" y="87.00" text-anchor="start" font-size="18" font-weight="400" fill="#506378" font-family="Arial, Microsoft YaHei, sans-serif">原耗时，从小到大</text>
-<text x="635.00" y="87.00" text-anchor="start" font-size="18" font-weight="400" fill="#506378" font-family="Arial, Microsoft YaHei, sans-serif">候选耗时，从小到大</text>
-<text x="992.00" y="87.00" text-anchor="start" font-size="18" font-weight="400" fill="#506378" font-family="Arial, Microsoft YaHei, sans-serif">中位耗时降幅</text>
-<line x1="21.00" y1="101.00" x2="1138.00" y2="101.00" stroke="#D3DCE6" stroke-width="1" stroke-dasharray="none"/>
-<text x="23.00" y="143.00" text-anchor="start" font-size="21" font-weight="700" fill="#162537" font-family="Arial, Microsoft YaHei, sans-serif">(8, 5) 和未知</text>
-<text x="23.00" y="175.00" text-anchor="start" font-size="17" font-weight="400" fill="#506378" font-family="Arial, Microsoft YaHei, sans-serif">第四对任取非负值</text>
-<rect x="346.00" y="116.00" width="122.00" height="39.00" fill="#DFEBF5"/>
-<text x="315.00" y="143.00" text-anchor="middle" font-size="22" font-weight="400" fill="#506378" font-family="Arial, Microsoft YaHei, sans-serif">≤8</text>
-<text x="376.00" y="143.00" text-anchor="middle" font-size="22" font-weight="700" fill="#155B96" font-family="Arial, Microsoft YaHei, sans-serif">8</text>
-<text x="437.00" y="143.00" text-anchor="middle" font-size="22" font-weight="700" fill="#155B96" font-family="Arial, Microsoft YaHei, sans-serif">8</text>
-<text x="498.00" y="143.00" text-anchor="middle" font-size="22" font-weight="400" fill="#506378" font-family="Arial, Microsoft YaHei, sans-serif">≥8</text>
-<text x="407.00" y="176.00" text-anchor="middle" font-size="18" font-weight="400" fill="#162537" font-family="Arial, Microsoft YaHei, sans-serif">中位数 8</text>
-<rect x="669.00" y="116.00" width="122.00" height="39.00" fill="#DFEBF5"/>
-<text x="638.00" y="143.00" text-anchor="middle" font-size="22" font-weight="400" fill="#506378" font-family="Arial, Microsoft YaHei, sans-serif">≤5</text>
-<text x="699.00" y="143.00" text-anchor="middle" font-size="22" font-weight="700" fill="#155B96" font-family="Arial, Microsoft YaHei, sans-serif">5</text>
-<text x="760.00" y="143.00" text-anchor="middle" font-size="22" font-weight="700" fill="#155B96" font-family="Arial, Microsoft YaHei, sans-serif">5</text>
-<text x="821.00" y="143.00" text-anchor="middle" font-size="22" font-weight="400" fill="#506378" font-family="Arial, Microsoft YaHei, sans-serif">≥5</text>
-<text x="730.00" y="176.00" text-anchor="middle" font-size="18" font-weight="400" fill="#162537" font-family="Arial, Microsoft YaHei, sans-serif">中位数 5</text>
+<text x="21.00" y="38.00" text-anchor="start" font-size="25" font-weight="700" fill="#211d1b" font-family="Arial, Microsoft YaHei, sans-serif">a</text>
+<text x="55.00" y="38.00" text-anchor="start" font-size="22" font-weight="700" fill="#211d1b" font-family="Arial, Microsoft YaHei, sans-serif">两条可能的补查结果，分别排序后看中间两项</text>
+<text x="23.00" y="87.00" text-anchor="start" font-size="18" font-weight="400" fill="#635749" font-family="Arial, Microsoft YaHei, sans-serif">再查到的计时对</text>
+<text x="306.00" y="87.00" text-anchor="start" font-size="18" font-weight="400" fill="#635749" font-family="Arial, Microsoft YaHei, sans-serif">原耗时，从小到大</text>
+<text x="635.00" y="87.00" text-anchor="start" font-size="18" font-weight="400" fill="#635749" font-family="Arial, Microsoft YaHei, sans-serif">候选耗时，从小到大</text>
+<text x="992.00" y="87.00" text-anchor="start" font-size="18" font-weight="400" fill="#635749" font-family="Arial, Microsoft YaHei, sans-serif">中位耗时降幅</text>
+<line x1="21.00" y1="101.00" x2="1138.00" y2="101.00" stroke="#d6cbbc" stroke-width="1" stroke-dasharray="none"/>
+<text x="23.00" y="143.00" text-anchor="start" font-size="21" font-weight="700" fill="#211d1b" font-family="Arial, Microsoft YaHei, sans-serif">(8, 5) 和未知</text>
+<text x="23.00" y="175.00" text-anchor="start" font-size="17" font-weight="400" fill="#635749" font-family="Arial, Microsoft YaHei, sans-serif">第四对任取非负值</text>
+<rect x="346.00" y="116.00" width="122.00" height="39.00" fill="#eadcc5"/>
+<text x="315.00" y="143.00" text-anchor="middle" font-size="22" font-weight="400" fill="#635749" font-family="Arial, Microsoft YaHei, sans-serif">≤8</text>
+<text x="376.00" y="143.00" text-anchor="middle" font-size="22" font-weight="700" fill="#342e27" font-family="Arial, Microsoft YaHei, sans-serif">8</text>
+<text x="437.00" y="143.00" text-anchor="middle" font-size="22" font-weight="700" fill="#342e27" font-family="Arial, Microsoft YaHei, sans-serif">8</text>
+<text x="498.00" y="143.00" text-anchor="middle" font-size="22" font-weight="400" fill="#635749" font-family="Arial, Microsoft YaHei, sans-serif">≥8</text>
+<text x="407.00" y="176.00" text-anchor="middle" font-size="18" font-weight="400" fill="#211d1b" font-family="Arial, Microsoft YaHei, sans-serif">中位数 8</text>
+<rect x="669.00" y="116.00" width="122.00" height="39.00" fill="#eadcc5"/>
+<text x="638.00" y="143.00" text-anchor="middle" font-size="22" font-weight="400" fill="#635749" font-family="Arial, Microsoft YaHei, sans-serif">≤5</text>
+<text x="699.00" y="143.00" text-anchor="middle" font-size="22" font-weight="700" fill="#342e27" font-family="Arial, Microsoft YaHei, sans-serif">5</text>
+<text x="760.00" y="143.00" text-anchor="middle" font-size="22" font-weight="700" fill="#342e27" font-family="Arial, Microsoft YaHei, sans-serif">5</text>
+<text x="821.00" y="143.00" text-anchor="middle" font-size="22" font-weight="400" fill="#635749" font-family="Arial, Microsoft YaHei, sans-serif">≥5</text>
+<text x="730.00" y="176.00" text-anchor="middle" font-size="18" font-weight="400" fill="#211d1b" font-family="Arial, Microsoft YaHei, sans-serif">中位数 5</text>
 <text x="1053.00" y="143.00" text-anchor="middle" font-size="24" font-weight="700" fill="#B13A19" font-family="Arial, Microsoft YaHei, sans-serif">37.5%</text>
 <text x="1053.00" y="176.00" text-anchor="middle" font-size="18" font-weight="400" fill="#B13A19" font-family="Arial, Microsoft YaHei, sans-serif">未达 50%</text>
-<text x="23.00" y="238.00" text-anchor="start" font-size="21" font-weight="700" fill="#162537" font-family="Arial, Microsoft YaHei, sans-serif">(20, 0) 和 (20, 0)</text>
-<text x="23.00" y="270.00" text-anchor="start" font-size="17" font-weight="400" fill="#506378" font-family="Arial, Microsoft YaHei, sans-serif">两对均已补齐</text>
-<rect x="346.00" y="211.00" width="122.00" height="39.00" fill="#DFEBF5"/>
-<text x="315.00" y="238.00" text-anchor="middle" font-size="22" font-weight="400" fill="#506378" font-family="Arial, Microsoft YaHei, sans-serif">8</text>
-<text x="376.00" y="238.00" text-anchor="middle" font-size="22" font-weight="700" fill="#155B96" font-family="Arial, Microsoft YaHei, sans-serif">8</text>
-<text x="437.00" y="238.00" text-anchor="middle" font-size="22" font-weight="700" fill="#155B96" font-family="Arial, Microsoft YaHei, sans-serif">20</text>
-<text x="498.00" y="238.00" text-anchor="middle" font-size="22" font-weight="400" fill="#506378" font-family="Arial, Microsoft YaHei, sans-serif">20</text>
-<text x="407.00" y="271.00" text-anchor="middle" font-size="18" font-weight="400" fill="#162537" font-family="Arial, Microsoft YaHei, sans-serif">中位数 14</text>
-<rect x="669.00" y="211.00" width="122.00" height="39.00" fill="#DFEBF5"/>
-<text x="638.00" y="238.00" text-anchor="middle" font-size="22" font-weight="400" fill="#506378" font-family="Arial, Microsoft YaHei, sans-serif">0</text>
-<text x="699.00" y="238.00" text-anchor="middle" font-size="22" font-weight="700" fill="#155B96" font-family="Arial, Microsoft YaHei, sans-serif">0</text>
-<text x="760.00" y="238.00" text-anchor="middle" font-size="22" font-weight="700" fill="#155B96" font-family="Arial, Microsoft YaHei, sans-serif">5</text>
-<text x="821.00" y="238.00" text-anchor="middle" font-size="22" font-weight="400" fill="#506378" font-family="Arial, Microsoft YaHei, sans-serif">5</text>
-<text x="730.00" y="271.00" text-anchor="middle" font-size="18" font-weight="400" fill="#162537" font-family="Arial, Microsoft YaHei, sans-serif">中位数 2.5</text>
-<text x="1053.00" y="238.00" text-anchor="middle" font-size="24" font-weight="700" fill="#155B96" font-family="Arial, Microsoft YaHei, sans-serif">82.1%</text>
-<text x="1053.00" y="271.00" text-anchor="middle" font-size="18" font-weight="400" fill="#155B96" font-family="Arial, Microsoft YaHei, sans-serif">达到 50%</text>
-<line x1="21.00" y1="302.00" x2="1138.00" y2="302.00" stroke="#D3DCE6" stroke-width="1" stroke-dasharray="none"/>
-<text x="21.00" y="344.00" text-anchor="start" font-size="25" font-weight="700" fill="#162537" font-family="Arial, Microsoft YaHei, sans-serif">b</text>
-<text x="55.00" y="344.00" text-anchor="start" font-size="22" font-weight="700" fill="#162537" font-family="Arial, Microsoft YaHei, sans-serif">回到只知道两对 (8, 5) 的起点，目标从 37.50% 上调一个基点，补查方向就反过来</text>
-<text x="24.00" y="386.00" text-anchor="start" font-size="18" font-weight="400" fill="#506378" font-family="Arial, Microsoft YaHei, sans-serif">降幅门槛</text>
-<text x="260.00" y="386.00" text-anchor="start" font-size="18" font-weight="400" fill="#506378" font-family="Arial, Microsoft YaHei, sans-serif">可能证明，至少再查</text>
-<text x="569.00" y="386.00" text-anchor="start" font-size="18" font-weight="400" fill="#506378" font-family="Arial, Microsoft YaHei, sans-serif">可能推翻，至少再查</text>
-<text x="876.00" y="386.00" text-anchor="start" font-size="18" font-weight="400" fill="#506378" font-family="Arial, Microsoft YaHei, sans-serif">若第三对仍为 (8, 5)</text>
-<text x="23.00" y="420.00" text-anchor="start" font-size="20" font-weight="700" fill="#162537" font-family="Arial, Microsoft YaHei, sans-serif">37.50%</text>
-<line x1="261.00" y1="413.00" x2="316.00" y2="413.00" stroke="#155B96" stroke-width="7" stroke-dasharray="none"/>
-<text x="395.00" y="420.00" text-anchor="start" font-size="19" font-weight="700" fill="#155B96" font-family="Arial, Microsoft YaHei, sans-serif">1 对</text>
+<text x="23.00" y="238.00" text-anchor="start" font-size="21" font-weight="700" fill="#211d1b" font-family="Arial, Microsoft YaHei, sans-serif">(20, 0) 和 (20, 0)</text>
+<text x="23.00" y="270.00" text-anchor="start" font-size="17" font-weight="400" fill="#635749" font-family="Arial, Microsoft YaHei, sans-serif">两对均已补齐</text>
+<rect x="346.00" y="211.00" width="122.00" height="39.00" fill="#eadcc5"/>
+<text x="315.00" y="238.00" text-anchor="middle" font-size="22" font-weight="400" fill="#635749" font-family="Arial, Microsoft YaHei, sans-serif">8</text>
+<text x="376.00" y="238.00" text-anchor="middle" font-size="22" font-weight="700" fill="#342e27" font-family="Arial, Microsoft YaHei, sans-serif">8</text>
+<text x="437.00" y="238.00" text-anchor="middle" font-size="22" font-weight="700" fill="#342e27" font-family="Arial, Microsoft YaHei, sans-serif">20</text>
+<text x="498.00" y="238.00" text-anchor="middle" font-size="22" font-weight="400" fill="#635749" font-family="Arial, Microsoft YaHei, sans-serif">20</text>
+<text x="407.00" y="271.00" text-anchor="middle" font-size="18" font-weight="400" fill="#211d1b" font-family="Arial, Microsoft YaHei, sans-serif">中位数 14</text>
+<rect x="669.00" y="211.00" width="122.00" height="39.00" fill="#eadcc5"/>
+<text x="638.00" y="238.00" text-anchor="middle" font-size="22" font-weight="400" fill="#635749" font-family="Arial, Microsoft YaHei, sans-serif">0</text>
+<text x="699.00" y="238.00" text-anchor="middle" font-size="22" font-weight="700" fill="#342e27" font-family="Arial, Microsoft YaHei, sans-serif">0</text>
+<text x="760.00" y="238.00" text-anchor="middle" font-size="22" font-weight="700" fill="#342e27" font-family="Arial, Microsoft YaHei, sans-serif">5</text>
+<text x="821.00" y="238.00" text-anchor="middle" font-size="22" font-weight="400" fill="#635749" font-family="Arial, Microsoft YaHei, sans-serif">5</text>
+<text x="730.00" y="271.00" text-anchor="middle" font-size="18" font-weight="400" fill="#211d1b" font-family="Arial, Microsoft YaHei, sans-serif">中位数 2.5</text>
+<text x="1053.00" y="238.00" text-anchor="middle" font-size="24" font-weight="700" fill="#342e27" font-family="Arial, Microsoft YaHei, sans-serif">82.1%</text>
+<text x="1053.00" y="271.00" text-anchor="middle" font-size="18" font-weight="400" fill="#342e27" font-family="Arial, Microsoft YaHei, sans-serif">达到 50%</text>
+<line x1="21.00" y1="302.00" x2="1138.00" y2="302.00" stroke="#d6cbbc" stroke-width="1" stroke-dasharray="none"/>
+<text x="21.00" y="344.00" text-anchor="start" font-size="25" font-weight="700" fill="#211d1b" font-family="Arial, Microsoft YaHei, sans-serif">b</text>
+<text x="55.00" y="344.00" text-anchor="start" font-size="22" font-weight="700" fill="#211d1b" font-family="Arial, Microsoft YaHei, sans-serif">回到只知道两对 (8, 5) 的起点，目标从 37.50% 上调一个基点，补查方向就反过来</text>
+<text x="24.00" y="386.00" text-anchor="start" font-size="18" font-weight="400" fill="#635749" font-family="Arial, Microsoft YaHei, sans-serif">降幅门槛</text>
+<text x="260.00" y="386.00" text-anchor="start" font-size="18" font-weight="400" fill="#635749" font-family="Arial, Microsoft YaHei, sans-serif">可能证明，至少再查</text>
+<text x="569.00" y="386.00" text-anchor="start" font-size="18" font-weight="400" fill="#635749" font-family="Arial, Microsoft YaHei, sans-serif">可能推翻，至少再查</text>
+<text x="876.00" y="386.00" text-anchor="start" font-size="18" font-weight="400" fill="#635749" font-family="Arial, Microsoft YaHei, sans-serif">若第三对仍为 (8, 5)</text>
+<text x="23.00" y="420.00" text-anchor="start" font-size="20" font-weight="700" fill="#211d1b" font-family="Arial, Microsoft YaHei, sans-serif">37.50%</text>
+<line x1="261.00" y1="413.00" x2="316.00" y2="413.00" stroke="#342e27" stroke-width="7" stroke-dasharray="none"/>
+<text x="395.00" y="420.00" text-anchor="start" font-size="19" font-weight="700" fill="#342e27" font-family="Arial, Microsoft YaHei, sans-serif">1 对</text>
 <line x1="569.00" y1="413.00" x2="679.00" y2="413.00" stroke="#B13A19" stroke-width="7" stroke-dasharray="none"/>
 <text x="703.00" y="420.00" text-anchor="start" font-size="19" font-weight="700" fill="#B13A19" font-family="Arial, Microsoft YaHei, sans-serif">2 对</text>
-<text x="877.00" y="420.00" text-anchor="start" font-size="19" font-weight="700" fill="#155B96" font-family="Arial, Microsoft YaHei, sans-serif">达标</text>
-<text x="23.00" y="457.00" text-anchor="start" font-size="20" font-weight="700" fill="#162537" font-family="Arial, Microsoft YaHei, sans-serif">37.51%</text>
-<line x1="261.00" y1="450.00" x2="371.00" y2="450.00" stroke="#155B96" stroke-width="7" stroke-dasharray="none"/>
-<text x="395.00" y="457.00" text-anchor="start" font-size="19" font-weight="700" fill="#155B96" font-family="Arial, Microsoft YaHei, sans-serif">2 对</text>
+<text x="877.00" y="420.00" text-anchor="start" font-size="19" font-weight="700" fill="#342e27" font-family="Arial, Microsoft YaHei, sans-serif">达标</text>
+<text x="23.00" y="457.00" text-anchor="start" font-size="20" font-weight="700" fill="#211d1b" font-family="Arial, Microsoft YaHei, sans-serif">37.51%</text>
+<line x1="261.00" y1="450.00" x2="371.00" y2="450.00" stroke="#342e27" stroke-width="7" stroke-dasharray="none"/>
+<text x="395.00" y="457.00" text-anchor="start" font-size="19" font-weight="700" fill="#342e27" font-family="Arial, Microsoft YaHei, sans-serif">2 对</text>
 <line x1="569.00" y1="450.00" x2="624.00" y2="450.00" stroke="#B13A19" stroke-width="7" stroke-dasharray="none"/>
 <text x="703.00" y="457.00" text-anchor="start" font-size="19" font-weight="700" fill="#B13A19" font-family="Arial, Microsoft YaHei, sans-serif">1 对</text>
 <text x="877.00" y="457.00" text-anchor="start" font-size="19" font-weight="700" fill="#B13A19" font-family="Arial, Microsoft YaHei, sans-serif">未达标</text>
-<text x="23.00" y="494.00" text-anchor="start" font-size="20" font-weight="700" fill="#162537" font-family="Arial, Microsoft YaHei, sans-serif">50.00%</text>
-<line x1="261.00" y1="487.00" x2="371.00" y2="487.00" stroke="#155B96" stroke-width="7" stroke-dasharray="none"/>
-<text x="395.00" y="494.00" text-anchor="start" font-size="19" font-weight="700" fill="#155B96" font-family="Arial, Microsoft YaHei, sans-serif">2 对</text>
+<text x="23.00" y="494.00" text-anchor="start" font-size="20" font-weight="700" fill="#211d1b" font-family="Arial, Microsoft YaHei, sans-serif">50.00%</text>
+<line x1="261.00" y1="487.00" x2="371.00" y2="487.00" stroke="#342e27" stroke-width="7" stroke-dasharray="none"/>
+<text x="395.00" y="494.00" text-anchor="start" font-size="19" font-weight="700" fill="#342e27" font-family="Arial, Microsoft YaHei, sans-serif">2 对</text>
 <line x1="569.00" y1="487.00" x2="624.00" y2="487.00" stroke="#B13A19" stroke-width="7" stroke-dasharray="none"/>
 <text x="703.00" y="494.00" text-anchor="start" font-size="19" font-weight="700" fill="#B13A19" font-family="Arial, Microsoft YaHei, sans-serif">1 对</text>
 <text x="877.00" y="494.00" text-anchor="start" font-size="19" font-weight="700" fill="#B13A19" font-family="Arial, Microsoft YaHei, sans-serif">未达标</text>
-<text x="23.00" y="538.00" text-anchor="start" font-size="18" font-weight="400" fill="#506378" font-family="Arial, Microsoft YaHei, sans-serif">原计划 4 对。上图为两种假设，浅蓝底标出中间两项。下图为最有利结果下的补查下界，实际未必够。</text>
+<text x="23.00" y="538.00" text-anchor="start" font-size="18" font-weight="400" fill="#635749" font-family="Arial, Microsoft YaHei, sans-serif">原计划 4 对。上图为两种假设，米色底标出中间两项。下图为最有利结果下的补查下界，实际未必够。</text>
 </svg>

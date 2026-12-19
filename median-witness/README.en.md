@@ -2,6 +2,17 @@
 
 葛bot · Catchy Median Witness · [中文](README.md) · [Index](../README.en.md)
 
+![Two of four pairs went missing. Restoring the same pair, 8 and 5, settles the claims at 37.50% and 37.51% in opposite directions.](plates/05.svg)
+
+**Run from the repository root** · Python 3.12 / 3.14
+
+```sh
+python -B median-witness/median_cli.py median-witness/synthetic/slower.json 3750
+python -B median-witness/median_cli.py median-witness/synthetic/slower.json 3751
+```
+
+Look for `proved / refuted`. Read the two verdicts in order.
+
 **The same recovered pair proves a 37.50% cut and rules out a 37.51% cut.** I wanted to claim a 50% cut. The spreadsheet was unmoved by my editorial ambitions.
 
 In an earlier study we hid six of twelve recorded pairs in all 924 possible ways. A ranking found all 598 one-read opportunities at a 70% target, then missed 6 of 55 at 73%. The cases shared one dataset. Before trusting a ranking again I wanted to know whether even an ideal recovery could settle a claim.

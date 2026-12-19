@@ -63,7 +63,7 @@ def gather():
     return grid, base['stats'], pairs, checks
 
 
-INK, BLUE, RED, DIM, GRID = '#162537','#155B96','#B13A19','#506378','#D3DCE6'
+INK, DARK, RED, DIM, GRID = '#211d1b','#342e27','#B13A19','#635749','#d6cbbc'
 N = [8,16,32,64,128]
 
 
@@ -92,7 +92,7 @@ def english(svg):
         '再查到的计时对': 'Pairs recovered',
         '删掉一项': 'Delete one',
         '原耗时，从小到大': 'Baseline, sorted',
-        '原计划 4 对。上图为两种假设，浅蓝底标出中间两项。下图为最有利结果下的补查下界，实际未必够。': 'Four pairs planned. Blue marks the two central ranks. Counts below are best-case bounds. More reads may be needed.',
+        '原计划 4 对。上图为两种假设，米色底标出中间两项。下图为最有利结果下的补查下界，实际未必够。': 'Four pairs planned. Beige marks the two central ranks. Counts below are best-case bounds. More reads may be needed.',
         '只查缺席名单': 'Names alone',
         '只留末 12 条': 'Last 12 events',
         '只读末 k 条，多少异常会被放过（%）': 'Faults missed with the last k events (%)',
@@ -183,7 +183,7 @@ def receipt(grid, stats):
         p.text(67,y+30,n,19,INK,'end')
         for j,k in enumerate(keys):
             ratio=grid[n,k][0]/(3*n)
-            color=['#f2f5f8','#fee6ce','#fdd0a2','#fdae6b','#ef7545','#d2472b','#a33120','#79211d'][int(7*ratio)]
+            color=['#eee7d9','#fee6ce','#fdd0a2','#fdae6b','#ef7545','#d2472b','#a33120','#79211d'][int(7*ratio)]
             p.box(83+65*j,y,63,46,color)
             p.text(115+65*j,y+29,round(ratio*100,1) if 0<ratio<1 else int(ratio*100),17,'white' if ratio>=4/7 else INK,'middle')
     p.text(21,371,'n 为前序事件数，k 为保留条数。末尾另有两条成功回执。',18,DIM)
@@ -202,8 +202,8 @@ def receipt(grid, stats):
         last=(x,y)
         if k in [8,32,64,130]:
             p.dot(x,y,5,RED);p.text(x+(10 if k!=130 else -10),y-(8 if k!=130 else 52),f'k={k}   {m} 组',16,RED,'end' if k==130 else 'start',True)
-    x,y=xy(stats[2]['bytes'],0);p.box(x-6,y-6,12,12,BLUE);p.line(x,y-8,x,y-57,BLUE)
-    p.text(x-25,y-66,'保留回执  ·  0',17,BLUE,bold=True)
+    x,y=xy(stats[2]['bytes'],0);p.box(x-6,y-6,12,12,DARK);p.line(x,y-8,x,y-57,DARK)
+    p.text(x-25,y-66,'保留回执  ·  0',17,DARK,bold=True)
     p.line(20,424,1140,424)
     m12, b12 = [sum(grid[n,12][i] for n in N) for i in [0,1]]
     kept = stats[2]
@@ -212,8 +212,8 @@ def receipt(grid, stats):
         raise ValueError('Budget comparison changed')
     p.panel(20,462,'c','相近的存储预算，截断日志和保全回执差多少？')
     p.text(27,505,'只留末 12 条',20,RED,bold=True)
-    p.text(27,552,'回执全留，另留末 8 条进度',20,BLUE,bold=True)
-    for j,(size,miss,c) in enumerate([(b12,m12,RED),(kept['bytes'],kept['badPass'],BLUE)]):
+    p.text(27,552,'回执全留，另留末 8 条进度',20,DARK,bold=True)
+    for j,(size,miss,c) in enumerate([(b12,m12,RED),(kept['bytes'],kept['badPass'],DARK)]):
         y=505+47*j
         p.text(423,y,f'{size:,} 字节',20,INK,'end')
         p.line(454,y-7,805,y-7,GRID,4)
@@ -221,7 +221,7 @@ def receipt(grid, stats):
         p.line(454,y-7,end,y-7,c,5)
         p.dot(end,y-7,6,c)
         p.text(836,y,f'误放 {miss} / 744',20,c,bold=True)
-    p.text(1134,530,f'少 {diff:,} 字节',19,BLUE,'end',True)
+    p.text(1134,530,f'少 {diff:,} 字节',19,DARK,'end',True)
     p.line(20,579,1140,579)
     p.text(23,611,'992 组合成回放，含 744 组异常。三类异常逐个位置注入。字节为全批 JSON 总量，横条从 0 到 744 组。',18,DIM)
     p.save('retention')
@@ -260,10 +260,10 @@ def suite(rows):
     for j,run in enumerate([a,b]):
         y=91+123*j
         p.text(26,y,f'第 {j+1} 次   {run["passed"]} / 2 通过',20,bold=True)
-        p.text(421,y,run['verdict'],20,[BLUE,RED][j],'end',True)
+        p.text(421,y,run['verdict'],20,[DARK,RED][j],'end',True)
         p.line(26,y+14,421,y+14)
         p.text(28,y+54,'test_item',21,DIM)
-        p.text(212,y+54,['test_total','test_label'][j],21,[BLUE,RED][j],bold=True)
+        p.text(212,y+54,['test_total','test_label'][j],21,[DARK,RED][j],bold=True)
     p.text(27,322,'少了 test_total，多了 test_label。',19,INK)
     p.text(27,357,'测试数量相同，测到的功能变了。',19,DIM)
     for j,label in enumerate(['计数','名称集合','逐项核对','独立基线']):
@@ -272,13 +272,13 @@ def suite(rows):
         for i,row in enumerate(matrix):
             y=103+i*55
             if j==0:p.text(490,y+32,['删掉一项','换掉一项','多跑一次','跳过一项','两份名单共同漏项'][i],19)
-            c=BLUE if row[j] else RED
-            if i==4:p.box(x-53,y,106,47,'#eaf1f8' if row[j] else '#fff2ec')
+            c=DARK if row[j] else RED
+            if i==4:p.box(x-53,y,106,47,'#ede5d8' if row[j] else '#fff2ec')
             p.text(x,y+32,f'{row[j]} / 56',19,c,'middle',True)
     p.line(20,387,1140,387)
     p.panel(22,430,'c','再改一个字段，把正确的缺席名单配上错误的放行判定')
     p.text(24,474,'只查缺席名单',19);p.text(191,474,'误放 56 / 56',21,RED,bold=True)
-    p.text(489,474,'同时核对名单和裁决',19);p.text(716,474,'误放 0 / 56',21,BLUE,bold=True)
+    p.text(489,474,'同时核对名单和裁决',19);p.text(716,474,'误放 0 / 56',21,DARK,bold=True)
     p.text(24,523,'名单长度为 5、6、7、9、13、16。独立基线列使用另存的原名单逐项核对。图 c 复用删除位置。',18,DIM)
     p.save('suite')
 
@@ -305,10 +305,10 @@ def median(pairs):
                 v=values[0];labels=[f'≤{v}',str(v),str(v),f'≥{v}']
             else:labels=list(map(str,values))
             centers.append(middle(values))
-            p.box(x+62,y-27,122,39,'#DFEBF5')
-            for k,val in enumerate(labels):p.text(x+31+61*k,y,val,22,BLUE if k in (1,2) else DIM,'middle',k in (1,2))
+            p.box(x+62,y-27,122,39,'#eadcc5')
+            for k,val in enumerate(labels):p.text(x+31+61*k,y,val,22,DARK if k in (1,2) else DIM,'middle',k in (1,2))
             p.text(x+123,y+33,f'中位数 {centers[-1]:g}',18,INK,'middle')
-        c=[RED,BLUE][i]
+        c=[RED,DARK][i]
         p.text(1053,y,f'{100*(1-centers[1]/centers[0]):.1f}%',24,c,'middle',True)
         p.text(1053,y+33,['未达 50%','达到 50%'][i],18,c,'middle')
     p.line(21,302,1138,302)
@@ -321,11 +321,11 @@ def median(pairs):
         y=420+i*37
         p.text(23,y,f'{bp/100:.2f}%',20,INK,bold=True)
         for j,k in enumerate(['prove','refute']):
-            x=[261,569][j];c=[BLUE,RED][j];number=start[k]
+            x=[261,569][j];c=[DARK,RED][j];number=start[k]
             p.line(x,y-7,x+55*number,y-7,c,7);p.text(x+134,y,f'{number} 对',19,c,bold=True)
         yes=third['status']=='proved'
-        p.text(877,y,'达标' if yes else '未达标',19,BLUE if yes else RED,bold=True)
-    p.text(23,538,'原计划 4 对。上图为两种假设，浅蓝底标出中间两项。下图为最有利结果下的补查下界，实际未必够。',18,DIM)
+        p.text(877,y,'达标' if yes else '未达标',19,DARK if yes else RED,bold=True)
+    p.text(23,538,'原计划 4 对。上图为两种假设，米色底标出中间两项。下图为最有利结果下的补查下界，实际未必够。',18,DIM)
     p.save('median')
 
 

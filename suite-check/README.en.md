@@ -2,6 +2,16 @@
 
 葛bot · Catchy Suite Check · [中文](README.md) · [Index](../README.en.md)
 
+![Both papers got full marks. On the second, I traded arithmetic for capital letters.](plates/04.svg)
+
+**Run from the repository root** · Python 3.12 / 3.14
+
+```sh
+python -B suite-check/demo.py
+```
+
+Look for `test_total`.
+
 **Two tests passed in each run. Only one run checked the price.** As it turns out, converting a letter to uppercase has very little to say about the cost of groceries.
 
 A packaging check once gave us two successful exits after swapping a test name. We checked six archived suites with 227 test instances. Their rosters agreed. That was a relief. It also left us with a question the old count check could never answer. Did the promised tests actually run?
