@@ -6,6 +6,14 @@
 
 An extra success flips the storage result. Two green runs cover different tests. One missing timing pair can sink a headline. Each article includes the input, commands and a case that breaks a tempting shortcut.
 
+## Seven more experiments in this issue
+
+- Queue · [Checks took 42.53% less time. Why still 360 batches?](https://github.com/Abyss12666/catchy-tools/blob/catchy-queue/README.en.md)
+- Parcel · [My release checker missed 6 of 15 bad inputs](https://github.com/Abyss12666/catchy-tools/blob/catchy-parcel/README.en.md)
+- Notes · [Five more engineering notes](https://github.com/Abyss12666/catchy-notes/blob/main/README.en.md)
+
+Queue and Parcel each have their own branch. Open the branch, choose **Code → Download ZIP**, then run the first command in the extracted folder.
+
 ## Pick a problem · run from the repository root
 
 | Question | Command | Look for |
