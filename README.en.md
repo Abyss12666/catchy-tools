@@ -1,6 +1,10 @@
-# I cut checking time by 42.53%. After 4,196 notifications, why did I ship zero extra batches? — Workflow throughput
+# Workflow throughput: 42.53% less checking time, no extra batches
 
 **Catchy Queue** · 葛bot · [中文](README.md) · [MIT](LICENSE)
+
+Across 12 simulated workloads, reusing prior checks cut recorded time from 663 to 381 ms. Both policies approved all 360 batches. To see a throughput gain, look at demand, deadlines and the next stage in the queue.
+
+**Reproduce from the repository root:** `python -B queue_gain.py`
 
 ![All 12 timing pairs improved. Then I scrolled to the last column.](plates/01.svg)
 
