@@ -1,0 +1,146 @@
+[
+  {
+    "id": "c01",
+    "goal": "diagnose",
+    "next": "trace",
+    "idea": "按批次任务号调出已有日志，沿票据页号逐步核对裁切、识别、金额解析和结果写回，把首次出现空值的位置与缺少日志的环节分开标记。"
+  },
+  {
+    "id": "c02",
+    "goal": "compare",
+    "next": "script",
+    "idea": "Write a Friday batch script that pairs both models on each new clip, saves their disagreements by noise type and reports noisy-speech accuracy alongside peak handset memory and latency."
+  },
+  {
+    "id": "c03",
+    "goal": "explain",
+    "next": "chart",
+    "idea": "印一张左右对照图，左边给一张未揭晓答案的图标出模型预测的八成把握，右边给十张已核对的图逐一打勾打叉，让学员数出八张正确再写下两句话的分母。"
+  },
+  {
+    "id": "c04",
+    "goal": "explain",
+    "next": "demo",
+    "idea": "Add a scrubber to a local copy of the training page so the editor can pause before the final sound, guess the last word and advance one audio chunk to see the provisional caption change and lock."
+  },
+  {
+    "id": "c05",
+    "goal": "reproduce",
+    "next": "trace",
+    "idea": "从昨天的收件记录还原一份按到达序号排列的清单，逐行串起源文件行号、批次边界和向量行校验值，缺失的顺序单独标空。"
+  },
+  {
+    "id": "c06",
+    "goal": "compare",
+    "next": "trace",
+    "idea": "Make a local flip log with one card per query whose winner changed, showing both recipes’ rank paths and the exact ingredient or cooking constraint each winner satisfies or misses."
+  },
+  {
+    "id": "c07",
+    "goal": "compare",
+    "next": "chart",
+    "idea": "把历史工单按到达时间用各档阈值回放，画出每档从早到晚的累计转人工曲线，在每天两百条的横线上标出触顶时刻和随后溢出的单量。"
+  },
+  {
+    "id": "c08",
+    "goal": "diagnose",
+    "next": "script",
+    "idea": "Run a four-way batch replay script that toggles padding and loader versions independently, resets the seed each time and streams mask lengths and the first divergent training step to the build log before cleanup."
+  },
+  {
+    "id": "c09",
+    "goal": "diagnose",
+    "next": "trace",
+    "idea": "在现有调试页用全名和口语各查一次，把新旧规则的召回名次、重排分和最终位置并排抄成两条轨迹，圈出新版首次落后的环节。"
+  },
+  {
+    "id": "c10",
+    "goal": "reproduce",
+    "next": "chart",
+    "idea": "Regenerate the reference with per-epoch logging and make a printable grid with one panel per partner run, overlaying the reference and marking the epoch of each curve’s steepest gain."
+  },
+  {
+    "id": "c11",
+    "goal": "compare",
+    "next": "demo",
+    "idea": "做一个本地盲听页，粘贴对白后用同一声线随机播放两版，听众按键标出换气别扭的字，投票后再揭晓方案和分歧最集中的台词。"
+  },
+  {
+    "id": "c12",
+    "goal": "explain",
+    "next": "trace",
+    "idea": "Print a foldout of the saved run with three numbered paths from the answer’s citation marks back through the retrieved passages to the same source document ID."
+  },
+  {
+    "id": "c13",
+    "goal": "diagnose",
+    "next": "chart",
+    "idea": "Turn the daily exports into a heatmap of median rank loss by date and number of tokens clipped, with a separate row for equally long titles that lost no tokens."
+  },
+  {
+    "id": "c14",
+    "goal": "explain",
+    "next": "demo",
+    "idea": "在平板上把叶片缩略图按相似度排成一列，让新人拖动练习用的分界线，实时高亮刚过线的叶片并显示这一小步新增了多少匹配。"
+  },
+  {
+    "id": "c15",
+    "goal": "reproduce",
+    "next": "demo",
+    "idea": "Build a browser replay that scales each saved click from the original photo to the displayed image bounds, lets the evening group step through the sequence and checks all three masks at original resolution."
+  },
+  {
+    "id": "c16",
+    "goal": "diagnose",
+    "next": "chart",
+    "idea": "按星期逐天对齐午饭前后的分钟刻度，把排队时长、首字延迟和后续生成速度画成三排热力图，用同一条竖线标出每天最早出现异常的分钟。"
+  },
+  {
+    "id": "c17",
+    "goal": "diagnose",
+    "next": "trace",
+    "idea": "Build a local timeline of the saved caption messages keyed by cue ID and revision, replacing the unit number with a marker and flagging the first update or replacement that loses it."
+  },
+  {
+    "id": "c18",
+    "goal": "reproduce",
+    "next": "script",
+    "idea": "把上次的纠偏角度、补边尺寸和识别器版本写进离线批处理包，单命令跑完后逐步核对中间图像和税号的校验值，缺参数就报出缺项。"
+  },
+  {
+    "id": "c19",
+    "goal": "explain",
+    "next": "chart",
+    "idea": "Print two equal-word-count headlines that differ by one rare word as rows of actual tokenizer pieces, with one square per token and a shared budget line crossing both rows."
+  },
+  {
+    "id": "c20",
+    "goal": "explain",
+    "next": "trace",
+    "idea": "把上周的问答记录做成逐步揭开的纸条，从提问、召回名单、重排次序一路追到引用原句，让实习生沿同一段落编号找出它在哪一步升到了首位。"
+  },
+  {
+    "id": "c21",
+    "goal": "compare",
+    "next": "demo",
+    "idea": "Make a local page where archivists drop in a scan and move one synchronized magnifier across the original and both cleanups, toggling OCR punctuation boxes over faint strokes and specks."
+  },
+  {
+    "id": "c22",
+    "goal": "reproduce",
+    "next": "script",
+    "idea": "做一个教学机一键脚本，开机后先校验只读盘上的权重和样本，再固定种子、采样顺序和确定性设置，在临时目录完成微调并自动对照上次分数。"
+  },
+  {
+    "id": "c23",
+    "goal": "reproduce",
+    "next": "script",
+    "idea": "Package a one-command CPU benchmark that checks the weights and thread count, logs warmup separately and recomputes the published latency statistic from timed iterations using the original settings."
+  },
+  {
+    "id": "c24",
+    "goal": "compare",
+    "next": "script",
+    "idea": "写个可追加语料的批处理脚本，让两套词表逐句对跑，每批列出最长一成句子省下的解码步数、嵌入层新增字节和实测峰值内存差。"
+  }
+]

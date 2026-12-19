@@ -1,0 +1,122 @@
+[
+  {
+    "id": "c01",
+    "wish": "把那张缺了角的票据再过一遍吧。",
+    "context": "同一张扫描件，单张识别有金额，攒成一批就空了。值班同事只留了那一批的任务号，今晚不能重跑。"
+  },
+  {
+    "id": "c02",
+    "wish": "Let's put the smaller model on the bench.",
+    "context": "The two intent models are close on clean speech. We only have room for one on the handset. The audio team adds new noisy clips to a folder every Friday."
+  },
+  {
+    "id": "c03",
+    "wish": "给标注员讲置信度时，怎么说清「这张有八成把握」跟「这批对了八成」的区别？",
+    "context": "入门课讲图片分类的置信度。上次拿单张猫图举例，学员都记住了那只猫，课后还是把两句话混着用。讲义得印在纸上。"
+  },
+  {
+    "id": "c04",
+    "wish": "Can we walk through that last caption again?",
+    "context": "Our subtitle editor is learning how streaming recognition works. The example ends with a word that changes when the speaker finishes. That revision is expected. The editor has the training page open."
+  },
+  {
+    "id": "c05",
+    "wish": "交班后我就不在线了，别让夜班靠猜去还原昨天那批向量。",
+    "context": "对方已经把同一版编码器装好了。语料是按到达顺序分批的，归档却按文件名排过序。两边要拿到逐行一致的结果。"
+  },
+  {
+    "id": "c06",
+    "wish": "I could use a second set of eyes on those rankings.",
+    "context": "Two search rerankers tied on the weekly score. We need to pick one for the recipe index. The food editors care about the few queries where the top result flips, and they already have the aggregate numbers."
+  },
+  {
+    "id": "c07",
+    "wish": "这道门槛，咱们再看一眼。",
+    "context": "客服分类器分数低就转人工。排班只够每天接两百条，上一轮把阈值定得太高，午饭前就用光了名额。例会上得拍板下周用哪一档。"
+  },
+  {
+    "id": "c08",
+    "wish": "The training run goes sideways as soon as we mix in the short clips. Can you narrow it down?",
+    "context": "Padding and the new audio loader landed on the same day. The failure follows one batch. Our build worker has the batch and can run unattended jobs, but it discards its working directory on exit."
+  },
+  {
+    "id": "c09",
+    "wish": "帮我把这条检索链捋顺。",
+    "context": "知识库有一条刚更正的退换货规则。搜全名能中，换个口语说法就被旧版挤走。排查时只能用现成的浏览器调试页，线上参数不能动。"
+  },
+  {
+    "id": "c10",
+    "wish": "I want the next lab to get the same bend in the learning curve without borrowing our machines.",
+    "context": "The other team already has our training entry point, split and seeds. Their review form calls for a visual check of every run against a reference across epochs. Our report only includes the final score."
+  },
+  {
+    "id": "c11",
+    "wish": "两套断句方案都挺顺耳，给有声书选哪套？",
+    "context": "编辑部最在意对白里换气的位置。测速结果已经看过，差距不到一成。试听会每人带一段自己编的对白，不想提前知道用的是哪套。"
+  },
+  {
+    "id": "c12",
+    "wish": "Could you show the interns how a single document winds up taking three places in the answer?",
+    "context": "This is part of the retrieval workshop. The repeated citation is intentional. We saved one real run from the training corpus, and the interns will be reading the handout on the bus."
+  },
+  {
+    "id": "c13",
+    "wish": "I could use a second set of eyes on those rankings.",
+    "context": "A week ago long product names started sinking below accessories. The ranking model is unchanged. I have daily exports of title lengths, token counts before and after clipping, and rank changes for a million items."
+  },
+  {
+    "id": "c14",
+    "wish": "这道门槛，咱们再看一眼。",
+    "context": "新人在平板上学用照片识别植物，练习用的是一组叶片特写。相似度下限早就定了，他们想弄懂为什么改一点点就会多出好多匹配。"
+  },
+  {
+    "id": "c15",
+    "wish": "Can the evening group get exactly the same three masks we got this morning?",
+    "context": "The lab uses browser workstations with no terminal. The image segmenter is deterministic for a given sequence of clicks. We saved the coordinates on the original photograph, but the evening group has different screen sizes."
+  },
+  {
+    "id": "c16",
+    "wish": "别再拿一条总耗时糊弄我了，最近出字怎么忽快忽慢的？",
+    "context": "生成服务在午饭前后卡顿，机器利用率一直很平。手头有一周按分钟汇总的排队时长、首字延迟和后续生成速度，单次请求已经过期。"
+  },
+  {
+    "id": "c17",
+    "wish": "Can we walk through that last caption again?",
+    "context": "The recording ends with a shipping address. The decoded words in storage include the apartment number, but the viewer drops it. We kept the messages from that playback session."
+  },
+  {
+    "id": "c18",
+    "wish": "把那张缺了角的票据再过一遍吧。",
+    "context": "上次在笔记本上用固定角度纠偏后再补边，识别出了完整的税号。外地同事只有一台干净的批处理机和同一份扫描件，要独立拿到相同结果。"
+  },
+  {
+    "id": "c19",
+    "wish": "How do I get across why a rare word can eat up so much of the input budget?",
+    "context": "The copy desk is putting together a one-page print guide on subword tokenization. They already know what truncation means. They keep guessing the cost of a headline by counting spaces."
+  },
+  {
+    "id": "c20",
+    "wish": "帮我把这条检索链捋顺。",
+    "context": "周五给实习生讲一次从提问到引用的全过程。他们知道向量的概念，还分不清召回和重排的分工。上周课堂用的那条问答留了完整记录。"
+  },
+  {
+    "id": "c21",
+    "wish": "Which cleanup setting should we keep for old notebook scans?",
+    "context": "One setting erases faint pencil marks and the other leaves specks that turn into punctuation during text recognition. The archivists want to decide on their own pages under magnification during a remote meeting."
+  },
+  {
+    "id": "c22",
+    "wish": "把上回那轮小样本微调搬到教学机上，周一换一拨人也得能跑出同一个分数。",
+    "context": "课程镜像每次关机都会还原。权重和样本都放在只读盘，以前的课堂练习靠助教逐个点单元格，还漏过一次设置随机种子。"
+  },
+  {
+    "id": "c23",
+    "wish": "Let's put the smaller model on the bench.",
+    "context": "The model choice is settled. Our partner has the same CPU and weights, but their timing includes warmup. They need to independently match the latency number we reported on a fresh machine."
+  },
+  {
+    "id": "c24",
+    "wish": "词表要不要扩一倍？先替我算算这笔账。",
+    "context": "准备给方言转写模型换分词器。长句能省多少步、内存要涨多少都得算，语料本周还要到三批。测试机只能交批作业。"
+  }
+]

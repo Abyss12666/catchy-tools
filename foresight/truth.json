@@ -1,0 +1,146 @@
+[
+  {
+    "id": "c01",
+    "goal": "diagnose",
+    "next": "trace",
+    "followup": "能按任务号把原来的裁剪坐标、送进识别器的图块和识别器吐出的文字依次捞出来吗？我想看金额最早在哪儿没的。"
+  },
+  {
+    "id": "c02",
+    "goal": "compare",
+    "next": "script",
+    "followup": "Could you give us one command that scores both builds on whatever is in that folder and returns the misses and peak memory for each?"
+  },
+  {
+    "id": "c03",
+    "goal": "explain",
+    "next": "chart",
+    "followup": "能把预测分数分段，每段的平均分和实际答对的比例画成并排的柱子吗？把每段有几张也标上。"
+  },
+  {
+    "id": "c04",
+    "goal": "explain",
+    "next": "demo",
+    "followup": "Can you let her drag the end of the audio back and forth and watch which words are still provisional?"
+  },
+  {
+    "id": "c05",
+    "goal": "reproduce",
+    "next": "trace",
+    "followup": "把昨天实际读入的行号、每批的分界和对应的向量校验值按原顺序给我行吗？他们要照着喂一遍。"
+  },
+  {
+    "id": "c06",
+    "goal": "compare",
+    "next": "trace",
+    "followup": "For just the disagreements, can I get each original query with the candidates in the order each model returned them, including the unrounded scores?"
+  },
+  {
+    "id": "c07",
+    "goal": "compare",
+    "next": "chart",
+    "followup": "把几个候选值的日均转人工量和漏掉的急件数画在同一张图里，顺便标出两百条的线，行吗？"
+  },
+  {
+    "id": "c08",
+    "goal": "diagnose",
+    "next": "script",
+    "followup": "Can you make a little check I can run in the build that swaps one component at a time and exits on the first nonfinite tensor, naming the layer?"
+  },
+  {
+    "id": "c09",
+    "goal": "diagnose",
+    "next": "demo",
+    "followup": "能在那页加两个临时开关吗？我想自己输几种问法，分别关掉改写和重排，看旧版是哪一步跑到前面的。"
+  },
+  {
+    "id": "c10",
+    "goal": "reproduce",
+    "next": "chart",
+    "followup": "Could you plot the original validation loss by epoch with a band for the three seeds and leave space for them to overlay their rerun?"
+  },
+  {
+    "id": "c11",
+    "goal": "compare",
+    "next": "demo",
+    "followup": "做个能粘贴对白、来回切换两段匿名试听并投票的小页面吧，投完再揭晓。"
+  },
+  {
+    "id": "c12",
+    "goal": "explain",
+    "next": "trace",
+    "followup": "Can you print the actual chunks from that run in retrieval order, with their source offsets and the exact spans that ended up in the prompt?"
+  },
+  {
+    "id": "c13",
+    "goal": "diagnose",
+    "next": "chart",
+    "followup": "Could you plot rank loss against original token count for each day and mark the clipping limit? I want to see whether the break starts there."
+  },
+  {
+    "id": "c14",
+    "goal": "explain",
+    "next": "demo",
+    "followup": "让他们拖一下滑块就能看到哪些叶片进了结果、哪些掉了出去，可以吗？"
+  },
+  {
+    "id": "c15",
+    "goal": "reproduce",
+    "next": "demo",
+    "followup": "Could you make a page with the photo and our three clicks baked in, so they can replay one click at a time, reset and check their masks against ours?"
+  },
+  {
+    "id": "c16",
+    "goal": "diagnose",
+    "next": "chart",
+    "followup": "把三条曲线按午间同一条时间轴上下排开吧，想找出是哪一段先抬头的。"
+  },
+  {
+    "id": "c17",
+    "goal": "diagnose",
+    "next": "trace",
+    "followup": "Could you line up the recognizer output, subtitle packets and player events with their original timestamps so I can see where the number vanished?"
+  },
+  {
+    "id": "c18",
+    "goal": "reproduce",
+    "next": "script",
+    "followup": "给他们做个能从头跑的命令行文件吧，锁住依赖和补边参数，最后把税号跟上次的值核一下。"
+  },
+  {
+    "id": "c19",
+    "goal": "explain",
+    "next": "chart",
+    "followup": "Could you put a few equally long headlines on a horizontal bar graph with one colored block for each token and a total at the end?"
+  },
+  {
+    "id": "c20",
+    "goal": "explain",
+    "next": "trace",
+    "followup": "把上周那一问的改写结果、召回名单、重排分和最后引用的段落按先后摊开，每步加一句它干了什么，行吗？"
+  },
+  {
+    "id": "c21",
+    "goal": "compare",
+    "next": "demo",
+    "followup": "Can they drop in a scan and slide a divider across both cleaned versions at the same zoom, with the recognized text underneath each one?"
+  },
+  {
+    "id": "c22",
+    "goal": "reproduce",
+    "next": "script",
+    "followup": "能把环境检查、数据切分、训练和评分串成一个可执行文件吗？学生从空目录启动就行。"
+  },
+  {
+    "id": "c23",
+    "goal": "reproduce",
+    "next": "script",
+    "followup": "Can you send them a runnable benchmark that pins the thread count, does our warmup and prints the median for the measured passes?"
+  },
+  {
+    "id": "c24",
+    "goal": "compare",
+    "next": "script",
+    "followup": "能写个批处理程序让每批语料都跑过两份词表，分别报平均序列长度和峰值内存，再算差额吗？"
+  }
+]

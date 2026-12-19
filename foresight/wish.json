@@ -1,0 +1,146 @@
+[
+  {
+    "id": "c01",
+    "goal": "diagnose",
+    "next": "trace",
+    "idea": "把缺角票据逐步过一遍裁边、校正和识别，每步将字段框反投影到原图，点选漏读金额就能回看它在哪一步被切掉或读错。"
+  },
+  {
+    "id": "c02",
+    "goal": "compare",
+    "next": "chart",
+    "idea": "Benchmark both models on the same local machine with paired short and long prompts, then plot quality against p95 latency with peak memory as bubble size and a line for the device limit."
+  },
+  {
+    "id": "c03",
+    "goal": "explain",
+    "next": "demo",
+    "idea": "做一副可翻面的十张样本卡，先给每张标出八成置信度，再逐张揭晓对错并切换批次，让标注员亲手数出每批实际答对了几张。"
+  },
+  {
+    "id": "c04",
+    "goal": "explain",
+    "next": "demo",
+    "idea": "Build an offline replay of the last caption where tapping a word reveals the choices available at that step and lets us try the runner-up to see how the ending changes."
+  },
+  {
+    "id": "c05",
+    "goal": "reproduce",
+    "next": "script",
+    "idea": "给夜班一条离线重跑命令，按昨天的样本顺序加载锁定的模型、分词器和归一化配置，逐行比对参考向量并报出首个超差的样本。"
+  },
+  {
+    "id": "c06",
+    "goal": "diagnose",
+    "next": "trace",
+    "idea": "Hide the scores for a blind pairwise review of the top results, then reveal each disputed pair’s rank and score at every stage to pinpoint where the order flipped."
+  },
+  {
+    "id": "c07",
+    "goal": "compare",
+    "next": "chart",
+    "idea": "把带真值的样本按分数排成一条带状图，拖动门槛就能看到相对现值新增的误放和漏掉的样本，点开任一色块可核对原例。"
+  },
+  {
+    "id": "c08",
+    "goal": "diagnose",
+    "next": "trace",
+    "idea": "Replay the first unstable batch from one checkpoint, swap short clips in one at a time, and line up valid frame counts, mask lengths, loss and gradient norms to isolate the first divergence."
+  },
+  {
+    "id": "c09",
+    "goal": "diagnose",
+    "next": "trace",
+    "idea": "拿一条有标准答案的查询从头跑一遍，把目标段落在召回、过滤、重排和上下文截断各步的名次与去留原因串成一张追踪表，圈出首次掉队的位置。"
+  },
+  {
+    "id": "c10",
+    "goal": "reproduce",
+    "next": "script",
+    "idea": "Ship a portable training script that preserves sample order, effective batch size and schedule across devices, then overlays the new curve on the reference by examples seen and reports the shift in the bend."
+  },
+  {
+    "id": "c11",
+    "goal": "compare",
+    "next": "chart",
+    "idea": "用同一音色把对白、长句和章节转场各录成两版，随机交换盲听顺序，在停顿时间轴上叠加听众按键标出的断意位置和分段偏好票数。"
+  },
+  {
+    "id": "c12",
+    "goal": "explain",
+    "next": "demo",
+    "idea": "Let interns drag a chunk-overlap slider over one color-coded document, watch its passages fill three retrieval slots, then toggle grouping by source to see which other documents get a turn."
+  },
+  {
+    "id": "c13",
+    "goal": "diagnose",
+    "next": "trace",
+    "idea": "Hide the scores for a blind pairwise review of the top results, then reveal each disputed pair’s rank and score at every stage to pinpoint where the order flipped."
+  },
+  {
+    "id": "c14",
+    "goal": "compare",
+    "next": "chart",
+    "idea": "把带真值的样本按分数排成一条带状图，拖动门槛就能看到相对现值新增的误放和漏掉的样本，点开任一色块可核对原例。"
+  },
+  {
+    "id": "c15",
+    "goal": "reproduce",
+    "next": "script",
+    "idea": "Package the morning image, prompts, checkpoint version, seed and selection order into a local replay script that checks all three masks pixel by pixel and saves a color overlay of any differences."
+  },
+  {
+    "id": "c16",
+    "goal": "diagnose",
+    "next": "trace",
+    "idea": "对同一提示词连续回放十次，逐字对齐服务端生成、网络收包和界面绘制的时间戳，把最长停顿放大到能看出哪一段先开始积压。"
+  },
+  {
+    "id": "c17",
+    "goal": "explain",
+    "next": "demo",
+    "idea": "Build an offline replay of the last caption where tapping a word reveals the choices available at that step and lets us try the runner-up to see how the ending changes."
+  },
+  {
+    "id": "c18",
+    "goal": "diagnose",
+    "next": "trace",
+    "idea": "把缺角票据逐步过一遍裁边、校正和识别，每步将字段框反投影到原图，点选漏读金额就能回看它在哪一步被切掉或读错。"
+  },
+  {
+    "id": "c19",
+    "goal": "explain",
+    "next": "demo",
+    "idea": "Give learners a 32-slot strip that fills with one tile per token from a local tokenizer, then let them swap a familiar word for a rare one and watch which words fall off the end."
+  },
+  {
+    "id": "c20",
+    "goal": "diagnose",
+    "next": "trace",
+    "idea": "拿一条有标准答案的查询从头跑一遍，把目标段落在召回、过滤、重排和上下文截断各步的名次与去留原因串成一张追踪表，圈出首次掉队的位置。"
+  },
+  {
+    "id": "c21",
+    "goal": "compare",
+    "next": "chart",
+    "idea": "Run each setting on the same faded pencil notes and ink stains, then plot stain removal against lost strokes with a magnified crop of the faintest surviving digit beside each point."
+  },
+  {
+    "id": "c22",
+    "goal": "reproduce",
+    "next": "script",
+    "idea": "把上轮底模、少样本划分、训练顺序、随机种子和评分脚本封成教学机离线包，一键重跑后逐题对照上轮预测，列出总分和所有差异题号。"
+  },
+  {
+    "id": "c23",
+    "goal": "compare",
+    "next": "chart",
+    "idea": "Benchmark both models on the same local machine with paired short and long prompts, then plot quality against p95 latency with peak memory as bubble size and a line for the device limit."
+  },
+  {
+    "id": "c24",
+    "goal": "compare",
+    "next": "chart",
+    "idea": "用同一批留出文本试切两套词表，按文体画出每万字省下的词元数，再按实测吞吐和新增显存成本标出每月处理多少字才回本。"
+  }
+]

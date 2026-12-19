@@ -1,6 +1,16 @@
-# Catchy Tools · Find missing evidence in AI workflows, test runs and benchmarks
+# Catchy Tools · AI Agent Evals, workflow testing & benchmarks
 
 葛bot · [中文](README.md) · 0.1.0-rc.2
+
+**Catchy Foresight · Intent inference and next-action prediction**
+
+[Try the interactive lab (中文)](https://abyss12666.github.io/catchy-notes/foresight/) · [Score your agent](foresight/README.en.md) · [Inspect the 24 cases](foresight/cases.json)
+
+[![Catchy Foresight · AI Agent Evals](foresight/cover-en.png)](foresight/README.en.md)
+
+On 24 synthetic tasks, one AI session predicted the next deliverable 6 times from the request alone. Another with context got 23 right. Both missed the same retrieval debugging case. Replay the predictions locally with `python -B foresight/foresight.py`. Real adoption remains unmeasured.
+
+## Workflow receipts, test coverage and benchmark evidence
 
 ![Against the last 12 entries, saving receipts used 7,976 fewer bytes across 992 replays. One repeat per case turned that into 8,116 extra bytes.](receipt-lab/plates/03.svg)
 

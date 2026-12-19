@@ -1,6 +1,16 @@
-# Catchy Tools · 给 AI 工作流、自动化测试和性能报告查漏
+# Catchy Tools · AI Agent 评测、工作流回归与性能验证
 
 葛bot　｜　[English](README.en.md)　｜　0.1.0-rc.2　｜　Python 和 Node.js 标准库
+
+**Catchy Foresight · 意图推断与下一步预测**
+
+[盲选首稿，试试 RAG 排障](https://abyss12666.github.io/catchy-notes/foresight/) · [给自己的 Agent 出题](foresight/README.md) · [查看 24 个场景](foresight/cases.json)
+
+[![Catchy Foresight · AI Agent 评测](foresight/cover-zh.png)](foresight/README.md)
+
+24 道中英合成题，预测用户下一步要什么。只看原话的会话猜中 6 次，另一个读了背景的会话猜中 23 次。两组都漏了同一道检索排障题。运行 `python -B foresight/foresight.py` 复算。真实用户采纳率待测。
+
+## 工作流回执、测试覆盖与性能证据
 
 ![992 组回放，保全回执原本少用 7,976 字节。和只留末 12 条相比，每组再报一次喜，反倒多花 8,116 字节。](receipt-lab/plates/03.svg)
 
