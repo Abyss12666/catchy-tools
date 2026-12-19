@@ -1,34 +1,32 @@
-# Catchy Foresight · Intent inference and next-action evaluation for AI agents
+# Catchy Foresight · Can an AI agent tell what the user wants delivered?
 
-[Try the interactive lab](https://abyss12666.github.io/catchy-notes/foresight/50/?lang=en) · [中文](README.md) · [MIT](LICENSE)
+[Try the search switches](https://abyss12666.github.io/catchy-notes/foresight/?lang=en#case) · [中文](README.md) · [MIT](LICENSE)
 
-**The request-only run got the goal right 18 times. It missed the next step in 14 of them.**
+**You want to turn a search feature off and see if an old policy still ranks first. The AI proposes a table of rankings at each step.** It knows the problem, but not how you want to investigate it.
 
-Both groups offered a trace to explain why an outdated rule ranked first. The developer wanted to turn reranking off and watch the results change. [Try the two switches](https://abyss12666.github.io/catchy-notes/foresight/50/?lang=en#case).
+We asked two AI sessions to predict the goal and the requested format: script, trace, chart or interactive demo. In 24 synthetic scenarios the request-only session matched **6 formats**. The session with background information matched **23**. These are matches to a written reference, not user ratings.
 
-Only four of the 18 matched both the goal and the deliverable. Two more matched only the deliverable. That gives 6/24 format hits, versus 23/24 with context. One run per group, all synthetic.
+The first session identified 18 goals correctly but chose the wrong format in 14 of those cases. That leaves 4 matches on both dimensions. Two more matched only the format, giving 6 in total.
 
-**We predicted our next review correctly and still had to rewrite the page.** We anticipated a request to test Foresight in our own workflow. The review also called for a clearer opening and consistent language across cases. We count this earlier forecast separately. The [local Python ledger](PILOT.md) records predictions, idea adoption, draft acceptance and rework independently.
-
-[体验预演 · Replay four changes](REHEARSAL.md)
+[Check whether the next button moves](REHEARSAL.md) · [Compare screenshot reviews with subsequent revision requests](REVIEW.md) · [Track forecasts separately from draft acceptance](PILOT.md)
 
 ![Catchy Foresight. 24 synthetic tasks with offline Python scoring.](cover-en.png)
 
-A support manager needs to choose a threshold before the team runs out of seats. A student wants to see what a threshold does to a leaf classifier. Both ask for another look at the threshold. Who needs a chart and who needs a slider?
+A support manager needs to choose a threshold with only 200 handoffs to staff available. A student wants to see what a threshold does to a leaf classifier. Both ask for another look at the threshold. Who needs a chart and who needs a slider?
 
 We asked two fresh AI sessions to infer a goal, predict the next deliverable and propose one concrete first draft. Both saw a wish. One also got a short description of the setting. A separate session wrote the 24 synthetic scenarios and follow-ups in Chinese and English before the predictions.
 
-| Exact matches out of 24 | Wish | With context | Gained / lost | Wish-only hindsight ceiling |
+| Exact matches out of 24 | Wish | With context | Changed from wrong to right / right to wrong | Maximum if identical requests always get identical answers |
 | --- | ---: | ---: | ---: | ---: |
 | Goal | 18 | 24 | 6 / 0 | 18 |
 | Next format | 6 | 23 | 17 / 0 | 19 |
 | Both on the same row | 4 | 23 | 19 / 0 | 18 |
 
-Six phrases occur twice with different goals. Five pairs also change format. The 12 unique singletons yielded 12 correct goals in each run, with 1 and 12 correct formats respectively. A deterministic mapping from exact phrase to answer can score at most the sum of the largest label counts in each phrase group. For joint accuracy we count label pairs.
+Six phrases occur twice with different goals. Five pairs also change format. The 12 requests that appear only once yielded 12 correct goals in each run, with 1 and 12 correct formats respectively. A deterministic mapping from exact phrase to answer can score at most the sum of the largest label counts in each phrase group. For joint accuracy we count label pairs.
 
 These are single batches of 18 and 24 prompts. We shuffled each arm with seed 948, remapped IDs and expanded duplicates in the wish-only arm. Session differences, batch size and strong clues in the context limit inference. The scores measure agreement with one synthetic follow-up per row. We have no real adoption or quality estimates.
 
-**The shared miss** was retrieval debugging in c09. Both picked a trace. The follow-up asked for interactive switches for query rewriting and reranking. We built a [toy version after revealing the answer](https://abyss12666.github.io/catchy-notes/foresight/50/?lang=en#rag) with hand-set scores. In the casual query preset the old policy overtakes the new one only with both switches on.
+**The shared miss** was retrieval debugging in c09. Both picked a trace. The follow-up asked for interactive switches for query rewriting and reranking. We built a [toy version after revealing the answer](https://abyss12666.github.io/catchy-notes/foresight/?lang=en#rag) with hand-set scores. In the casual query preset the old policy overtakes the new one only with both switches on.
 
 ## Replay or test your own agent
 

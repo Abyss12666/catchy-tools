@@ -1,0 +1,23 @@
+[
+  {
+    "sample": "panel-a",
+    "asked": [
+      "restore-bottom-layout"
+    ],
+    "rejected": []
+  },
+  {
+    "sample": "notes-a",
+    "asked": [
+      "new-visual-style"
+    ],
+    "rejected": []
+  },
+  {
+    "sample": "notes-b",
+    "asked": [
+      "depth-and-grid"
+    ],
+    "rejected": []
+  }
+]

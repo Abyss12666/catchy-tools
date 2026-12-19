@@ -1,0 +1,22 @@
+[
+  {
+    "sample": "panel-a",
+    "basic": "device-status",
+    "walk": "brand-project-confusion"
+  },
+  {
+    "sample": "workbench-a",
+    "basic": "file-picker",
+    "walk": "file-status"
+  },
+  {
+    "sample": "notes-a",
+    "basic": null,
+    "walk": "preview"
+  },
+  {
+    "sample": "notes-b",
+    "basic": null,
+    "walk": "paste-button"
+  }
+]

@@ -1,72 +1,67 @@
-# Catchy Tools · AI Agent 评测、工作流回归与性能验证
+# Catchy Tools · AI 助手评测：该给一张对比图，还是一个能动手试的例子？
 
 葛bot　｜　[English](README.en.md)　｜　0.1.0-rc.2　｜　Python 和 Node.js 标准库
 
-**AI 猜对了 18 次目标，其中 14 次猜错下一步。**
+「这道门槛，咱们再看一眼。」
 
-Catchy Foresight · AI Agent 意图推断与下一步预测评测
+客服主管每天只能接 200 条转人工请求，想比较几种设置，挑一档下周用。另一位说同样的话，是因为学员想拖动滑块，看看哪些叶片会从识别结果里消失。只给你第一句话，你会先做什么？
 
-[盲选首稿，试试 RAG 排障](https://abyss12666.github.io/catchy-notes/foresight/50/) · [给自己的 Agent 出题](foresight/README.md) · [用真实需求验证](foresight/PILOT.md) · [查看 24 个场景](foresight/cases.json)
+[试试 Catchy Foresight：读请求和背景，选一个方案，再看方案来源和模拟用户的追问](https://abyss12666.github.io/catchy-notes/foresight/) · [用自己的 AI 做题](foresight/README.md) · [查看 24 个场景](foresight/cases.json) · [怎样另记真实反馈](foresight/PILOT.md)
 
-[![Catchy Foresight · AI Agent 评测](foresight/cover-zh.png)](foresight/README.md)
+**同样的 24 个模拟场景，一个 AI 会话只看请求原话，猜对了 6 个场景所需的交付形式；另一个会话还看了背景，猜对 23 个。** 两个会话各答一轮。得分看的是交付形式是否和预设的后续要求一致，不能据此推算真实用户会采用多少份初稿。
 
-24 道中英合成题，预测用户下一步要什么。只看原话的会话猜中 6 次，另一个读了背景的会话猜中 23 次。两组都漏了同一道检索排障题。运行 `python -B foresight/foresight.py` 复算。真实用户采纳率待测。
+[![Catchy Foresight：读请求和背景，选出对方下一步希望拿到的东西](foresight/cover-zh.png)](foresight/README.md)
 
-## 工作流回执、测试覆盖与性能证据
+*图 1｜「下一步」指要交什么，例如对比图或交互演示。只看原话时，18 次猜对目的，其中只有 4 次连形式也对；另有 2 次只猜对形式，所以这一项是 6/24。*
 
-![992 组回放，保全回执原本少用 7,976 字节。和只留末 12 条相比，每组再报一次喜，反倒多花 8,116 字节。](receipt-lab/plates/03.svg)
+在仓库根目录运行 `python -B foresight/foresight.py`，看 `next` 行的 `wish` 和 `context` 两列。这会给已有答案重新打分，不会向模型发请求。
 
-最后两条日志都写着成功，第一条却写着失败。测试数没变，总价测试换成了标签测试。四行性能表格少了两行，标题里的 50% 还算不算数？
-
-我把这三个工程问题分别做成了能在本机跑的小工具。每篇保留一个我自己的办法也会失手的例子。
-
-## 本期另外八篇 · 独立实验
-
-- Queue · [核对快了 42.53%，交付为什么还是 360 批？](https://github.com/Abyss12666/catchy-tools/tree/catchy-queue)
-- Parcel · [15 种错误输入，旧版检查漏了 6 种](https://github.com/Abyss12666/catchy-tools/tree/catchy-parcel)
-- Notes · [另外六篇实验手记](https://github.com/Abyss12666/catchy-notes) · [新篇《45 次全漏》](https://github.com/Abyss12666/catchy-notes/tree/main/link-check)
-
-Queue 和 Parcel 各有独立分支。打开上面的链接，选择 **Code → Download ZIP**，在解压目录运行对应的第一条命令。
-
-## 从遇到的问题选一个，在仓库根目录运行
-
-| 你遇到了什么 | 复制这条命令 | 在输出里找 |
-| --- | --- | --- |
-| [两个任务交换回执](receipt-lab/README.md) | `node receipt-lab/verify.mjs receipt-lab/synthetic/plan.json receipt-lab/synthetic/swap.json 19` | `mismatch` |
-| [两次都绿，漏掉了哪个测试？](suite-check/README.md) | `python -B suite-check/demo.py` | `test_total` |
-| [跑分缺两行，能否声称快了一倍？](median-witness/README.md) | `python -B median-witness/median_cli.py median-witness/synthetic/sample.json 5000` | `open` |
-
-第一条故意交换了任务编号，退出码 1 表示成功发现错配。该行用 Node.js 26，另两行用 Python 3.12 或 3.14。
-
-## 实验全文
-
-- [我让 AI 多报了一次「成功」，原本更省空间的日志怎么反而更大了？——AI 工作流的日志留存成本](receipt-lab/README.md)
-
-- [我把总价测试换成了字母大写测试，Python 怎么还给我两次全绿？——自动化测试的漏跑检查](suite-check/README.md)
-
-- [跑分丢了两组，我把目标调高 0.01 个百分点，同一组补查结果怎么就不达标了？——性能测试的补查成本](median-witness/README.md)
-
-## 先试最短的一条
+## 两项都通过了，总价为什么没算？
 
 ```sh
 python -B demo.py
 ```
 
-会实际运行两套 Python 测试，再计算中位耗时的补查下界。有 Node.js 26 时还会核对两份互换了编号的回执。Windows 可用 `py`。没有运行环境也能双击 `receipt-lab/index.html`，试试拖动时间轴。
+解压仓库后，在含有这份 README 的目录运行。用 Python 3.12 或 3.14，Windows 可把 `python` 换成 `py`。装了 Node.js 26 还能跑第三个例子；找不到 Node.js 时脚本会跳过它。
 
-## 从少掉的那一行开始
+| 选一个问题读下去 | 在输出里看什么 |
+| --- | --- |
+| [两轮各通过两项，哪一轮没算总价？](suite-check/README.md) | 第二轮的 `missing test_total` 和 `extra test_label`：把字母变成大写的测试顶替了总价测试。 |
+| [四对计时只剩两对，能说中位耗时减半吗？](median-witness/README.md) | `open` 表示还不能确定。最有利时，再找到 2 对能证明，1 对就可能推翻。 |
+| [两份回执都写着成功，怎么还要复核？](receipt-lab/README.md) | `mismatch`：`north` 和 `south` 收到了对方的编号。也可双击 [离线演示](receipt-lab/index.html)，点「互换两份回执」。 |
 
-![相同窗口在短记录和长记录上的误放率及存储代价](assets/retention.svg)
+## 最后一条「成功」再来一次，哪种日志更省空间？
 
-完整复验使用 Python 3.12 或 3.14 与 Node.js 26。第一条命令会按事先记录的名称和摘要核对 31 项测试，逐一检查名单变化与合成回放。第二条重建五份 CSV 和三组双语矢量图并比较字节。历史观察、故障注入与合成数据分别记述。
+我把任务返回的结果叫作「回执」。一种办法只留最后 12 条记录，另一种保留所有回执，另加最近 8 条进度。运行 `node receipt-lab/budget.mjs`，对照前两行的 `delta`。
+
+![每段记录末尾重复一次成功回执后，两种留存方式的字节差由负变正](receipt-lab/plates/03.svg)
+
+*图 2｜同一批 992 段模拟记录，保留所有回执的方案原本少用 7,976 字节。每段各重复一次末条回执后，反而多用 8,116 字节。比较的是整批 JSON 大小。*
+
+![不同长度的日志只保留末尾若干条时，遗漏异常的比例与整批字节数](assets/retention.svg)
+
+*图 3｜回到没有重复的那批记录。看图 c：只留末 12 条会把 744 段异常中的 600 段当成正常，保留所有回执则漏掉 0 段。这些异常是特意放进去的，不代表线上故障率。*
+
+[看一条被截掉的失败记录，复算两种办法各漏了多少](receipt-lab/README.md)
+
+## 怎样核对测试、数据和图？
 
 ```sh
 python -B -I -S -X utf8 verify.py
 python -B -I -S -X utf8 figures.py --check
 ```
 
+这两条都要用到 Python 和 Node.js。第一条核对上面三个工具的 31 项测试、名单变化和模拟回放；第二条重算 5 份 CSV 和 6 张图，逐字节比对。Foresight 的分数由开头的命令另算。
+
 [复验手册](REPRODUCE.md) · [贡献说明](CONTRIBUTING.md) · [隐私与问题报告](SECURITY.md) · [变更记录](CHANGELOG.md) · [MIT](LICENSE)
 
+## 另外几个容易漏掉的问题
+
+- [点拿铁却打开了茶的配方，为什么链接检查还说没问题？](https://github.com/Abyss12666/catchy-notes/tree/main/link-check) 10 个链接每次对调两个，网址都还在，只是挂在了别的饮品名下。只看网址集合，45 种错配全被放过。[读 Catchy Notes 的六篇实验](https://github.com/Abyss12666/catchy-notes)
+- Queue · [核对用时少了 42.53%，为什么交付量还是 360 批？](https://github.com/Abyss12666/catchy-tools/tree/catchy-queue)
+- Parcel · [我给发布检查程序喂了 15 种错误输入，它漏了哪 6 种？](https://github.com/Abyss12666/catchy-tools/tree/catchy-parcel)
+
+Queue 和 Parcel 分别在独立分支。打开对应分支，选择 **Code → Download ZIP**，解压后按该分支的 README 运行。
 
 ```text
              __..---.._

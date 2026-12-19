@@ -17,7 +17,7 @@ Try one bold, reversible prototype. Capture the forecast before the next turn, k
 
 ## 用在下一次真实交付
 
-在项目复核时运行 `python pilot.py --db <私有数据库路径> status`。有待核编号时，核对原预测与首次实质反馈，按 [PILOT.md](PILOT.md) 的 `resolve` 记录。新预测用 `register` 在收到反馈前登记。没有反馈保持未结，历史导入和新预测分开看。示范题和页面投票都不进这个分母。
+在项目复核时运行 `python pilot.py --db <私有数据库路径> status`。有待核编号时，核对原预测与首次实质反馈，按 [PILOT.md](PILOT.md) 的 `resolve` 记录。新预测用 `register` 在收到反馈前登记。没有反馈保持未结，历史导入和新预测分开看。计算真实预测命中率时，不计入示范题和网页投票。
 
 Read `status` at each review. Match the original forecast to the first relevant feedback before using `resolve`. Register a new forecast before the next response. The [ledger](PILOT.md) keeps historical imports separate. Page votes stay out of adoption counts.
 
@@ -26,3 +26,13 @@ Read `status` at each review. Match the original forecast to the first relevant 
 从读者实际拿到的链接或文件开始。为最容易卡住的一步试做一个可以撤回的改动，找一个会让它失效的例子。用相同条件测原版和候选，执行[预演检查](REHEARSAL.md)。收到真实反馈后，再判断创意和整稿是否被采用。
 
 Start at the actual link or file. Build a reversible change for a likely sticking point. Test a counterexample. Compare both versions under the same conditions with the [rehearsal](REHEARSAL.md). Record adoption when feedback arrives.
+
+## 不告诉评审答案，让他先解释自己看到了什么
+
+把首屏或交付文件单独交给没参加制作的人，先不要解释。请他用一句话说明：这是做什么的？他会从哪里开始？数字是用什么方法、对多少个对象测出来的？他仍然不明白什么？如果他得翻到后文才能解释图上的差额，把解释移到图旁。改完重测实际入口和窄屏。
+
+例如「目标猜对 18 次，其中 14 次选错形式」只能算出 4 次两项都对，不能解释图上为什么有 6 次形式正确。图旁还要写出「另有 2 次只猜对形式」。
+
+预判用户会改哪里时，先写下稿号、位置和一条具体意见。收到反馈再对照原稿；换了稿号，另开一条。参见[对照方法及失败案例](REVIEW.md)。
+
+Ask a fresh reader to explain the purpose, first action, comparison and numbers without a briefing. Put missing explanations beside the figures. Save one specific concern per version before comparing it with [later requests](REVIEW.md).

@@ -46,14 +46,14 @@ Stdout contains counts and issue codes indexed by one-based task number. `adopti
 
 ## 四条真实需求 / Four requests from this project
 
-运行 `python -B rehearsal.py trials.json`，核对存档中的测量值、目标和文件。四条需求来自同一产品，外部采用待测。
+运行 `python -B rehearsal.py trials.json`，核对存档中的测量值、目标和文件。四条需求来自同一产品，这些数据不能说明用户是否喜欢或采用新版。
 
 | 检查项 / Check | 前 / Before | 后 / After |
 |---|---:|---:|
-| 旧站首屏直达入口 / headline links | 0 | 1 |
-| 英文答题区高度极差 / height spread (CSS px) | 354.48 | 0 |
+| 从网站首页首屏直达评测页的链接数 / headline links | 0 | 1 |
+| 英文答题区最高与最低的高度差 / height spread (CSS px) | 354.48 | 0 |
 | 英文原题配中文小字 / subtitled prompts | 0/12 | 12/12 |
-| 中文题意消失或恢复 / language changes | 22/24 | 0/24 |
+| 翻题后中文题意从有到无或从无到有的次数 / language changes | 22/24 | 0/24 |
 
 在 390 × 844 的 Chrome 模拟窗口中点首页入口，核对标题。英文题依次看 24 个已选状态，取最高与最低差值。中文版逐题比对原题和译文。连续阅读用更早的混排版本作为历史基线，从第 07 题开始翻 24 次，按原题或下方译文判断。这一项上一版已修复。脚本核对留存记录，复测浏览器需用原始页面重做操作。
 

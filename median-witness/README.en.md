@@ -1,44 +1,66 @@
-# Two timing pairs went missing. Why did one more basis point flip my verdict? — Missing benchmark results
+# Two of four timing pairs are missing. Can we say median time fell by half?
 
 葛bot · Catchy Median Witness · [中文](README.md) · [Index](../README.en.md)
 
-![Two of four pairs went missing. Restoring the same pair, 8 and 5, settles the claims at 37.50% and 37.51% in opposite directions.](plates/05.svg)
+I wanted the release notes to say “The new version cut median time in half.” We planned four comparisons, recording the time for each version in every trial. Two rows were blank. Both remaining rows showed 8 for the old version and 5 for the new one.
 
-**Run from the repository root** · Python 3.12 / 3.14
+**We can’t tell yet.** Even in the best case, proving the claim takes two more pairs. Disproving it might take just one.
+
+```sh
+python -B median-witness/median_cli.py median-witness/synthetic/sample.json 5000
+```
+
+Run all commands on this page from the repository root with Python 3.12 or 3.14 (`py` on Windows). `5000` asks whether median time fell by at least 50%. In the output, `open` means we can’t tell yet. `prove` and `refute` give the 2 and 1 above. `gaps` counts the 2 missing pairs.
+
+## What if we find another 8 and 5?
+
+| Trial | Old version | New version |
+| --- | ---: | ---: |
+| 1 | 8 | 5 |
+| 2 | 8 | 5 |
+| 3 | Suppose it’s 8 | Suppose it’s 5 |
+| 4 | Still unknown | Still unknown |
+
+Sort each column separately and average its middle two entries. With three 8s in the first column, the middle entries must be 8 and 8, however large or small the fourth number is. The second column’s middle entries must both be 5. The cut is `(8 − 5) ÷ 8 = 37.5%`, short of half.
+
+![A third pair of 8 and 5 proves a cut of at least 37.50% and rules out a cut of at least 37.51%.](plates/05.svg)
+
+*Fig. 1. The 0.01 percentage point is the difference between two targets, not a measurement error. An exact 37.50% cut meets the first target and just misses the second.*
 
 ```sh
 python -B median-witness/median_cli.py median-witness/synthetic/slower.json 3750
 python -B median-witness/median_cli.py median-witness/synthetic/slower.json 3751
 ```
 
-Look for `proved / refuted`. Read the two verdicts in order.
+Now [slower.json](synthetic/slower.json) already contains three `[8,5]` pairs. The last argument is in basis points, each worth 0.01 percentage point. The first `status` is `proved` (at least 37.50%) and the second is `refuted` (less than 37.51%). Neither needs the fourth pair.
 
-**The same recovered pair proves a 37.50% cut and rules out a 37.51% cut.** I wanted to claim a 50% cut. The spreadsheet was unmoved by my editorial ambitions.
+## Why couldn’t we rule out a 50% cut from the start?
 
-In an earlier study we hid six of twelve recorded pairs in all 924 possible ways. A ranking found all 598 one-read opportunities at a 70% target, then missed 6 of 55 at 73%. The cases shared one dataset. Before trusting a ranking again I wanted to know whether even an ideal recovery could settle a claim.
+Go back to the [original two gaps](synthetic/sample.json). Suppose both missing pairs are `[20,0]`. The old times sort to 8, 8, 20, 20 and the new ones to 0, 0, 5, 5. The medians are 14 and 2.5, a cut of about 82.1%. Now the claim holds.
 
-## Four trials, two gaps
+![The same incomplete table can give a 37.5% cut or an 82.1% cut depending on what the missing rows contain.](../assets/median.en.svg)
 
-Two pairs are `(8, 5)`. A third identical pair locks the two column medians at 8 and 5 whatever the last pair is. Two missing pairs of `(20, 0)` would instead give 14 and 2.5. Both completions are hypothetical.
-
-![The two central ranks and the one-basis-point change](../assets/median.en.svg)
+*Fig. 2. Both completions in panel a are hypothetical, not measured. Panel b starts with only two known pairs. Only its last column assumes that pair 3 is another 8 and 5.*
 
 ```sh
-python -B median_cli.py synthetic/sample.json 3750
-python -B median_cli.py synthetic/sample.json 3751
-python -B median_cli.py synthetic/sample.json 5000
-python -B median_cli.py synthetic/slower.json 5000
-python -B median_cli.py synthetic/recovered.json 5000
-python -B test_witness.py
+python -B median-witness/median_cli.py median-witness/synthetic/slower.json 5000
+python -B median-witness/median_cli.py median-witness/synthetic/recovered.json 5000
+python -B median-witness/test_witness.py
 ```
 
-Use Python 3.12 or 3.14 in this directory. The first three are `open`. The minimum extra pairs to prove and refute are respectively (1,2), (2,1) and (2,1). The next two results are `refuted` and `proved`. See the [105 regular settings](../data/thresholds.csv). The two boundary targets are additional checks.
+The first two commands test the 50% claim under those two assumptions. Expect `refuted`, then `proved`. The last command runs the tool’s own tests. These are separate example files. None changes the original.
 
-Supply a JSON array of nonnegative integer timing pairs in common units. Keep a `null` for each missing or untrusted slot. Use `-` for standard input. The integer threshold ranges from 0 to 10000 basis points and the candidate must be strictly faster. Read `status` even on exit 0. Invalid input exits 2.
+## A minimum is not a promise
 
-## Where the lower bound comes from
+Suppose every recovered pair favors the claim and every remaining gap works against it. Would the result still be enough? Reverse the roles to ask when the claim could first be ruled out. The program uses binary search to find the smallest possible count in each direction. A `0` means the outcome is already certain. A `null` means that outcome is impossible. `for_fill` and `against_fill` are constructed extremes, not measurements to put back in your data.
 
-Sort each column independently. Only its central rank or two central ranks matter. For a proof, give the recovered pairs the best possible values and let every remaining gap work against the claim. Reverse those roles for a refutation. Binary search finds the first feasible count. A positive count is a best case. Real observations may leave the question open. The constructed `for_fill` and `against_fill` values are witnesses, never measurements. This says nothing about later runs. Check the roster, comparability and provenance separately.
+The question came from one historical dataset. Hiding six of twelve pairs gave 924 ways to lose data. At a 70% target, our search order found all 598 chances to prove the claim with one recovery. At 73% the same order missed 6 of 55 chances. Those combinations share one dataset and the original records aren’t included. The [105 settings you can reproduce](../data/thresholds.csv) use the four-pair example above. The two extra targets, 3750 and 3751, fall between the table’s regular steps.
+
+## Use your own times
+
+Supply a UTF-8 JSON array. Each entry is `[old time, new time]` in nonnegative integers with common units. For a missing or untrusted pair, keep a `null` in its original place rather than deleting the row. Use `-` as the filename to read standard input. The target is an integer from 0 to 10000 basis points. Even at 0 the new median must be strictly lower.
+
+Read `status`: all three valid verdicts exit 0. File or format errors exit 2. For integers beyond the command line’s conversion limit, call [inspect_rows](witness.py) directly. Check that the original list is complete, the trials comparable and the timings trustworthy. The result concerns this fixed list only, not future runs.
 
 ```text
              __..---.._
