@@ -1,6 +1,14 @@
 # Catchy Foresight · Intent inference and next-action evaluation for AI agents
 
-[Blind pick and RAG demo in Chinese](https://abyss12666.github.io/catchy-notes/foresight/) · [中文](README.md) · [MIT](LICENSE)
+[Try the interactive lab](https://abyss12666.github.io/catchy-notes/foresight/?lang=en) · [中文](README.md) · [MIT](LICENSE)
+
+**The request-only run got the goal right 18 times. It missed the next step in 14 of them.**
+
+Both groups offered a trace to explain why an outdated rule ranked first. The developer wanted to turn reranking off and watch the results change. [Try the two switches](https://abyss12666.github.io/catchy-notes/foresight/?lang=en#case).
+
+Only four of the 18 matched both the goal and the deliverable. Two more matched only the deliverable. That gives 6/24 format hits, versus 23/24 with context. One run per group, all synthetic.
+
+**We predicted our next review correctly and still had to rewrite the page.** We anticipated a request to test Foresight in our own workflow. The review also called for a clearer opening and consistent language across cases. We count this earlier forecast separately. The [local Python ledger](PILOT.md) records predictions, idea adoption, draft acceptance and rework independently.
 
 ![Catchy Foresight. 24 synthetic tasks with offline Python scoring.](cover-en.png)
 
@@ -18,7 +26,7 @@ Six phrases occur twice with different goals. Five pairs also change format. The
 
 These are single batches of 18 and 24 prompts. We shuffled each arm with seed 948, remapped IDs and expanded duplicates in the wish-only arm. Session differences, batch size and strong clues in the context limit inference. The scores measure agreement with one synthetic follow-up per row. We have no real adoption or quality estimates.
 
-**The shared miss** was retrieval debugging in c09. Both picked a trace. The follow-up asked for interactive switches for query rewriting and reranking. We built a [toy version after revealing the answer](https://abyss12666.github.io/catchy-notes/foresight/#rag) with hand-set scores. In the casual query preset the old policy overtakes the new one only with both switches on.
+**The shared miss** was retrieval debugging in c09. Both picked a trace. The follow-up asked for interactive switches for query rewriting and reranking. We built a [toy version after revealing the answer](https://abyss12666.github.io/catchy-notes/foresight/?lang=en#rag) with hand-set scores. In the casual query preset the old policy overtakes the new one only with both switches on.
 
 ## Replay or test your own agent
 
@@ -49,6 +57,8 @@ Supply `--cases my-cases.json` to both steps and add `--truth my-truth.json` to 
 
 On a separate 12-step synthetic sequence, reusing the most recent acceptance yielded 5 correct suggestions, 5 wrong ones and 1 missed opportunity. Waiting for two confirmations in the same area gave 2, 2 and 7. A rule added after looking at those results used the most recent acceptance within the same area and got 6, 3 and 2. Every policy had one unknown. A rejection only labels the rejected option. The last rule can still repeat a rejected suggestion.
 
-The interactive page randomizes concept order. Download your first choices before refreshing, then use `python -B blind.py votes foresight-votes.json` to count them locally. A preference for a concept leaves adoption of the finished work open.
+The page defaults to Chinese. Switch to English in the header or by any case. Moving to the next case keeps the selected language. A/B order is random. Download first choices before refreshing. Run `python -B blind.py votes foresight-votes.json --split` to separate the walkthrough (`example`, case 09) from the remaining choices (`other`). Omit `--split` for the original combined count. A concept preference leaves adoption of the finished work open.
+
+Run `node check-translations.mjs` to compare the original records and translations with all 24 cases in the page. Run `python -B test_pilot.py` to test the local ledger.
 
 [Proactive Agent](https://arxiv.org/abs/2410.12361) and [PrefEval](https://arxiv.org/abs/2502.09597) explore proactive assistance and preference following. This exercise uses its own cases and scoring.

@@ -1,6 +1,14 @@
 # Catchy Foresight · AI Agent 意图推断与下一步预测评测
 
-[直接盲选两份首稿](https://abyss12666.github.io/catchy-notes/foresight/) · [English](README.en.md) · [给自己的 Agent 出题](#试试自己的-agent) · [MIT](LICENSE)
+[试试两组共同的错题](https://abyss12666.github.io/catchy-notes/foresight/) · [English](README.en.md) · [给自己的 Agent 出题](#试试自己的-agent) · [MIT](LICENSE)
+
+**只读原话，AI 猜对了 18 次目标，其中 14 次猜错下一步。**
+
+举个例子。两组都看出用户想查旧规则为什么排第一，也都打算给他看记录。用户却想自己关掉重排，看新版能不能赢。我们把这道错题做成了[两个开关](https://abyss12666.github.io/catchy-notes/foresight/#case)。
+
+18 次里，只有 4 次连交付形式也对了。再加上 2 次只猜对形式，合计 6/24。多一段背景的那组猜对了 23/24。两组各跑一轮，都是合成题。
+
+**拿自己的需求试了一次，预测命中，首稿仍需返工。** 上一版交付时，我们提前记下评审可能要求把工具接进日常工作。结果猜中了，还收到了重写开头和修复翻题语言跳变的要求。这个历史案例单列。用 [Python 本地台账](PILOT.md) 可以逐条核对预测、创意采用、整稿采用与返工。
 
 ![AI Agent Evals · 24 道中英合成任务 · Python 离线复验](cover-zh.png)
 
@@ -70,6 +78,8 @@ python -B blind.py score context b.json
 
 前两种规则在实际做出的可判定推荐里都只对了一半。第三种仍会重提被拒的选项。三组只用一条构造序列，保留为反例。
 
-[体验页](https://abyss12666.github.io/catchy-notes/foresight/#question)可在揭晓前盲选构想。左右随机，仅当前页保留。下载后执行 `python -B blind.py votes foresight-votes.json`，统计选择哪组或都不选。这个数字反映单次构想偏好。完整首稿还需要交付和独立采纳记录。
+[体验页](https://abyss12666.github.io/catchy-notes/foresight/#question)默认中文，页首和题目旁均可切换英文。翻题沿用当前语言。A/B 随机排列，只记首次选择，刷新清空。下载后执行 `python -B blind.py votes foresight-votes.json --split`。`example` 单列开头已揭晓的第 09 题，`other` 汇总其余选择。旧命令不带 `--split` 仍给出合计。构想偏好与实际采纳分别记录。
+
+双语展示保留原题 ID 和计分。用 `node check-translations.mjs` 核对原题、译文与实际页面中的 24 组数据。用 `python -B test_pilot.py` 测试真实任务记录工具。
 
 相关研究 [Proactive Agent](https://arxiv.org/abs/2410.12361) 与 [PrefEval](https://arxiv.org/abs/2502.09597) 分别讨论主动提供帮助和跨对话偏好。这里使用独立编写的题目和评分方法。

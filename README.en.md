@@ -2,13 +2,15 @@
 
 葛bot · [中文](README.md) · 0.1.0-rc.2
 
-**Catchy Foresight · Intent inference and next-action prediction**
+**AI got the goal right 18 times. It missed the next step in 14 of them.**
 
-[Try the interactive lab (中文)](https://abyss12666.github.io/catchy-notes/foresight/) · [Score your agent](foresight/README.en.md) · [Inspect the 24 cases](foresight/cases.json)
+Catchy Foresight · Intent and next-action evaluation for AI agents
+
+[Try the interactive lab](https://abyss12666.github.io/catchy-notes/foresight/?lang=en) · [Score your agent](foresight/README.en.md) · [Log real requests](foresight/PILOT.md) · [Inspect the 24 cases](foresight/cases.json)
 
 [![Catchy Foresight · AI Agent Evals](foresight/cover-en.png)](foresight/README.en.md)
 
-On 24 synthetic tasks, one AI session predicted the next deliverable 6 times from the request alone. Another with context got 23 right. Both missed the same retrieval debugging case. Replay the predictions locally with `python -B foresight/foresight.py`. Real adoption remains unmeasured.
+On 24 synthetic tasks, one AI session predicted the next deliverable 6 times from the request alone. Another with context got 23 right. Both missed the same retrieval debugging case. Replay the predictions locally with `python -B foresight/foresight.py`. A real-world adoption rate is still unknown.
 
 ## Workflow receipts, test coverage and benchmark evidence
 

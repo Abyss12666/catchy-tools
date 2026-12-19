@@ -52,10 +52,21 @@ def tally(votes):
     return counts
 
 
+def split_votes(votes):
+    """Keep the revealed walkthrough out of the other preference counts."""
+    total = tally(votes)
+    sample = [row for row in votes if row['id'] == 'c09']
+    example = tally(sample) if sample else dict.fromkeys(total, 0)
+    other = {k: v - example[k] for k, v in total.items()}
+    return {'example': example, 'other': other}
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     cmd = parser.add_subparsers(dest='cmd', required=True)
-    cmd.add_parser('votes').add_argument('file', type=Path)
+    votes = cmd.add_parser('votes')
+    votes.add_argument('file', type=Path)
+    votes.add_argument('--split', action='store_true', help='Report the c09 walkthrough separately')
     for name in ('prepare', 'score'):
         sub = cmd.add_parser(name)
         sub.add_argument('arm', choices=('wish', 'context'))
@@ -66,7 +77,8 @@ def main():
     args = parser.parse_args()
     try:
         if args.cmd == 'votes':
-            print(json.dumps(tally(load(args.file))))
+            count = split_votes if args.split else tally
+            print(json.dumps(count(load(args.file))))
             return
         cases = load(args.cases)
         if args.cmd == 'prepare':

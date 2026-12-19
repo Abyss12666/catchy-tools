@@ -14,3 +14,9 @@ Try one bold, reversible prototype. Capture the forecast before the next turn, k
 ```
 
 这条记录是已知答案后的格式示例。下一批真实任务先留预测，后填结果。没有采纳数字时，报告样本数与未知数。
+
+## 用在下一次真实交付
+
+在项目复核时运行 `python pilot.py --db <私有数据库路径> status`。有待核编号时，核对原预测与首次实质反馈，按 [PILOT.md](PILOT.md) 的 `resolve` 记录。新预测用 `register` 在收到反馈前登记。没有反馈保持未结，历史导入和新预测分开看。示范题和页面投票都不进这个分母。
+
+Read `status` at each review. Match the original forecast to the first relevant feedback before using `resolve`. Register a new forecast before the next response. The [ledger](PILOT.md) keeps historical imports separate. Page votes stay out of adoption counts.

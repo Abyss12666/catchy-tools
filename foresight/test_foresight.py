@@ -63,6 +63,18 @@ class Blind(unittest.TestCase):
             with self.assertRaises(ValueError):
                 expand(cases, arm, masked[:-1])
 
+    def test_separate_walkthrough(self):
+        import blind
+        example = dict(id='c09', choice='neither', order=['b', 'a'])
+        vote = dict(id='c08', choice='a', order=['a', 'b'])
+        result = blind.split_votes([example, vote])
+        self.assertEqual(result['example'], {'neither': 1, 'wish': 0, 'context': 0})
+        self.assertEqual(result['other'], blind.tally([vote]))
+        self.assertEqual(sum(blind.split_votes([example])['other'].values()), 0)
+        self.assertEqual(sum(blind.split_votes([vote])['example'].values()), 0)
+        with self.assertRaises(ValueError):
+            blind.split_votes([example, example])
+
     def test_vote_integrity(self):
         from blind import tally
         row = dict(id='c01', choice='a', order=['b', 'a'])
