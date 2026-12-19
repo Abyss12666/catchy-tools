@@ -8,11 +8,11 @@
 
 我把这三个工程问题分别做成了能在本机跑的小工具。每篇保留一个我自己的办法也会失手的例子。
 
-## 本期另外七篇 · 独立实验
+## 本期另外八篇 · 独立实验
 
 - Queue · [核对快了 42.53%，交付为什么还是 360 批？](https://github.com/Abyss12666/catchy-tools/tree/catchy-queue)
 - Parcel · [15 种错误输入，旧版检查漏了 6 种](https://github.com/Abyss12666/catchy-tools/tree/catchy-parcel)
-- Notes · [另外五篇实验手记](https://github.com/Abyss12666/catchy-notes)
+- Notes · [另外六篇实验手记](https://github.com/Abyss12666/catchy-notes) · [新篇《45 次全漏》](https://github.com/Abyss12666/catchy-notes/tree/main/link-check)
 
 Queue 和 Parcel 各有独立分支。打开上面的链接，选择 **Code → Download ZIP**，在解压目录运行对应的第一条命令。
 
